@@ -1,0 +1,1238 @@
+10:57:41.631 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 
+10:57:41.631 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [UPDATE_COMMS]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMS_STATUS] = [1]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+10:57:41.631 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+10:57:41.631 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+10:57:41.631 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 
+10:57:41.631 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+10:57:41.631 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+10:57:41.631 	ERROR 	NDCHandler.cpp     	0927 	RestoreStateFo 	 ATM id [0225] not found in ATM db, terminating
+10:57:41.631 	INFO 	NDCHandler.cpp     	0933 	RestoreStateFo 	 1st Time Loading State For ATM ID [0225] Started
+10:57:41.631 	DEBUG 	ATM.cpp            	0940 	GetATMByID     	 Current ATM [0216] new ATM [0225]
+10:57:41.631 	DEBUG 	ATM.cpp            	0950 	GetATMByID     	 looking for atm id [0225]
+10:57:41.631 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	  SELECT  ATMID as ATMID ,  DISPLAYID as DISPLAY_ID ,  IP_ADDRESS as IP ,  TYPE as ATMTYPE ,  LOCATION as LOCATION ,  OWNER as OWNER ,  APPL_INDEX as APPL_INDEX ,  APPL_TYPE AS APPL_TYPE ,  CONFIG_LOADED as CONFIG_LOADED ,  KEY_FLAG as KEY_FLAG ,  CAS1_DENOM as CAS1_DENOM ,  CAS2_DENOM as CAS2_DENOM ,  CAS3_DENOM as CAS3_DENOM ,  CAS4_DENOM as CAS4_DENOM ,  CAS1_CURR_CODE as CAS1_CURR_CODE ,  CAS2_CURR_CODE as CAS2_CURR_CODE ,  CAS3_CURR_CODE as CAS3_CURR_CODE ,  CAS4_CURR_CODE as CAS4_CURR_CODE ,  CAS1_NOTES_TYPE as CAS1_NOTES_TYPE ,  CAS2_NOTES_TYPE as CAS2_NOTES_TYPE ,  CAS3_NOTES_TYPE as CAS3_NOTES_TYPE ,  CAS4_NOTES_TYPE as CAS4_NOTES_TYPE ,  DISP_LIMIT as DISP_LIMIT ,  CONFIG_FILE_NAME as CONFIG_FILE_NAME ,  CAS1_NOTES_LEFT as CAS1_NOTES_LEFT ,  CAS2_NOTES_LEFT as CAS2_NOTES_LEFT ,  CAS3_NOTES_LEFT as CAS3_NOTES_LEFT ,  CAS4_NOTES_LEFT as CAS4_NOTES_LEFT ,  NOTES_REJECTED as NOTES_REJECTED ,  CASS1_NOTES_DISPENSED ,  CASS2_NOTES_DISPENSED ,  CASS3_NOTES_DISPENSED ,  CASS4_NOTES_DISPENSED ,  CAS1_NOTES_REJECTED ,  CAS2_NOTES_REJECTED ,  CAS3_NOTES_REJECTED ,  CAS4_NOTES_REJECTED ,  CASS1_THRESHOLD ,  CASS2_THRESHOLD ,  CASS3_THRESHOLD ,  CASS4_THRESHOLD ,  BNA_NOTES_REFUNDED ,  BNA_NOTES_REJECTED ,  BNA_NOTES_ENCASHED ,  BNA_NOTES_ESCROWED ,  TRAN_COUNT as TRAN_COUNT ,  CARDS_CAPTURED_COUNT as CARDS_CAPTURED_COUNT ,  COMMS_STATUS as COMMS_STATUS ,  STATE as STATE ,  STATE_REASON ,  DOWNLOAD_PERCENT as DOWNLOAD_PERCENT ,  APPL_DRIVER as APPL_DRIVER ,  COMMS_DRIVER_NAME as COMMS_DRIVER ,  OWNER_BIN as OWNER_BIN ,  BRANCH_CODE as BRANCH_CODE ,  MAX_NOTES_PRESENTED  as MAX_NOTES_PRESENTED ,  TBLATM.INSTITUTIONID as INSTITUTIONID ,  INTERNAL_BRANCH_ID as INTERNAL_BRANCH_ID ,  BASECURR as BASECURR ,  TIMEZONE as TIMEZONE ,  OPERATOR_CLOSE as OPERATOR_CLOSE ,  DISPENSE_ALGO ,  BANK_IDENTIFIER_CODE as BANK_IDENTIFIER_CODE ,  USE_TVN ,  AMT_ENTRY_FLD_LEN ,  LUNO_LEN ,  CPM_COUNT_BIN1 ,  CPM_COUNT_BIN2 ,  CPM_COUNT_BIN3 ,  TERMINAL_CAPB ,  MAKE , TBLCOUNTRY.ACRONYM_2DIGIT as IBAN_CTRY_CODE ,BRANCH_CODE, AEP.LOG_TYPE FROM    TBLATM INNER JOIN ATM_EXTENDED_PROFILE AEP ON TBLATM.ATMID = AEP.ATM_ID, TBLINSTITUTION , TBLCOUNTRY  WHERE   TBLATM.INSTITUTIONID = TBLINSTITUTION.INSTITUTIONID AND TBLATM.ATMID = '0225' AND TBLCOUNTRY.COUNTRY_CODE = TBLINSTITUTION.COUNTRYCODE
+10:57:41.631 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.643 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.643 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 1
+10:57:41.643 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	 Information as it is retrieved from the database  ATMID 0225, DISPLAY_ID 0225, IP 10.100.53.138, ATMTYPE TCPIP, LOCATION PANCHOGOR AGRI. UNIT ATM 825          BD, OWNER CASH ADVANCE ATM(PANCHOGOR AGRICULTURE), APPL_INDEX 1, APPL_TYPE NDC, CONFIG_LOADED Y, KEY_FLAG 3, CAS1_DENOM 500, CAS2_DENOM 500, CAS3_DENOM 1000, CAS4_DENOM 1000, CAS1_CURR_CODE 050, CAS2_CURR_CODE 050, CAS3_CURR_CODE 050, CAS4_CURR_CODE 050, CAS1_NOTES_TYPE 0, CAS2_NOTES_TYPE 0, CAS3_NOTES_TYPE 0, CAS4_NOTES_TYPE 0, DISP_LIMIT 0, CONFIG_FILE_NAME BRACEMV80, CAS1_NOTES_LEFT 498, CAS2_NOTES_LEFT 495, CAS3_NOTES_LEFT 498, CAS4_NOTES_LEFT 497, NOTES_REJECTED 0, CASS1_NOTES_DISPENSED 1, CASS2_NOTES_DISPENSED 0, CASS3_NOTES_DISPENSED 1, CASS4_NOTES_DISPENSED 0, CAS1_NOTES_REJECTED 1, CAS2_NOTES_REJECTED 5, CAS3_NOTES_REJECTED 1, CAS4_NOTES_REJECTED 3, CASS1_THRESHOLD 200, CASS2_THRESHOLD 200, CASS3_THRESHOLD 200, CASS4_THRESHOLD 200, BNA_NOTES_REFUNDED 0, BNA_NOTES_REJECTED 0, BNA_NOTES_ENCASHED 0, BNA_NOTES_ESCROWED 0, TRAN_COUNT 58823, CARDS_CAPTURED_COUNT 0, COMMS_STATUS 2, STATE 2, STATE_REASON 13, DOWNLOAD_PERCENT 100, APPL_DRIVER NDC0225, COMMS_DRIVER 9656, OWNER_BIN 720000, BRANCH_CODE 5101, MAX_NOTES_PRESENTED 80, INSTITUTIONID 0001, INTERNAL_BRANCH_ID 2421, BASECURR 050, TIMEZONE +0, OPERATOR_CLOSE 0, DISPENSE_ALGO BALANCE_DISPENSE, BANK_IDENTIFIER_CODE BRAC, USE_TVN , AMT_ENTRY_FLD_LEN , LUNO_LEN 3, CPM_COUNT_BIN1 0, CPM_COUNT_BIN2 0, CPM_COUNT_BIN3 0, TERMINAL_CAPB 1100010000, MAKE GRG, IBAN_CTRY_CODE BG, BRANCH_CODE 5101, LOG_TYPE 2, 
+10:57:41.644 	DEBUG 	dbconnmgr.cpp      	0482 	executeQuery   	 DB hit attempt [1]
+10:57:41.644 	DEBUG 	dbconnmgr.cpp      	0319 	dbHitForSingle 	 SELECT CITY_NAME FROM IRIS_LOOKUP.CITY WHERE CITY_ID ='825'
+10:57:41.649 	DEBUG 	dbconnmgr.cpp      	0416 	dbHitForSingle 	 Information as it is retrieved from the database  CITY_NAME PANCHOGOR, 
+10:57:41.649 	DEBUG 	ATM.cpp            	0961 	GetATMByID     	 mcurrentAtmRecord->mCurrentAtmState [0] DB State[2]
+10:57:41.649 	DEBUG 	ATM.cpp            	0970 	GetATMByID     	 atm found with id [0225]
+10:57:41.649 	DEBUG 	ATM.cpp            	0974 	GetATMByID     	 Location [PANCHOGOR AGRI. UNIT ATM 825          BD]
+10:57:41.649 	DEBUG 	ATM.cpp            	0978 	GetATMByID     	 Location [PANCHOGOR AGRI. UNIT ATM]
+10:57:41.649 	DEBUG 	ATM.cpp            	0982 	GetATMByID     	 Location [PANCHOGOR]
+10:57:41.649 	DEBUG 	ATM.cpp            	0986 	GetATMByID     	 Location [BD]
+10:57:41.649 	DEBUG 	ATM.cpp            	0990 	GetATMByID     	 Branch [5101]
+10:57:41.649 	DEBUG 	ATM.cpp            	0994 	GetATMByID     	 Branch [1100010000]
+10:57:41.649 	DEBUG 	ATM.cpp            	0700 	LoadATMProfile 	 inAtm.mCurrentAtmState [0] DB State[2]
+10:57:41.649 	DEBUG 	ATM.cpp            	0731 	LoadATMProfile 	 mApplIndex[1]
+10:57:41.649 	DEBUG 	ATM.cpp            	0732 	LoadATMProfile 	 Config Flag [Y] Key Flag [3]
+10:57:41.649 	DEBUG 	ATM.cpp            	0736 	LoadATMProfile 	 mStrDispenseAlgo[BALANCE_DISPENSE]
+10:57:41.649 	DEBUG 	ATM.cpp            	0907 	LoadCassInfo   	 LOADED CASS INFO
+10:57:41.649 	DEBUG 	ATM.cpp            	0747 	LoadKeys       	 mStrInstitutionID[0001] mStrAtmId [0225]
+10:57:41.649 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	    SELECT COMMS_KEY, MASTER_KEY, DOWNLOAD_KEY     FROM TBLCFGCHANNELKEY, TBLCFGCHANNEL     WHERE TBLCFGCHANNEL.CHANNELNAME = 'ATM'     AND   TBLCFGCHANNELKEY.CHANNEL_ID = TBLCFGCHANNEL.CHANNELID     AND   TBLCFGCHANNELKEY.INSTITUTIONID ='0001'     AND   TBLCFGCHANNELKEY.ACQUIRER_ID ='0225'     AND ROWNUM = 1
+10:57:41.649 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.710 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.710 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 1
+10:57:41.710 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	 Information as it is retrieved from the database  COMMS_KEY 3D8EB5C0C526457CD0BE60B50F3AD01F, MASTER_KEY 170A4025A1E588BCCED41E57647FB938, DOWNLOAD_KEY D00509C72C8C59654F10D23C4C97EE20, 
+10:57:41.710 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	 SELECT COMPONENTID AS DEVICE_ID ,  DEVICE_SHORTNAME AS DEVICE_NAME ,  IS_FATAL_DEVICE AS IS_FATAL ,  DEVICESUBTYPE AS DEVICE_SUB_TYPE    FROM TBLATMCOMPONENT    WHERE ATMID = '0225'    AND IS_FATAL_DEVICE = '1' 
+10:57:41.710 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.727 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.727 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 4
+10:57:41.727 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	 Information as it is retrieved from the database  DEVICE_ID 27, DEVICE_NAME EJ, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 11, DEVICE_NAME ENCR, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 3, DEVICE_NAME MCRW, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 4, DEVICE_NAME DISP, IS_FATAL 1, DEVICE_SUB_TYPE , 
+10:57:41.727 	DEBUG 	ATM.cpp            	1112 	LoadFatalDevic 	 # of fatal devices [4]
+10:57:41.727 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	 temp<27>
+10:57:41.727 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	 sDeviceName<EJ>
+10:57:41.727 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	 mDevicesShortName[iDeviceId]<EJ>
+10:57:41.727 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	 DEVICE_ID = [27] DEVICE_NAME = [EJ] IS_FATAL = [1]
+10:57:41.727 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	 temp<11>
+10:57:41.727 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	 sDeviceName<ENCR>
+10:57:41.727 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	 mDevicesShortName[iDeviceId]<ENCR>
+10:57:41.727 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	 DEVICE_ID = [11] DEVICE_NAME = [ENCR] IS_FATAL = [1]
+10:57:41.727 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	 temp<3>
+10:57:41.727 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	 sDeviceName<MCRW>
+10:57:41.727 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	 mDevicesShortName[iDeviceId]<MCRW>
+10:57:41.727 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	 DEVICE_ID = [3] DEVICE_NAME = [MCRW] IS_FATAL = [1]
+10:57:41.727 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	 temp<4>
+10:57:41.727 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	 sDeviceName<DISP>
+10:57:41.727 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	 mDevicesShortName[iDeviceId]<DISP>
+10:57:41.727 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	 DEVICE_ID = [4] DEVICE_NAME = [DISP] IS_FATAL = [1]
+10:57:41.727 	DEBUG 	ATM.cpp            	0535 	LoadATMDetails 	 [MAX_NOTES_PRESENTED] = [BRACEMV80]
+10:57:41.727 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	 SELECT BNA_TEMPL_ID ,  BNA_TEMPL_CURR_CODE ,  BNA_TEMPL_DENOM ,  NVL(BNA_NOTES_DEP,'0') AS BNA_NOTES_DEP   FROM TBLATMBNATEMPL    WHERE ATM_ID ='0225'
+10:57:41.727 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.732 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.732 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 0
+10:57:41.732 	ERROR 	ATMDBHandler.cpp   	0835 	LoadBNATemplat 	 No BNA template data for ATM ID[0225]
+10:57:41.732 	DEBUG 	ATM.cpp            	1357 	GetBNATempl    	 # of bna templates [0]
+10:57:41.732 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	 SELECT COMPONENTID AS DEVICE_ID ,  ERROR_SEVERITY AS FITNESS ,  SUPPLY_STATUS AS SUPPLIES_STATUS ,  DEVICE_SHORTNAME AS DEVICE_NAME ,  DEVICESUBTYPE AS DEVICE_SUB_TYPE    FROM TBLATMCOMPONENT    WHERE ATMID ='0225'
+10:57:41.732 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.733 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.733 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 11
+10:57:41.733 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	 Information as it is retrieved from the database  DEVICE_ID 27, FITNESS , SUPPLIES_STATUS , DEVICE_NAME EJ, DEVICE_SUB_TYPE , DEVICE_ID 0, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME TODC, DEVICE_SUB_TYPE , DEVICE_ID 1, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME HOC, DEVICE_SUB_TYPE , DEVICE_ID 11, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME ENCR, DEVICE_SUB_TYPE , DEVICE_ID 3, FITNESS 0, SUPPLIES_STATUS 1, DEVICE_NAME MCRW, DEVICE_SUB_TYPE , DEVICE_ID 6, FITNESS 0, SUPPLIES_STATUS 1000, DEVICE_NAME RCPT, DEVICE_SUB_TYPE , DEVICE_ID 7, FITNESS 0, SUPPLIES_STATUS 100, DEVICE_NAME JRNL, DEVICE_SUB_TYPE , DEVICE_ID 4, FITNESS 02212, SUPPLIES_STATUS 12212, DEVICE_NAME DISP, DEVICE_SUB_TYPE , DEVICE_ID 1005, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME EYE_DISK_1, DEVICE_SUB_TYPE , DEVICE_ID 1006, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME EYE_DISK_2, DEVICE_SUB_TYPE , DEVICE_ID 2, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME SYSDISK, DEVICE_SUB_TYPE , 
+10:57:41.733 	DEBUG 	ATM.cpp            	1215 	LoadHWFitness  	 # of devices [11]
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [27] DEVICE_NAME = [EJ]  FITNESS = [] SUPPLIES_STATUS = []
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [0] DEVICE_NAME = [TODC]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [1] DEVICE_NAME = [HOC]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [11] DEVICE_NAME = [ENCR]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [3] DEVICE_NAME = [MCRW]  FITNESS = [0] SUPPLIES_STATUS = [1]
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [6] DEVICE_NAME = [RCPT]  FITNESS = [0] SUPPLIES_STATUS = [1000]
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [7] DEVICE_NAME = [JRNL]  FITNESS = [0] SUPPLIES_STATUS = [100]
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [4] DEVICE_NAME = [DISP]  FITNESS = [02212] SUPPLIES_STATUS = [12212]
+10:57:41.733 	ERROR 	ATM.cpp            	1257 	LoadHWFitness  	 invalid device id: DEVICE_ID = [1005] DEVICE_NAME = [EYE_DISK_1] 
+10:57:41.733 	ERROR 	ATM.cpp            	1257 	LoadHWFitness  	 invalid device id: DEVICE_ID = [1006] DEVICE_NAME = [EYE_DISK_2] 
+10:57:41.733 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	 DEVICE_ID = [2] DEVICE_NAME = [SYSDISK]  FITNESS = [12321] SUPPLIES_STATUS = []
+10:57:41.733 	INFO 	ATM.cpp            	0555 	LoadATMDetails 	 comms driver [9656] notes left - 1 [498] notes left - 2 [495] notes curr - 1 [50] notes curr - 1 [50] key flag [3] comms status [2] state [0]
+10:57:41.733 	INFO 	ATM.cpp            	0558 	LoadATMDetails 	 Last Transaction Not Found in memory fetching from DB
+10:57:41.733 	DEBUG 	Transaction3.cpp   	0319 	LoadTranFromDB 	 getting last ATM tran from db
+10:57:41.733 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	 select tsn, amount, status, curr_code as currcode, mix_1 as mix1, mix_2 as mix2, mix_3 as mix3, mix_4 as mix4, resp_code as respcode, date_time as datetime, tran_code as trancode, acct_1 as acct1, acct_2 as acct2, track_2 as track2, track_3 as track3 from TBLLASTTRANDATA where ATMID = '0225'
+10:57:41.733 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	 Start execute
+10:57:41.735 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	 End executed
+10:57:41.735 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	 Number of rows returned from database = 1
+10:57:41.735 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	 Information as it is retrieved from the database  TSN 524, AMOUNT 000000000500, STATUS 2, CURRCODE 50, MIX1 1, MIX2 0, MIX3 0, MIX4 0, RESPCODE 996, DATETIME 20250218173617, TRANCODE 01, ACCT1 , ACCT2                          , TRACK2 36713600105254=2912226000000027200000, TRACK3  , 
+10:57:41.735 	DEBUG 	Transaction3.cpp   	0326 	LoadTranFromDB 	 last ATM tran fetched from db, initializing variables
+10:57:41.735 	DEBUG 	Transaction3.cpp   	0366 	LoadTranFromDB 	 tsn [524] tran code [01] amt [ 000000000500] status [2] curr code [50] mix 1 [1] mix 2 [0] mix 3 [0] mix 4 [0] time [20250218173617] acct 1 [] acct 2 [] track 2 [36713600105254=2912226000000027200000] track 3 [36713600105254=2912226000000027200000] resp code [996]
+10:57:41.735 	INFO 	Transaction3.cpp   	0383 	LoadTranFromDB 	 tsn [524] tran code [01] amt [ 000000000500] status [2] curr code [50] mix 1 [1] mix 2 [0] mix 3 [0] mix 4 [0] time [20250218173617] acct 1 [] acct 2 [] track 2 [367136*******************************] track 3 [367136*******************************] resp code [996]
+10:57:41.789 	DEBUG 	ATM.cpp            	1042 	SetCurrentATM  	 ATM ID [0225] found in mATMs_ map
+10:57:41.789 	INFO 	NDCHandler.cpp     	0957 	RestoreStateFo 	 1st Time Loading State For ATM ID [0225] Finished
+10:57:41.789 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+10:57:41.789 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [UPDATE_COMMS] for ATM []
+10:57:41.790 	DEBUG 	NDCHandler.cpp     	1439 	ProcessUIMsg   	 ATM ID []
+10:57:41.790 	DEBUG 	NDCHandler.cpp     	1443 	ProcessUIMsg   	 COMMS STATUS [1]
+10:57:41.790 	INFO 	ATM.cpp            	1639 	SetCommsStatus 	 COMMS_STATUS[1]
+10:57:41.790 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	 Procedure name: IRIS.PKGATM.spUpdateCommsStatus
+10:57:41.790 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	 :1 IN	inATMId = [0225]
+10:57:41.790 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	 :2 IN	inCommsStatus = [1]
+10:57:41.790 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	 :2 IN	inCommsStatus = [1]
+10:57:41.790 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	 BEGIN IRIS.PKGATM.spUpdateCommsStatus (:1,:2); END;
+10:57:41.822 	DEBUG 	ATMDBHandler.cpp   	1008 	UpdateCommsSta 	 Comms status successfully updated
+10:57:41.822 	INFO 	NDCHandler.cpp     	1713 	RecoverATM     	 state UNKNOWN, attempting open
+10:57:41.822 	INFO 	NDCHandler.cpp     	1721 	RecoverATM     	 initializing counters, fitness & supplies
+10:57:41.822 	INFO 	NDCHandler.cpp     	1723 	RecoverATM     	 mObjNDCMsg.m_ModuleCommand[INIT_ATM]
+10:57:41.822 	INFO 	UserCommandManager 	0343 	ProcessCommand 	 Got INIT ATM 
+10:57:41.822 	INFO 	UserCommandManager 	0234 	ProcessCommand 	 Got CLOSE ATM 
+10:57:41.822 	DEBUG 	TerminalCommand.cp 	0080 	isValidCommand 	 go out of service
+10:57:41.822 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 
+10:57:41.822 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+10:57:41.823 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+10:57:41.823 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+10:57:41.823 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+10:57:41.823 	INFO 	redisstreamsmgr.cp 	0044 	RedisStreams   	 Creating new instance of Redis QueueMgr
+10:57:41.823 	INFO 	redisstreamsmgr.cp 	0519 	checkConnectio 	 Connecting to redis
+10:57:41.823 	INFO 	redisstreamsmgr.cp 	0586 	connectStream  	 Connecting to redis host [127.0.0.1], port [8449]
+10:57:41.823 	INFO 	redisstreamsmgr.cp 	0603 	connectStream  	 Successfully connected to redis
+10:57:41.823 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG¬100000002±SOURCE_CHANNEL_ID ±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:41.824 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739941061823-0]
+10:57:41.824 	INFO 	UserCommandManager 	0753 	ProcessATMClos 	 ATM close sent sucessfully to COMMS module
+10:57:41.824 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	 last state Reason [-1016260347]
+10:57:41.824 	INFO 	NDCHandler.cpp     	1107 	SaveStateForAT 	 Inserting in NDCHandlerMap_ map
+10:57:41.824 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [174] microsec with size[6060]
+10:57:45.485 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964010
+10:57:45.485 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964010 DumpMsgHandler Starts..
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [ATM_ID] = []
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [FROMQUEUENAME] = [iris_NDC32]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [FROM_MODULE] = [NDC_ATM]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [LOG_ID] = [022539941028964010]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [LOG_LEVEL] = [2]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [MESSAGEPRIORITY] = [0]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [MESSAGE_FORMAT] = [ATM]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [SOURCE_CHANNEL_ID] = [41]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [SOURCE_NETWORK_ID] = [3763]
+10:57:45.485 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964010 [SOURCE_QUEUE] = [9656]
+10:57:45.485 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964010 DumpMsgHandler Ends..
+10:57:45.485 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964010 Source channel ID: 41
+10:57:45.485 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964010 Source network ID: 3763
+10:57:45.485 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964010 Source queue ID: 9656
+10:57:45.485 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964010 ATM ID referred last time was[0225], no need to restored state
+10:57:45.485 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964010 message source: ATM
+10:57:45.485 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964010 Updating Last Message Status
+10:57:45.485 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964010 Last Message DateTime
+10:57:45.485 	INFO 	NDCParser.cpp      	0391 	ParseNDCMsgFro 	022539941028964010 Message Type : Unsolicited Status Message
+10:57:45.485 	ERROR 	NDCParser.cpp      	0539 	ParseUnsolicit 	022539941028964010 By Passing LUNO,If Present
+10:57:45.485 	INFO 	NDCParser.cpp      	0612 	ParseDeviceFau 	022539941028964010 e1: Device Identification Graphic = Power Failure
+10:57:45.485 	INFO 	NDCParser.cpp      	0904 	ParsePowerFail 	022539941028964010 e2-device status [0001]
+10:57:45.485 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964010 mode is user mgr
+10:57:45.485 	INFO 	NDCMessage.cpp     	0309 	IsPowerFailure 	022539941028964010 power failure msg - config id [1]
+10:57:45.485 	DEBUG 	ATM.cpp            	3509 	UpdateLastEven 	022539941028964010 status [9] status type [1] status reason [9] Device id [ATM]
+10:57:45.485 	INFO 	NDCHandler.cpp     	1164 	ProcessNDCMsg  	022539941028964010 setting m_ModuleCommand to INIT_ATM_STR
+10:57:45.485 	INFO 	UserCommandManager 	0343 	ProcessCommand 	022539941028964010 Got INIT ATM 
+10:57:45.485 	INFO 	UserCommandManager 	0234 	ProcessCommand 	022539941028964010 Got CLOSE ATM 
+10:57:45.485 	DEBUG 	TerminalCommand.cp 	0080 	isValidCommand 	022539941028964010 go out of service
+10:57:45.485 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964010 Source channel ID: 41
+10:57:45.485 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964010 Source network ID: 3763
+10:57:45.485 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964010 Source queue: 9656
+10:57:45.485 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964010 logID: 022539941028964010
+10:57:45.486 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964010 module name [9656] id [1]
+10:57:45.486 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964010 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964010¯MESSAGEPRIORITY¡0£MSG¬100000002±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:45.486 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964010 Message sent to stream = [iris_9656] Reply = [1739941065485-0]
+10:57:45.486 	INFO 	UserCommandManager 	0753 	ProcessATMClos 	022539941028964010 ATM close sent sucessfully to COMMS module
+10:57:45.486 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964010 last state Reason [-1016260347]
+10:57:45.486 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964010 Updated in NDCHandlerMap_ map
+10:57:45.486 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964010 NDCHandler serialized object saved in [146] microsec with size[6084]
+10:57:46.233 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964010 logid: 022539941028964011
+10:57:46.233 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964011 DumpMsgHandler Starts..
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [ATM_ID] = []
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [FROMQUEUENAME] = [iris_NDC32]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [FROM_MODULE] = [NDC_ATM]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [LOG_ID] = [022539941028964011]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [LOG_LEVEL] = [2]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [MESSAGEPRIORITY] = [0]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [MESSAGE_FORMAT] = [ATM]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [SOURCE_CHANNEL_ID] = [41]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [SOURCE_NETWORK_ID] = [3763]
+10:57:46.233 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964011 [SOURCE_QUEUE] = [9656]
+10:57:46.233 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964011 DumpMsgHandler Ends..
+10:57:46.233 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964011 Source channel ID: 41
+10:57:46.233 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964011 Source network ID: 3763
+10:57:46.233 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964011 Source queue ID: 9656
+10:57:46.233 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964011 ATM ID referred last time was[0225], no need to restored state
+10:57:46.233 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964011 message source: ATM
+10:57:46.234 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964011 Updating Last Message Status
+10:57:46.234 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964011 Last Message DateTime
+10:57:46.234 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964011 mode is user mgr
+10:57:46.234 	INFO 	ATM.cpp            	1711 	SetState       	022539941028964011 mCurrentAtmState[3]
+10:57:46.234 	INFO 	ATM.cpp            	1712 	SetState       	022539941028964011 mAtmStateReason[2]
+10:57:46.234 	INFO 	UserCommandManager 	0312 	ProcessCommand 	022539941028964011 Got FITNESS DATA 
+10:57:46.234 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	022539941028964011 send configuration information
+10:57:46.234 	DEBUG 	TerminalCommand.cp 	0181 	isValidCommand 	022539941028964011 fitness data
+10:57:46.234 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964011 Source channel ID: 41
+10:57:46.234 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964011 Source network ID: 3763
+10:57:46.234 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964011 Source queue: 9656
+10:57:46.234 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964011 logID: 022539941028964011
+10:57:46.234 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964011 module name [9656] id [1]
+10:57:46.234 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964011 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964011¯MESSAGEPRIORITY¡0£MSG­1000000073±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:46.235 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964011 Message sent to stream = [iris_9656] Reply = [1739941066234-0]
+10:57:46.235 	DEBUG 	UserCommandManager 	1315 	ProcessFitness 	022539941028964011 fitness data req sent sucessfully to COMMS module
+10:57:46.235 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964011 last state Reason [2]
+10:57:46.235 	INFO 	UserCommandManager 	0467 	ProcessReply   	022539941028964011 Ready9 for CLOSE ATM received, ATM marked close
+10:57:46.235 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964011 Updated in NDCHandlerMap_ map
+10:57:46.235 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964011 NDCHandler serialized object saved in [139] microsec with size[6084]
+10:57:46.454 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964011 logid: 022539941028964012
+10:57:46.454 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964012 DumpMsgHandler Starts..
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [ATM_ID] = []
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [FROMQUEUENAME] = [iris_NDC32]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [FROM_MODULE] = [NDC_ATM]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [LOG_ID] = [022539941028964012]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [LOG_LEVEL] = [2]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [MESSAGEPRIORITY] = [0]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [MESSAGE_FORMAT] = [ATM]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [SOURCE_CHANNEL_ID] = [41]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [SOURCE_NETWORK_ID] = [3763]
+10:57:46.454 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964012 [SOURCE_QUEUE] = [9656]
+10:57:46.454 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964012 DumpMsgHandler Ends..
+10:57:46.454 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964012 Source channel ID: 41
+10:57:46.454 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964012 Source network ID: 3763
+10:57:46.454 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964012 Source queue ID: 9656
+10:57:46.454 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964012 ATM ID referred last time was[0225], no need to restored state
+10:57:46.454 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964012 message source: ATM
+10:57:46.454 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964012 Updating Last Message Status
+10:57:46.454 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964012 Last Message DateTime
+10:57:46.454 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964012 f: Status Descriptor = Terminal State
+10:57:46.454 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964012 g: Parsing Terminal State
+10:57:46.454 	DEBUG 	NDCParser.cpp      	1412 	ParseTerminalS 	022539941028964012 g1: Message Identifier = Fitness Data
+10:57:46.455 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964012 disp [0] cass-1 [0] cass-2 [0] cass-3 [0] cass-4 [0] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [4] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [4] cpm [4]
+10:57:46.455 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964012 mode is user mgr
+10:57:46.455 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964012 MODE IS 1
+10:57:46.455 	INFO 	UserCommandManager 	0304 	ProcessCommand 	022539941028964012 Got SUPPLY COUNTERS 
+10:57:46.455 	DEBUG 	TerminalCommand.cp 	0086 	isValidCommand 	022539941028964012 send supply counters
+10:57:46.455 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964012 Source channel ID: 41
+10:57:46.455 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964012 Source network ID: 3763
+10:57:46.455 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964012 Source queue: 9656
+10:57:46.455 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964012 logID: 022539941028964012
+10:57:46.455 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964012 module name [9656] id [1]
+10:57:46.455 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964012 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964012¯MESSAGEPRIORITY¡0£MSG¬100000004±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:46.456 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964012 Message sent to stream = [iris_9656] Reply = [1739941066455-0]
+10:57:46.456 	DEBUG 	UserCommandManager 	1275 	ProcessATMSupp 	022539941028964012 Supply Counters req sent sucessfully to COMMS module
+10:57:46.456 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964012 last state Reason [2]
+10:57:46.456 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964012 Updated in NDCHandlerMap_ map
+10:57:46.456 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964012 NDCHandler serialized object saved in [131] microsec with size[6084]
+10:57:46.596 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964012 logid: 022539941028964013
+10:57:46.596 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964013 DumpMsgHandler Starts..
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [ATM_ID] = []
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [FROMQUEUENAME] = [iris_NDC32]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [FROM_MODULE] = [NDC_ATM]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [LOG_ID] = [022539941028964013]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [LOG_LEVEL] = [2]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [MESSAGEPRIORITY] = [0]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [MESSAGE_FORMAT] = [ATM]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [SOURCE_CHANNEL_ID] = [41]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [SOURCE_NETWORK_ID] = [3763]
+10:57:46.596 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964013 [SOURCE_QUEUE] = [9656]
+10:57:46.596 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964013 DumpMsgHandler Ends..
+10:57:46.596 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964013 Source channel ID: 41
+10:57:46.596 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964013 Source network ID: 3763
+10:57:46.596 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964013 Source queue ID: 9656
+10:57:46.596 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964013 ATM ID referred last time was[0225], no need to restored state
+10:57:46.596 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964013 message source: ATM
+10:57:46.596 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964013 Updating Last Message Status
+10:57:46.596 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964013 Last Message DateTime
+10:57:46.596 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964013 f: Status Descriptor = Terminal State
+10:57:46.596 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964013 g: Parsing Terminal State
+10:57:46.596 	INFO 	NDCParser.cpp      	1316 	ParseTerminalS 	022539941028964013 g1: Message Identifier = Send Supply Counters
+10:57:46.596 	DEBUG 	SendSupplyCounters 	0270 	ParseSendSuppl 	022539941028964013 DispZero1 [0]
+10:57:46.596 	DEBUG 	SendSupplyCounters 	0272 	ParseSendSuppl 	022539941028964013 DispZero2 [1]
+10:57:46.597 	INFO 	SendSupplyCounters 	0283 	ParseSendSuppl 	022539941028964013  [498,495,498,497]
+10:57:46.597 	INFO 	SendSupplyCounters 	0628 	LogReplenishEv 	022539941028964013 1 Notes Left in cass [1,2,3,4]499, 495, 499, 497] 
+10:57:46.597 	INFO 	SendSupplyCounters 	0633 	LogReplenishEv 	022539941028964013 1 Notes rej in cass [1,2,3,4]1, 5, 1, 3] 
+10:57:46.597 	INFO 	ATM.cpp            	3620 	AddReplenishme 	022539941028964013 Notes Left in cass [1,2,3,4]499, 495, 499, 497] 
+10:57:46.597 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964013 SELECT TO_CHAR(sysdate, 'yyyyMMddHH24miss') AS DBDATE from dual
+10:57:46.661 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964013 Start execute
+10:57:46.661 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964013 End executed
+10:57:46.661 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964013 Number of rows returned from database = 1
+10:57:46.661 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	022539941028964013 Information as it is retrieved from the database  DBDATE 20250219104828, 
+10:57:46.662 	INFO 	ATMDBHandler.cpp   	2697 	AddReplenishme 	022539941028964013 Database Date & Time is[20250219104828]
+10:57:46.662 	DEBUG 	dbconnmgr.cpp      	1271 	dbHitForUpdate 	022539941028964013 UPDATE TBLATMREPLENISHLOG SET  NOTE_LEFT_CAS1 =TO_CHAR(TO_NUMBER('498')+TO_NUMBER('1')), NOTE_LEFT_CAS2 =TO_CHAR(TO_NUMBER('495')+TO_NUMBER('5')), NOTE_LEFT_CAS3 =TO_CHAR(TO_NUMBER('498')+TO_NUMBER('1')), NOTE_LEFT_CAS4 =TO_CHAR(TO_NUMBER('497')+TO_NUMBER('3')), NOTE_ADDED_CAS1 ='499', NOTE_ADDED_CAS2 ='495', NOTE_ADDED_CAS3 ='499', NOTE_ADDED_CAS4 ='497', NOTE_REJECT_CAS1 ='1', NOTE_REJECT_CAS2 ='5', NOTE_REJECT_CAS3 ='1', NOTE_REJECT_CAS4 ='3', END_DATETIME ='20250219104828' WHERE END_DATETIME IS NULL AND START_DATETIME IS NOT NULL AND ATMID ='0225'
+10:57:48.559 	DEBUG 	dbconnmgr.cpp      	1287 	dbHitForUpdate 	022539941028964013 Number of rows updated is 1
+10:57:48.559 	INFO 	ATMDBHandler.cpp   	2726 	AddReplenishme 	022539941028964013 Updated row for ATM ID[0225] in TBLATMREPLENISHLOG
+10:57:48.559 	DEBUG 	dbconnmgr.cpp      	1271 	dbHitForUpdate 	022539941028964013 INSERT INTO TBLATMREPLENISHLOG(ATMID,START_DATETIME) VALUES ( '0225', '20250219104828')
+10:57:48.571 	DEBUG 	dbconnmgr.cpp      	1287 	dbHitForUpdate 	022539941028964013 Number of rows updated is 1
+10:57:48.571 	INFO 	ATMDBHandler.cpp   	2786 	AddReplenishme 	022539941028964013 Added next replenish cycle empty entry for ATM ID[0225],in TBLATMREPLENISHLOG
+10:57:48.571 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	022539941028964013 Procedure name: IRIS.pkgatm.AddGBRUNotesDeposit
+10:57:48.571 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	022539941028964013 :1 IN	inATMId = [0225]
+10:57:48.572 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	022539941028964013 :2 IN	inDBDate = [20250219104828]
+10:57:48.572 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	022539941028964013 :2 IN	inDBDate = [20250219104828]
+10:57:48.572 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	022539941028964013 BEGIN IRIS.pkgatm.AddGBRUNotesDeposit (:1,:2); END;
+10:57:48.573 	INFO 	SendSupplyCounters 	0308 	ParseSendSuppl 	022539941028964013 RECORD_DATA [498,495,498,497,498,495,498,497]
+10:57:48.574 	ERROR 	ATM.h              	0572 	getInstitution 	022539941028964013 mStrInstitutionID[0001]
+10:57:48.574 	DEBUG 	ATM.cpp            	2929 	UpdateSupplyCo 	022539941028964013 tran count [58836] cass [1,2,3,4] [499, 495, 499, 497] rej [1,2,3,4] [1, 5, 1, 3] disp [1,2,3,4] [0, 0, 0, 0] last disp [1,2,3,4] [0, 0, 0, 0]  captured cards [0]bna notes [ref,rej,enc,esc] [0, 0, 0, 0] CPM count [bin1,bin2,bin3] [0, 0, 0] 
+10:57:48.574 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964013 mode is user mgr
+10:57:48.574 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964013 MODE IS 1
+10:57:48.574 	INFO 	UserCommandManager 	0320 	ProcessCommand 	022539941028964013 Got SUPPLIES DATA 
+10:57:48.574 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	022539941028964013 send configuration information
+10:57:48.574 	DEBUG 	TerminalCommand.cp 	0178 	isValidCommand 	022539941028964013 supplies data
+10:57:48.574 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964013 Source channel ID: 41
+10:57:48.574 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964013 Source network ID: 3763
+10:57:48.574 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964013 Source queue: 9656
+10:57:48.574 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964013 logID: 022539941028964013
+10:57:48.575 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964013 module name [9656] id [1]
+10:57:48.575 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964013 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964013¯MESSAGEPRIORITY¡0£MSG­1000000072±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:48.575 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964013 Message sent to stream = [iris_9656] Reply = [1739941068574-0]
+10:57:48.575 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964013 last state Reason [2]
+10:57:48.575 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964013 Updated in NDCHandlerMap_ map
+10:57:48.575 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964013 NDCHandler serialized object saved in [140] microsec with size[6084]
+10:57:48.663 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964013 logid: 022539941028964014
+10:57:48.663 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964014 DumpMsgHandler Starts..
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [ATM_ID] = []
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [FROMQUEUENAME] = [iris_NDC32]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [FROM_MODULE] = [NDC_ATM]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [LOG_ID] = [022539941028964014]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [LOG_LEVEL] = [2]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [MESSAGEPRIORITY] = [0]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [MESSAGE_FORMAT] = [ATM]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [SOURCE_CHANNEL_ID] = [41]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [SOURCE_NETWORK_ID] = [3763]
+10:57:48.663 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964014 [SOURCE_QUEUE] = [9656]
+10:57:48.663 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964014 DumpMsgHandler Ends..
+10:57:48.663 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964014 Source channel ID: 41
+10:57:48.663 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964014 Source network ID: 3763
+10:57:48.663 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964014 Source queue ID: 9656
+10:57:48.663 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964014 ATM ID referred last time was[0225], no need to restored state
+10:57:48.663 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964014 message source: ATM
+10:57:48.663 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964014 Updating Last Message Status
+10:57:48.663 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964014 Last Message DateTime
+10:57:48.663 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964014 f: Status Descriptor = Terminal State
+10:57:48.663 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964014 g: Parsing Terminal State
+10:57:48.663 	DEBUG 	NDCParser.cpp      	1400 	ParseTerminalS 	022539941028964014 g1: Message Identifier = Supplies Data
+10:57:48.663 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964014 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+10:57:48.663 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964014 mode is user mgr
+10:57:48.663 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964014 MODE IS 1
+10:57:48.663 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964014 last state Reason [2]
+10:57:48.663 	INFO 	UserCommandManager 	1437 	ProcessATMInit 	022539941028964014 Group Command [0]
+10:57:48.663 	INFO 	UserCommandManager 	1445 	ProcessATMInit 	022539941028964014 Process OPEN_ATM
+10:57:48.663 	INFO 	UserCommandManager 	0225 	ProcessCommand 	022539941028964014 Got OPEN ATM 
+10:57:48.664 	INFO 	UserCommandManager 	0359 	ProcessCommand 	022539941028964014 Got LOAD DATE TIME
+10:57:48.664 	DEBUG 	TerminalCommand.cp 	0080 	isValidCommand 	022539941028964014 go out of service
+10:57:48.664 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964014 Source channel ID: 41
+10:57:48.664 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964014 Source network ID: 3763
+10:57:48.664 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964014 Source queue: 9656
+10:57:48.664 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964014 logID: 022539941028964014
+10:57:48.664 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964014 module name [9656] id [1]
+10:57:48.664 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964014 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964014¯MESSAGEPRIORITY¡0£MSG¬100000002±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:48.664 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964014 Message sent to stream = [iris_9656] Reply = [1739941068663-0]
+10:57:48.664 	INFO 	UserCommandManager 	0753 	ProcessATMClos 	022539941028964014 ATM close sent sucessfully to COMMS module
+10:57:48.664 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964014 Updated in NDCHandlerMap_ map
+10:57:48.664 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964014 NDCHandler serialized object saved in [131] microsec with size[6084]
+10:57:48.781 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964014 logid: 022539941028964015
+10:57:48.781 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964015 DumpMsgHandler Starts..
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [ATM_ID] = []
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [FROMQUEUENAME] = [iris_NDC32]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [FROM_MODULE] = [NDC_ATM]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [LOG_ID] = [022539941028964015]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [LOG_LEVEL] = [2]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [MESSAGEPRIORITY] = [0]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [MESSAGE_FORMAT] = [ATM]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [SOURCE_CHANNEL_ID] = [41]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [SOURCE_NETWORK_ID] = [3763]
+10:57:48.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964015 [SOURCE_QUEUE] = [9656]
+10:57:48.781 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964015 DumpMsgHandler Ends..
+10:57:48.781 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964015 Source channel ID: 41
+10:57:48.781 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964015 Source network ID: 3763
+10:57:48.781 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964015 Source queue ID: 9656
+10:57:48.781 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964015 ATM ID referred last time was[0225], no need to restored state
+10:57:48.781 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964015 message source: ATM
+10:57:48.781 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964015 Updating Last Message Status
+10:57:48.781 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964015 Last Message DateTime
+10:57:48.781 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964015 mode is user mgr
+10:57:48.781 	INFO 	UserCommandManager 	1533 	ProcessLoadDat 	022539941028964015 Ready9 for CLOSE ATM received
+10:57:48.781 	INFO 	ATM.cpp            	1711 	SetState       	022539941028964015 mCurrentAtmState[3]
+10:57:48.781 	INFO 	ATM.cpp            	1712 	SetState       	022539941028964015 mAtmStateReason[8]
+10:57:48.781 	INFO 	NDCComposer.cpp    	0099 	ComposeDataCom 	022539941028964015 Message Sub Class : Customisation Data
+10:57:48.781 	INFO 	NDCComposer.cpp    	0112 	ComposeDataCom 	022539941028964015 Current Date Time [2502191057]
+10:57:48.782 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964015 Source channel ID: 41
+10:57:48.782 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964015 Source network ID: 3763
+10:57:48.782 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964015 Source queue: 9656
+10:57:48.782 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964015 logID: 022539941028964015
+10:57:48.782 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964015 module name [9656] id [1]
+10:57:48.782 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964015 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964015¯MESSAGEPRIORITY¡0£MSG¸300000001C2502191057±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:48.782 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964015 Message sent to stream = [iris_9656] Reply = [1739941068781-0]
+10:57:48.782 	INFO 	UserCommandManager 	1565 	ProcessLoadDat 	022539941028964015 Load Date Time sent sucessfully to Comms module
+10:57:48.782 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964015 Updated in NDCHandlerMap_ map
+10:57:48.782 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964015 NDCHandler serialized object saved in [130] microsec with size[6084]
+10:57:48.904 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964015 logid: 022539941028964016
+10:57:48.904 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964016 DumpMsgHandler Starts..
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [ATM_ID] = []
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [FROMQUEUENAME] = [iris_NDC32]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [FROM_MODULE] = [NDC_ATM]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [LOG_ID] = [022539941028964016]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [LOG_LEVEL] = [2]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [MESSAGEPRIORITY] = [0]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [MESSAGE_FORMAT] = [ATM]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [SOURCE_CHANNEL_ID] = [41]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [SOURCE_NETWORK_ID] = [3763]
+10:57:48.904 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964016 [SOURCE_QUEUE] = [9656]
+10:57:48.904 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964016 DumpMsgHandler Ends..
+10:57:48.904 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964016 Source channel ID: 41
+10:57:48.904 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964016 Source network ID: 3763
+10:57:48.904 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964016 Source queue ID: 9656
+10:57:48.904 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964016 ATM ID referred last time was[0225], no need to restored state
+10:57:48.904 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964016 message source: ATM
+10:57:48.904 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964016 Updating Last Message Status
+10:57:48.904 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964016 Last Message DateTime
+10:57:48.904 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964016 mode is user mgr
+10:57:48.904 	INFO 	UserCommandManager 	1505 	ProcessLoadDat 	022539941028964016 Ready9 for LOAD DATE TIME received
+10:57:48.905 	INFO 	ATM.cpp            	1711 	SetState       	022539941028964016 mCurrentAtmState[8]
+10:57:48.905 	INFO 	ATM.cpp            	1712 	SetState       	022539941028964016 mAtmStateReason[8]
+10:57:48.905 	DEBUG 	TerminalCommand.cp 	0077 	isValidCommand 	022539941028964016 go in service
+10:57:48.905 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	022539941028964016 Source channel ID: 41
+10:57:48.905 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	022539941028964016 Source network ID: 3763
+10:57:48.905 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	022539941028964016 Source queue: 9656
+10:57:48.905 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	022539941028964016 logID: 022539941028964016
+10:57:48.905 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	022539941028964016 module name [9656] id [1]
+10:57:48.905 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	022539941028964016 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID²022539941028964016¯MESSAGEPRIORITY¡0£MSG¬100000001±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE¤9656©TO_MODULE¤0000§TO_NODE¤0000 ]
+10:57:48.906 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	022539941028964016 Message sent to stream = [iris_9656] Reply = [1739941068905-0]
+10:57:48.906 	INFO 	UserCommandManager 	0692 	ProcessATMOpen 	022539941028964016 OPEN ATM sent sucessfully to COMMS module
+10:57:48.906 	INFO 	UserCommandManager 	0695 	ProcessATMOpen 	022539941028964016 0225
+10:57:48.906 	DEBUG 	ATM.cpp            	0940 	GetATMByID     	022539941028964016 Current ATM [0225] new ATM [0225]
+10:57:48.906 	DEBUG 	ATM.cpp            	0950 	GetATMByID     	022539941028964016 looking for atm id [0225]
+10:57:48.906 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964016  SELECT  ATMID as ATMID ,  DISPLAYID as DISPLAY_ID ,  IP_ADDRESS as IP ,  TYPE as ATMTYPE ,  LOCATION as LOCATION ,  OWNER as OWNER ,  APPL_INDEX as APPL_INDEX ,  APPL_TYPE AS APPL_TYPE ,  CONFIG_LOADED as CONFIG_LOADED ,  KEY_FLAG as KEY_FLAG ,  CAS1_DENOM as CAS1_DENOM ,  CAS2_DENOM as CAS2_DENOM ,  CAS3_DENOM as CAS3_DENOM ,  CAS4_DENOM as CAS4_DENOM ,  CAS1_CURR_CODE as CAS1_CURR_CODE ,  CAS2_CURR_CODE as CAS2_CURR_CODE ,  CAS3_CURR_CODE as CAS3_CURR_CODE ,  CAS4_CURR_CODE as CAS4_CURR_CODE ,  CAS1_NOTES_TYPE as CAS1_NOTES_TYPE ,  CAS2_NOTES_TYPE as CAS2_NOTES_TYPE ,  CAS3_NOTES_TYPE as CAS3_NOTES_TYPE ,  CAS4_NOTES_TYPE as CAS4_NOTES_TYPE ,  DISP_LIMIT as DISP_LIMIT ,  CONFIG_FILE_NAME as CONFIG_FILE_NAME ,  CAS1_NOTES_LEFT as CAS1_NOTES_LEFT ,  CAS2_NOTES_LEFT as CAS2_NOTES_LEFT ,  CAS3_NOTES_LEFT as CAS3_NOTES_LEFT ,  CAS4_NOTES_LEFT as CAS4_NOTES_LEFT ,  NOTES_REJECTED as NOTES_REJECTED ,  CASS1_NOTES_DISPENSED ,  CASS2_NOTES_DISPENSED ,  CASS3_NOTES_DISPENSED ,  CASS4_NOTES_DISPENSED ,  CAS1_NOTES_REJECTED ,  CAS2_NOTES_REJECTED ,  CAS3_NOTES_REJECTED ,  CAS4_NOTES_REJECTED ,  CASS1_THRESHOLD ,  CASS2_THRESHOLD ,  CASS3_THRESHOLD ,  CASS4_THRESHOLD ,  BNA_NOTES_REFUNDED ,  BNA_NOTES_REJECTED ,  BNA_NOTES_ENCASHED ,  BNA_NOTES_ESCROWED ,  TRAN_COUNT as TRAN_COUNT ,  CARDS_CAPTURED_COUNT as CARDS_CAPTURED_COUNT ,  COMMS_STATUS as COMMS_STATUS ,  STATE as STATE ,  STATE_REASON ,  DOWNLOAD_PERCENT as DOWNLOAD_PERCENT ,  APPL_DRIVER as APPL_DRIVER ,  COMMS_DRIVER_NAME as COMMS_DRIVER ,  OWNER_BIN as OWNER_BIN ,  BRANCH_CODE as BRANCH_CODE ,  MAX_NOTES_PRESENTED  as MAX_NOTES_PRESENTED ,  TBLATM.INSTITUTIONID as INSTITUTIONID ,  INTERNAL_BRANCH_ID as INTERNAL_BRANCH_ID ,  BASECURR as BASECURR ,  TIMEZONE as TIMEZONE ,  OPERATOR_CLOSE as OPERATOR_CLOSE ,  DISPENSE_ALGO ,  BANK_IDENTIFIER_CODE as BANK_IDENTIFIER_CODE ,  USE_TVN ,  AMT_ENTRY_FLD_LEN ,  LUNO_LEN ,  CPM_COUNT_BIN1 ,  CPM_COUNT_BIN2 ,  CPM_COUNT_BIN3 ,  TERMINAL_CAPB ,  MAKE , TBLCOUNTRY.ACRONYM_2DIGIT as IBAN_CTRY_CODE ,BRANCH_CODE, AEP.LOG_TYPE FROM    TBLATM INNER JOIN ATM_EXTENDED_PROFILE AEP ON TBLATM.ATMID = AEP.ATM_ID, TBLINSTITUTION , TBLCOUNTRY  WHERE   TBLATM.INSTITUTIONID = TBLINSTITUTION.INSTITUTIONID AND TBLATM.ATMID = '0225' AND TBLCOUNTRY.COUNTRY_CODE = TBLINSTITUTION.COUNTRYCODE
+10:57:48.906 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964016 Start execute
+10:57:48.908 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964016 End executed
+10:57:48.908 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964016 Number of rows returned from database = 1
+10:57:48.908 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	022539941028964016 Information as it is retrieved from the database  ATMID 0225, DISPLAY_ID 0225, IP 10.100.53.138, ATMTYPE TCPIP, LOCATION PANCHOGOR AGRI. UNIT ATM 825          BD, OWNER CASH ADVANCE ATM(PANCHOGOR AGRICULTURE), APPL_INDEX 1, APPL_TYPE NDC, CONFIG_LOADED Y, KEY_FLAG 3, CAS1_DENOM 500, CAS2_DENOM 500, CAS3_DENOM 1000, CAS4_DENOM 1000, CAS1_CURR_CODE 050, CAS2_CURR_CODE 050, CAS3_CURR_CODE 050, CAS4_CURR_CODE 050, CAS1_NOTES_TYPE 0, CAS2_NOTES_TYPE 0, CAS3_NOTES_TYPE 0, CAS4_NOTES_TYPE 0, DISP_LIMIT 0, CONFIG_FILE_NAME BRACEMV80, CAS1_NOTES_LEFT 499, CAS2_NOTES_LEFT 495, CAS3_NOTES_LEFT 499, CAS4_NOTES_LEFT 497, NOTES_REJECTED 0, CASS1_NOTES_DISPENSED 0, CASS2_NOTES_DISPENSED 0, CASS3_NOTES_DISPENSED 0, CASS4_NOTES_DISPENSED 0, CAS1_NOTES_REJECTED 1, CAS2_NOTES_REJECTED 5, CAS3_NOTES_REJECTED 1, CAS4_NOTES_REJECTED 3, CASS1_THRESHOLD 200, CASS2_THRESHOLD 200, CASS3_THRESHOLD 200, CASS4_THRESHOLD 200, BNA_NOTES_REFUNDED 0, BNA_NOTES_REJECTED 0, BNA_NOTES_ENCASHED 0, BNA_NOTES_ESCROWED 0, TRAN_COUNT 58836, CARDS_CAPTURED_COUNT 0, COMMS_STATUS 1, STATE 3, STATE_REASON 8, DOWNLOAD_PERCENT 100, APPL_DRIVER NDC0225, COMMS_DRIVER 9656, OWNER_BIN 720000, BRANCH_CODE 5101, MAX_NOTES_PRESENTED 80, INSTITUTIONID 0001, INTERNAL_BRANCH_ID 2421, BASECURR 050, TIMEZONE +0, OPERATOR_CLOSE 0, DISPENSE_ALGO BALANCE_DISPENSE, BANK_IDENTIFIER_CODE BRAC, USE_TVN , AMT_ENTRY_FLD_LEN , LUNO_LEN 3, CPM_COUNT_BIN1 0, CPM_COUNT_BIN2 0, CPM_COUNT_BIN3 0, TERMINAL_CAPB 1100010000, MAKE GRG, IBAN_CTRY_CODE BG, BRANCH_CODE 5101, LOG_TYPE 2, 
+10:57:48.909 	DEBUG 	dbconnmgr.cpp      	0482 	executeQuery   	022539941028964016 DB hit attempt [1]
+10:57:48.909 	DEBUG 	dbconnmgr.cpp      	0319 	dbHitForSingle 	022539941028964016 SELECT CITY_NAME FROM IRIS_LOOKUP.CITY WHERE CITY_ID ='825'
+10:57:48.909 	DEBUG 	dbconnmgr.cpp      	0416 	dbHitForSingle 	022539941028964016 Information as it is retrieved from the database  CITY_NAME PANCHOGOR, 
+10:57:48.910 	DEBUG 	ATM.cpp            	0961 	GetATMByID     	022539941028964016 mcurrentAtmRecord->mCurrentAtmState [8] DB State[3]
+10:57:48.910 	DEBUG 	ATM.cpp            	0970 	GetATMByID     	022539941028964016 atm found with id [0225]
+10:57:48.910 	DEBUG 	ATM.cpp            	0974 	GetATMByID     	022539941028964016 Location [PANCHOGOR AGRI. UNIT ATM 825          BD]
+10:57:48.910 	DEBUG 	ATM.cpp            	0978 	GetATMByID     	022539941028964016 Location [PANCHOGOR AGRI. UNIT ATM]
+10:57:48.910 	DEBUG 	ATM.cpp            	0982 	GetATMByID     	022539941028964016 Location [PANCHOGOR]
+10:57:48.910 	DEBUG 	ATM.cpp            	0986 	GetATMByID     	022539941028964016 Location [BD]
+10:57:48.910 	DEBUG 	ATM.cpp            	0990 	GetATMByID     	022539941028964016 Branch [5101]
+10:57:48.910 	DEBUG 	ATM.cpp            	0994 	GetATMByID     	022539941028964016 Branch [1100010000]
+10:57:48.910 	DEBUG 	ATM.cpp            	0731 	LoadATMProfile 	022539941028964016 mApplIndex[1]
+10:57:48.910 	DEBUG 	ATM.cpp            	0732 	LoadATMProfile 	022539941028964016 Config Flag [Y] Key Flag [3]
+10:57:48.910 	DEBUG 	ATM.cpp            	0736 	LoadATMProfile 	022539941028964016 mStrDispenseAlgo[BALANCE_DISPENSE]
+10:57:48.910 	DEBUG 	ATM.cpp            	0907 	LoadCassInfo   	022539941028964016 LOADED CASS INFO
+10:57:48.910 	DEBUG 	ATM.cpp            	0747 	LoadKeys       	022539941028964016 mStrInstitutionID[0001] mStrAtmId [0225]
+10:57:48.910 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964016    SELECT COMMS_KEY, MASTER_KEY, DOWNLOAD_KEY     FROM TBLCFGCHANNELKEY, TBLCFGCHANNEL     WHERE TBLCFGCHANNEL.CHANNELNAME = 'ATM'     AND   TBLCFGCHANNELKEY.CHANNEL_ID = TBLCFGCHANNEL.CHANNELID     AND   TBLCFGCHANNELKEY.INSTITUTIONID ='0001'     AND   TBLCFGCHANNELKEY.ACQUIRER_ID ='0225'     AND ROWNUM = 1
+10:57:48.910 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964016 Start execute
+10:57:48.911 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964016 End executed
+10:57:48.911 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964016 Number of rows returned from database = 1
+10:57:48.911 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	022539941028964016 Information as it is retrieved from the database  COMMS_KEY 3D8EB5C0C526457CD0BE60B50F3AD01F, MASTER_KEY 170A4025A1E588BCCED41E57647FB938, DOWNLOAD_KEY D00509C72C8C59654F10D23C4C97EE20, 
+10:57:48.911 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964016 SELECT COMPONENTID AS DEVICE_ID ,  DEVICE_SHORTNAME AS DEVICE_NAME ,  IS_FATAL_DEVICE AS IS_FATAL ,  DEVICESUBTYPE AS DEVICE_SUB_TYPE    FROM TBLATMCOMPONENT    WHERE ATMID = '0225'    AND IS_FATAL_DEVICE = '1' 
+10:57:48.911 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964016 Start execute
+10:57:48.912 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964016 End executed
+10:57:48.912 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964016 Number of rows returned from database = 4
+10:57:48.912 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	022539941028964016 Information as it is retrieved from the database  DEVICE_ID 27, DEVICE_NAME EJ, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 11, DEVICE_NAME ENCR, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 3, DEVICE_NAME MCRW, IS_FATAL 1, DEVICE_SUB_TYPE , DEVICE_ID 4, DEVICE_NAME DISP, IS_FATAL 1, DEVICE_SUB_TYPE , 
+10:57:48.912 	DEBUG 	ATM.cpp            	1112 	LoadFatalDevic 	022539941028964016 # of fatal devices [4]
+10:57:48.912 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	022539941028964016 temp<27>
+10:57:48.912 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	022539941028964016 sDeviceName<EJ>
+10:57:48.912 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	022539941028964016 mDevicesShortName[iDeviceId]<EJ>
+10:57:48.912 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	022539941028964016 DEVICE_ID = [27] DEVICE_NAME = [EJ] IS_FATAL = [1]
+10:57:48.912 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	022539941028964016 temp<11>
+10:57:48.912 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	022539941028964016 sDeviceName<ENCR>
+10:57:48.912 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	022539941028964016 mDevicesShortName[iDeviceId]<ENCR>
+10:57:48.912 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	022539941028964016 DEVICE_ID = [11] DEVICE_NAME = [ENCR] IS_FATAL = [1]
+10:57:48.912 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	022539941028964016 temp<3>
+10:57:48.912 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	022539941028964016 sDeviceName<MCRW>
+10:57:48.912 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	022539941028964016 mDevicesShortName[iDeviceId]<MCRW>
+10:57:48.912 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	022539941028964016 DEVICE_ID = [3] DEVICE_NAME = [MCRW] IS_FATAL = [1]
+10:57:48.912 	ERROR 	ATM.cpp            	1164 	LoadFatalDevic 	022539941028964016 temp<4>
+10:57:48.912 	ERROR 	ATM.cpp            	1165 	LoadFatalDevic 	022539941028964016 sDeviceName<DISP>
+10:57:48.912 	ERROR 	ATM.cpp            	1166 	LoadFatalDevic 	022539941028964016 mDevicesShortName[iDeviceId]<DISP>
+10:57:48.912 	INFO 	ATM.cpp            	1184 	LoadFatalDevic 	022539941028964016 DEVICE_ID = [4] DEVICE_NAME = [DISP] IS_FATAL = [1]
+10:57:48.912 	DEBUG 	ATM.cpp            	0535 	LoadATMDetails 	022539941028964016 [MAX_NOTES_PRESENTED] = [BRACEMV80]
+10:57:48.912 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964016 SELECT BNA_TEMPL_ID ,  BNA_TEMPL_CURR_CODE ,  BNA_TEMPL_DENOM ,  NVL(BNA_NOTES_DEP,'0') AS BNA_NOTES_DEP   FROM TBLATMBNATEMPL    WHERE ATM_ID ='0225'
+10:57:48.912 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964016 Start execute
+10:57:48.913 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964016 End executed
+10:57:48.913 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964016 Number of rows returned from database = 0
+10:57:48.913 	ERROR 	ATMDBHandler.cpp   	0835 	LoadBNATemplat 	022539941028964016 No BNA template data for ATM ID[0225]
+10:57:48.913 	DEBUG 	ATM.cpp            	1357 	GetBNATempl    	022539941028964016 # of bna templates [0]
+10:57:48.914 	DEBUG 	dbconnmgr.cpp      	0560 	dbHitForMultip 	022539941028964016 SELECT COMPONENTID AS DEVICE_ID ,  ERROR_SEVERITY AS FITNESS ,  SUPPLY_STATUS AS SUPPLIES_STATUS ,  DEVICE_SHORTNAME AS DEVICE_NAME ,  DEVICESUBTYPE AS DEVICE_SUB_TYPE    FROM TBLATMCOMPONENT    WHERE ATMID ='0225'
+10:57:48.914 	INFO 	dbconnmgr.cpp      	0569 	dbHitForMultip 	022539941028964016 Start execute
+10:57:48.914 	INFO 	dbconnmgr.cpp      	0578 	dbHitForMultip 	022539941028964016 End executed
+10:57:48.914 	DEBUG 	dbconnmgr.cpp      	0657 	dbHitForMultip 	022539941028964016 Number of rows returned from database = 11
+10:57:48.914 	DEBUG 	dbconnmgr.cpp      	0664 	dbHitForMultip 	022539941028964016 Information as it is retrieved from the database  DEVICE_ID 27, FITNESS , SUPPLIES_STATUS , DEVICE_NAME EJ, DEVICE_SUB_TYPE , DEVICE_ID 0, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME TODC, DEVICE_SUB_TYPE , DEVICE_ID 1, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME HOC, DEVICE_SUB_TYPE , DEVICE_ID 11, FITNESS 0, SUPPLIES_STATUS , DEVICE_NAME ENCR, DEVICE_SUB_TYPE , DEVICE_ID 3, FITNESS 0, SUPPLIES_STATUS 1, DEVICE_NAME MCRW, DEVICE_SUB_TYPE , DEVICE_ID 6, FITNESS 0, SUPPLIES_STATUS 1111, DEVICE_NAME RCPT, DEVICE_SUB_TYPE , DEVICE_ID 7, FITNESS 0, SUPPLIES_STATUS 111, DEVICE_NAME JRNL, DEVICE_SUB_TYPE , DEVICE_ID 4, FITNESS 00000, SUPPLIES_STATUS 12212, DEVICE_NAME DISP, DEVICE_SUB_TYPE , DEVICE_ID 1005, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME EYE_DISK_1, DEVICE_SUB_TYPE , DEVICE_ID 1006, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME EYE_DISK_2, DEVICE_SUB_TYPE , DEVICE_ID 2, FITNESS 12321, SUPPLIES_STATUS , DEVICE_NAME SYSDISK, DEVICE_SUB_TYPE , 
+10:57:48.915 	DEBUG 	ATM.cpp            	1215 	LoadHWFitness  	022539941028964016 # of devices [11]
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [27] DEVICE_NAME = [EJ]  FITNESS = [] SUPPLIES_STATUS = []
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [0] DEVICE_NAME = [TODC]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [1] DEVICE_NAME = [HOC]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [11] DEVICE_NAME = [ENCR]  FITNESS = [0] SUPPLIES_STATUS = []
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [3] DEVICE_NAME = [MCRW]  FITNESS = [0] SUPPLIES_STATUS = [1]
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [6] DEVICE_NAME = [RCPT]  FITNESS = [0] SUPPLIES_STATUS = [1111]
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [7] DEVICE_NAME = [JRNL]  FITNESS = [0] SUPPLIES_STATUS = [111]
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [4] DEVICE_NAME = [DISP]  FITNESS = [00000] SUPPLIES_STATUS = [12212]
+10:57:48.915 	ERROR 	ATM.cpp            	1257 	LoadHWFitness  	022539941028964016 invalid device id: DEVICE_ID = [1005] DEVICE_NAME = [EYE_DISK_1] 
+10:57:48.915 	ERROR 	ATM.cpp            	1257 	LoadHWFitness  	022539941028964016 invalid device id: DEVICE_ID = [1006] DEVICE_NAME = [EYE_DISK_2] 
+10:57:48.915 	INFO 	ATM.cpp            	1281 	LoadHWFitness  	022539941028964016 DEVICE_ID = [2] DEVICE_NAME = [SYSDISK]  FITNESS = [12321] SUPPLIES_STATUS = []
+10:57:48.915 	INFO 	ATM.cpp            	0555 	LoadATMDetails 	022539941028964016 comms driver [9656] notes left - 1 [499] notes left - 2 [495] notes curr - 1 [50] notes curr - 1 [50] key flag [3] comms status [1] state [3]
+10:57:48.915 	DEBUG 	ATM.cpp            	1042 	SetCurrentATM  	022539941028964016 ATM ID [0225] found in mATMs_ map
+10:57:48.915 	INFO 	UserCommandManager 	0714 	ProcessATMOpen 	022539941028964016 0225
+10:57:48.915 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964016 Updated in NDCHandlerMap_ map
+10:57:48.915 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964016 NDCHandler serialized object saved in [126] microsec with size[6084]
+10:57:51.452 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964016 logid: 022539941028964017
+10:57:51.452 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964017 DumpMsgHandler Starts..
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [ATM_ID] = []
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [FROMQUEUENAME] = [iris_NDC32]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [FROM_MODULE] = [NDC_ATM]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [LOG_ID] = [022539941028964017]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [LOG_LEVEL] = [2]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [MESSAGEPRIORITY] = [0]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [MESSAGE_FORMAT] = [ATM]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [SOURCE_CHANNEL_ID] = [41]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [SOURCE_NETWORK_ID] = [3763]
+10:57:51.452 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964017 [SOURCE_QUEUE] = [9656]
+10:57:51.452 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964017 DumpMsgHandler Ends..
+10:57:51.452 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964017 Source channel ID: 41
+10:57:51.452 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964017 Source network ID: 3763
+10:57:51.452 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964017 Source queue ID: 9656
+10:57:51.452 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964017 ATM ID referred last time was[0225], no need to restored state
+10:57:51.452 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964017 message source: ATM
+10:57:51.452 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964017 Updating Last Message Status
+10:57:51.452 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964017 Last Message DateTime
+10:57:51.452 	INFO 	NDCParser.cpp      	0391 	ParseNDCMsgFro 	022539941028964017 Message Type : Unsolicited Status Message
+10:57:51.452 	ERROR 	NDCParser.cpp      	0539 	ParseUnsolicit 	022539941028964017 By Passing LUNO,If Present
+10:57:51.452 	INFO 	NDCParser.cpp      	0642 	ParseDeviceFau 	022539941028964017 g1: Device Identification Graphic = Cash Handler
+10:57:51.452 	DEBUG 	CashHandlerStatus. 	0143 	ParseCashHandl 	022539941028964017 g2/e2 tran/device status [000000000]
+10:57:51.452 	DEBUG 	CashHandlerStatus. 	0146 	ParseCashHandl 	022539941028964017 tran/device status: successful operation
+10:57:51.453 	INFO 	CashHandlerStatus. 	0171 	ParseCashHandl 	022539941028964017 g2/e2 contains notes dispense count
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0215 	ParseCashHandl 	022539941028964017 tran/device status (g2/e2) [000000000]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0218 	ParseCashHandl 	022539941028964017 notes dispensed from cassette-1 (g2/e2) [00]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0221 	ParseCashHandl 	022539941028964017 notes dispensed from cassette-2 (g2/e2) [00]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0224 	ParseCashHandl 	022539941028964017 notes dispensed from cassette-3 (g2/e2) [00]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0227 	ParseCashHandl 	022539941028964017 notes dispensed from cassette-4 (g2/e2) [00]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0266 	ParseCashHandl 	022539941028964017 error severity complete (g3/e3) [0]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0269 	ParseCashHandl 	022539941028964017 error severity for cassette-1 (g3/e3) [0]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0272 	ParseCashHandl 	022539941028964017 error severity for cassette-2 (g3/e3) [0]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0275 	ParseCashHandl 	022539941028964017 error severity for cassette-3 (g3/e3) [0]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0278 	ParseCashHandl 	022539941028964017 error severity for cassette-4 (g3/e3) [0]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0313 	ParseCashHandl 	022539941028964017 diagnostic status (g4/e4) [0000]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0351 	ParseCashHandl 	022539941028964017 supplies status of reject bin (g5/e5) [1]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0354 	ParseCashHandl 	022539941028964017 supplies status of cassette-1 (g5/e5) [2]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0357 	ParseCashHandl 	022539941028964017 supplies status of cassette-2 (g5/e5) [2]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0360 	ParseCashHandl 	022539941028964017 supplies status of cassette-3 (g5/e5) [1]
+10:57:51.453 	DEBUG 	CashHandlerStatus. 	0363 	ParseCashHandl 	022539941028964017 supplies status of cassette-4 (g5/e5) [2]
+10:57:51.453 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964017 mode is user mgr
+10:57:51.453 	DEBUG 	CustTransactionHan 	0088 	DoTransaction  	022539941028964017 m_NDCCurrentTran.TranResponse  []
+10:57:51.453 	DEBUG 	TransactionHandler 	0335 	DoTransaction  	022539941028964017 BIOMETRIC verification  [0]
+10:57:51.453 	DEBUG 	TransactionHandler 	0336 	DoTransaction  	022539941028964017 BIOMETRIC verification  [0]
+10:57:51.453 	INFO 	TransactionHandler 	0388 	DoTransaction  	022539941028964017 unsol status message received
+10:57:51.453 	DEBUG 	TransactionHandler 	1808 	ProcessUnSolMs 	022539941028964017 device fault
+10:57:51.453 	WARN 	TransactionHandler 	1837 	ProcessUnSolMs 	022539941028964017 successful operation with exceptions
+10:57:51.453 	DEBUG 	StatusHandler.cpp  	0034 	ProcessStatusM 	022539941028964017 device fault
+10:57:51.453 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964017 Updated in NDCHandlerMap_ map
+10:57:51.453 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964017 NDCHandler serialized object saved in [148] microsec with size[6084]
+10:57:51.846 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964017 logid: 022539941028964018
+10:57:51.846 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964018 DumpMsgHandler Starts..
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [ATM_ID] = []
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [FROMQUEUENAME] = [iris_NDC32]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [FROM_MODULE] = [NDC_ATM]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [LOG_ID] = [022539941028964018]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [LOG_LEVEL] = [2]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [MESSAGEPRIORITY] = [0]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [MESSAGE_FORMAT] = [ATM]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [SOURCE_CHANNEL_ID] = [41]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [SOURCE_NETWORK_ID] = [3763]
+10:57:51.846 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964018 [SOURCE_QUEUE] = [9656]
+10:57:51.846 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964018 DumpMsgHandler Ends..
+10:57:51.846 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964018 Source channel ID: 41
+10:57:51.846 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964018 Source network ID: 3763
+10:57:51.846 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964018 Source queue ID: 9656
+10:57:51.846 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964018 ATM ID referred last time was[0225], no need to restored state
+10:57:51.846 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964018 message source: ATM
+10:57:51.846 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964018 Updating Last Message Status
+10:57:51.846 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964018 Last Message DateTime
+10:57:51.846 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964018 mode is IDLE
+10:57:51.846 	INFO 	ATM.cpp            	1711 	SetState       	022539941028964018 mCurrentAtmState[2]
+10:57:51.846 	INFO 	ATM.cpp            	1712 	SetState       	022539941028964018 mAtmStateReason[13]
+10:57:51.846 	INFO 	UserCommandManager 	0435 	ProcessReply   	022539941028964018 Ready9 for OPEN ATM received, ATM marked open
+10:57:51.847 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964018 Updated in NDCHandlerMap_ map
+10:57:51.847 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964018 NDCHandler serialized object saved in [132] microsec with size[6084]
+11:02:51.847 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964018 logid: 
+11:02:51.847 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:02:51.847 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:02:51.847 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:02:51.847 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:02:51.847 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:02:51.847 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:02:51.847 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:02:51.847 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:02:51.847 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:02:51.847 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:02:51.847 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:02:51.847 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:02:51.847 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:02:51.847 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:02:51.847 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:02:51.847 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:02:51.847 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:02:51.847 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:02:51.847 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739941371847-0]
+11:02:51.847 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:02:51.848 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:02:51.848 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [158] microsec with size[6062]
+11:02:52.6 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964027
+11:02:52.6 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964027 DumpMsgHandler Starts..
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [ATM_ID] = []
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [FROMQUEUENAME] = [iris_NDC32]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [FROM_MODULE] = [NDC_ATM]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [LOG_ID] = [022539941028964027]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [LOG_LEVEL] = [2]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [MESSAGEPRIORITY] = [0]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [MESSAGE_FORMAT] = [ATM]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [SOURCE_CHANNEL_ID] = [41]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [SOURCE_NETWORK_ID] = [3763]
+11:02:52.6 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964027 [SOURCE_QUEUE] = [9656]
+11:02:52.6 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964027 DumpMsgHandler Ends..
+11:02:52.6 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964027 Source channel ID: 41
+11:02:52.6 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964027 Source network ID: 3763
+11:02:52.6 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964027 Source queue ID: 9656
+11:02:52.6 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964027 ATM ID referred last time was[0225], no need to restored state
+11:02:52.6 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964027 message source: ATM
+11:02:52.6 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964027 Updating Last Message Status
+11:02:52.6 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964027 Last Message DateTime
+11:02:52.6 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964027 f: Status Descriptor = Terminal State
+11:02:52.6 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964027 g: Parsing Terminal State
+11:02:52.7 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964027 g1: Message Identifier = Send Config Info
+11:02:52.7 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964027 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964027 inside
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964027 test-1
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964027 calling setvariable
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964027 test-2
+11:02:52.7 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964027 bna not configured
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964027 config info ok
+11:02:52.7 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964027 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:02:52.7 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964027 status [000000111111]
+11:02:52.7 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964027 inactive
+11:02:52.7 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964027 inactive
+11:02:52.7 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964027 inactive
+11:02:52.7 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964027 inactive
+11:02:52.7 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964027 out
+11:02:52.7 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964027 out
+11:02:52.7 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964027 in
+11:02:52.7 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964027 in
+11:02:52.7 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964027 in
+11:02:52.7 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964027 in
+11:02:52.7 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964027 in
+11:02:52.7 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964027 mode is user mgr
+11:02:52.7 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964027 MODE IS 1
+11:02:52.7 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964027 Hardware Config info Message Receive 
+11:02:52.7 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964027 last state Reason [13]
+11:02:52.7 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964027 Updated in NDCHandlerMap_ map
+11:02:52.7 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964027 NDCHandler serialized object saved in [149] microsec with size[6084]
+11:07:52.7 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964027 logid: 
+11:07:52.7 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:07:52.7 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:07:52.7 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:07:52.7 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:07:52.7 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:07:52.7 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:07:52.7 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:07:52.7 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:07:52.7 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:07:52.7 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:07:52.7 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:07:52.7 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:07:52.7 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:07:52.7 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:07:52.7 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:07:52.7 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:07:52.7 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:07:52.7 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:07:52.7 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739941672007-0]
+11:07:52.7 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:07:52.8 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:07:52.8 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [165] microsec with size[6062]
+11:07:52.185 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964031
+11:07:52.185 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964031 DumpMsgHandler Starts..
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [ATM_ID] = []
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [FROMQUEUENAME] = [iris_NDC32]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [FROM_MODULE] = [NDC_ATM]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [LOG_ID] = [022539941028964031]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [LOG_LEVEL] = [2]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [MESSAGEPRIORITY] = [0]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [MESSAGE_FORMAT] = [ATM]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [SOURCE_CHANNEL_ID] = [41]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [SOURCE_NETWORK_ID] = [3763]
+11:07:52.185 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964031 [SOURCE_QUEUE] = [9656]
+11:07:52.185 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964031 DumpMsgHandler Ends..
+11:07:52.185 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964031 Source channel ID: 41
+11:07:52.185 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964031 Source network ID: 3763
+11:07:52.185 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964031 Source queue ID: 9656
+11:07:52.185 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964031 ATM ID referred last time was[0225], no need to restored state
+11:07:52.185 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964031 message source: ATM
+11:07:52.185 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964031 Updating Last Message Status
+11:07:52.185 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964031 Last Message DateTime
+11:07:52.185 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964031 f: Status Descriptor = Terminal State
+11:07:52.185 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964031 g: Parsing Terminal State
+11:07:52.185 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964031 g1: Message Identifier = Send Config Info
+11:07:52.186 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964031 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964031 inside
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964031 test-1
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964031 calling setvariable
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964031 test-2
+11:07:52.186 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964031 bna not configured
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964031 config info ok
+11:07:52.186 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964031 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:07:52.186 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964031 status [000000111111]
+11:07:52.186 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964031 inactive
+11:07:52.186 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964031 inactive
+11:07:52.186 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964031 inactive
+11:07:52.186 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964031 inactive
+11:07:52.186 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964031 out
+11:07:52.186 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964031 out
+11:07:52.186 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964031 in
+11:07:52.186 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964031 in
+11:07:52.186 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964031 in
+11:07:52.186 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964031 in
+11:07:52.186 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964031 in
+11:07:52.186 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964031 mode is user mgr
+11:07:52.186 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964031 MODE IS 1
+11:07:52.186 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964031 Hardware Config info Message Receive 
+11:07:52.186 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964031 last state Reason [13]
+11:07:52.186 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964031 Updated in NDCHandlerMap_ map
+11:07:52.186 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964031 NDCHandler serialized object saved in [148] microsec with size[6084]
+11:12:52.185 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964031 logid: 
+11:12:52.186 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:12:52.186 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:12:52.186 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:12:52.186 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:12:52.186 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:12:52.186 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:12:52.186 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:12:52.186 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:12:52.186 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:12:52.186 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:12:52.186 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:12:52.186 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:12:52.186 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:12:52.186 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:12:52.186 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:12:52.186 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:12:52.186 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:12:52.186 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:12:52.186 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739941972185-0]
+11:12:52.186 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:12:52.186 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:12:52.186 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [148] microsec with size[6062]
+11:12:52.306 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964035
+11:12:52.306 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964035 DumpMsgHandler Starts..
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [ATM_ID] = []
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [FROMQUEUENAME] = [iris_NDC32]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [FROM_MODULE] = [NDC_ATM]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [LOG_ID] = [022539941028964035]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [LOG_LEVEL] = [2]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [MESSAGEPRIORITY] = [0]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [MESSAGE_FORMAT] = [ATM]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [SOURCE_CHANNEL_ID] = [41]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [SOURCE_NETWORK_ID] = [3763]
+11:12:52.306 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964035 [SOURCE_QUEUE] = [9656]
+11:12:52.306 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964035 DumpMsgHandler Ends..
+11:12:52.306 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964035 Source channel ID: 41
+11:12:52.306 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964035 Source network ID: 3763
+11:12:52.306 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964035 Source queue ID: 9656
+11:12:52.306 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964035 ATM ID referred last time was[0225], no need to restored state
+11:12:52.306 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964035 message source: ATM
+11:12:52.306 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964035 Updating Last Message Status
+11:12:52.306 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964035 Last Message DateTime
+11:12:52.306 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964035 f: Status Descriptor = Terminal State
+11:12:52.306 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964035 g: Parsing Terminal State
+11:12:52.306 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964035 g1: Message Identifier = Send Config Info
+11:12:52.307 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964035 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964035 inside
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964035 test-1
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964035 calling setvariable
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964035 test-2
+11:12:52.307 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964035 bna not configured
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964035 config info ok
+11:12:52.307 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964035 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:12:52.307 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964035 status [000000111111]
+11:12:52.307 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964035 inactive
+11:12:52.307 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964035 inactive
+11:12:52.307 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964035 inactive
+11:12:52.307 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964035 inactive
+11:12:52.307 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964035 out
+11:12:52.307 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964035 out
+11:12:52.307 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964035 in
+11:12:52.307 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964035 in
+11:12:52.307 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964035 in
+11:12:52.307 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964035 in
+11:12:52.307 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964035 in
+11:12:52.307 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964035 mode is user mgr
+11:12:52.307 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964035 MODE IS 1
+11:12:52.307 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964035 Hardware Config info Message Receive 
+11:12:52.307 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964035 last state Reason [13]
+11:12:52.307 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964035 Updated in NDCHandlerMap_ map
+11:12:52.307 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964035 NDCHandler serialized object saved in [131] microsec with size[6084]
+11:17:52.307 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964035 logid: 
+11:17:52.307 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:17:52.307 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:17:52.307 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:17:52.307 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:17:52.307 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:17:52.307 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:17:52.307 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:17:52.307 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:17:52.307 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:17:52.307 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:17:52.307 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:17:52.307 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:17:52.307 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:17:52.307 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:17:52.307 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:17:52.307 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:17:52.307 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:17:52.307 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:17:52.307 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739942272307-0]
+11:17:52.307 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:17:52.307 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:17:52.308 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [152] microsec with size[6062]
+11:17:52.468 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964039
+11:17:52.468 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964039 DumpMsgHandler Starts..
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [ATM_ID] = []
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [FROMQUEUENAME] = [iris_NDC32]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [FROM_MODULE] = [NDC_ATM]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [LOG_ID] = [022539941028964039]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [LOG_LEVEL] = [2]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [MESSAGEPRIORITY] = [0]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [MESSAGE_FORMAT] = [ATM]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [SOURCE_CHANNEL_ID] = [41]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [SOURCE_NETWORK_ID] = [3763]
+11:17:52.468 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964039 [SOURCE_QUEUE] = [9656]
+11:17:52.468 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964039 DumpMsgHandler Ends..
+11:17:52.468 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964039 Source channel ID: 41
+11:17:52.468 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964039 Source network ID: 3763
+11:17:52.468 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964039 Source queue ID: 9656
+11:17:52.468 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964039 ATM ID referred last time was[0225], no need to restored state
+11:17:52.468 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964039 message source: ATM
+11:17:52.468 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964039 Updating Last Message Status
+11:17:52.468 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964039 Last Message DateTime
+11:17:52.468 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964039 f: Status Descriptor = Terminal State
+11:17:52.468 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964039 g: Parsing Terminal State
+11:17:52.468 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964039 g1: Message Identifier = Send Config Info
+11:17:52.468 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964039 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964039 inside
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964039 test-1
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964039 calling setvariable
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964039 test-2
+11:17:52.469 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964039 bna not configured
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964039 config info ok
+11:17:52.469 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964039 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:17:52.469 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964039 status [000000111111]
+11:17:52.469 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964039 inactive
+11:17:52.469 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964039 inactive
+11:17:52.469 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964039 inactive
+11:17:52.469 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964039 inactive
+11:17:52.469 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964039 out
+11:17:52.469 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964039 out
+11:17:52.469 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964039 in
+11:17:52.469 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964039 in
+11:17:52.469 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964039 in
+11:17:52.469 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964039 in
+11:17:52.469 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964039 in
+11:17:52.469 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964039 mode is user mgr
+11:17:52.469 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964039 MODE IS 1
+11:17:52.469 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964039 Hardware Config info Message Receive 
+11:17:52.469 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964039 last state Reason [13]
+11:17:52.469 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964039 Updated in NDCHandlerMap_ map
+11:17:52.469 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964039 NDCHandler serialized object saved in [141] microsec with size[6084]
+11:22:52.469 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964039 logid: 
+11:22:52.469 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:22:52.469 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:22:52.469 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:22:52.469 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:22:52.469 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:22:52.469 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:22:52.469 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:22:52.469 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:22:52.469 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:22:52.469 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:22:52.469 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:22:52.469 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:22:52.469 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:22:52.469 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:22:52.469 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:22:52.469 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:22:52.469 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:22:52.469 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:22:52.469 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739942572469-0]
+11:22:52.469 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:22:52.469 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:22:52.469 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [147] microsec with size[6062]
+11:22:52.581 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964043
+11:22:52.581 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964043 DumpMsgHandler Starts..
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [ATM_ID] = []
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [FROMQUEUENAME] = [iris_NDC32]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [FROM_MODULE] = [NDC_ATM]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [LOG_ID] = [022539941028964043]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [LOG_LEVEL] = [2]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [MESSAGEPRIORITY] = [0]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [MESSAGE_FORMAT] = [ATM]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [SOURCE_CHANNEL_ID] = [41]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [SOURCE_NETWORK_ID] = [3763]
+11:22:52.581 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964043 [SOURCE_QUEUE] = [9656]
+11:22:52.581 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964043 DumpMsgHandler Ends..
+11:22:52.581 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964043 Source channel ID: 41
+11:22:52.581 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964043 Source network ID: 3763
+11:22:52.581 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964043 Source queue ID: 9656
+11:22:52.581 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964043 ATM ID referred last time was[0225], no need to restored state
+11:22:52.581 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964043 message source: ATM
+11:22:52.581 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964043 Updating Last Message Status
+11:22:52.581 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964043 Last Message DateTime
+11:22:52.581 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964043 f: Status Descriptor = Terminal State
+11:22:52.581 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964043 g: Parsing Terminal State
+11:22:52.582 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964043 g1: Message Identifier = Send Config Info
+11:22:52.582 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964043 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964043 inside
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964043 test-1
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964043 calling setvariable
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964043 test-2
+11:22:52.582 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964043 bna not configured
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964043 config info ok
+11:22:52.582 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964043 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:22:52.582 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964043 status [000000111111]
+11:22:52.582 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964043 inactive
+11:22:52.582 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964043 inactive
+11:22:52.582 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964043 inactive
+11:22:52.582 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964043 inactive
+11:22:52.582 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964043 out
+11:22:52.582 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964043 out
+11:22:52.582 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964043 in
+11:22:52.582 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964043 in
+11:22:52.582 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964043 in
+11:22:52.582 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964043 in
+11:22:52.582 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964043 in
+11:22:52.582 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964043 mode is user mgr
+11:22:52.582 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964043 MODE IS 1
+11:22:52.582 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964043 Hardware Config info Message Receive 
+11:22:52.582 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964043 last state Reason [13]
+11:22:52.582 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964043 Updated in NDCHandlerMap_ map
+11:22:52.582 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964043 NDCHandler serialized object saved in [144] microsec with size[6084]
+11:27:52.585 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964043 logid: 
+11:27:52.585 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:27:52.585 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:27:52.585 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:27:52.585 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:27:52.585 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:27:52.585 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:27:52.585 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:27:52.585 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:27:52.585 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:27:52.585 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:27:52.585 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:27:52.585 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:27:52.585 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:27:52.585 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:27:52.585 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:27:52.585 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:27:52.585 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:27:52.585 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:27:52.585 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739942872585-0]
+11:27:52.585 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:27:52.586 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:27:52.586 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [158] microsec with size[6062]
+11:27:52.675 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964047
+11:27:52.675 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964047 DumpMsgHandler Starts..
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [ATM_ID] = []
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [FROMQUEUENAME] = [iris_NDC32]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [FROM_MODULE] = [NDC_ATM]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [LOG_ID] = [022539941028964047]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [LOG_LEVEL] = [2]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [MESSAGEPRIORITY] = [0]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [MESSAGE_FORMAT] = [ATM]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [SOURCE_CHANNEL_ID] = [41]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [SOURCE_NETWORK_ID] = [3763]
+11:27:52.675 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964047 [SOURCE_QUEUE] = [9656]
+11:27:52.675 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964047 DumpMsgHandler Ends..
+11:27:52.675 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964047 Source channel ID: 41
+11:27:52.675 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964047 Source network ID: 3763
+11:27:52.675 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964047 Source queue ID: 9656
+11:27:52.675 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964047 ATM ID referred last time was[0225], no need to restored state
+11:27:52.675 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964047 message source: ATM
+11:27:52.675 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964047 Updating Last Message Status
+11:27:52.675 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964047 Last Message DateTime
+11:27:52.675 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964047 f: Status Descriptor = Terminal State
+11:27:52.675 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964047 g: Parsing Terminal State
+11:27:52.675 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964047 g1: Message Identifier = Send Config Info
+11:27:52.676 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964047 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964047 inside
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964047 test-1
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964047 calling setvariable
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964047 test-2
+11:27:52.676 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964047 bna not configured
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964047 config info ok
+11:27:52.676 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964047 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:27:52.676 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964047 status [000000111111]
+11:27:52.676 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964047 inactive
+11:27:52.676 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964047 inactive
+11:27:52.676 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964047 inactive
+11:27:52.676 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964047 inactive
+11:27:52.676 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964047 out
+11:27:52.676 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964047 out
+11:27:52.676 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964047 in
+11:27:52.676 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964047 in
+11:27:52.676 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964047 in
+11:27:52.676 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964047 in
+11:27:52.676 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964047 in
+11:27:52.676 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964047 mode is user mgr
+11:27:52.676 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964047 MODE IS 1
+11:27:52.676 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964047 Hardware Config info Message Receive 
+11:27:52.676 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964047 last state Reason [13]
+11:27:52.676 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964047 Updated in NDCHandlerMap_ map
+11:27:52.676 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964047 NDCHandler serialized object saved in [134] microsec with size[6084]
+11:32:52.676 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964047 logid: 
+11:32:52.676 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:32:52.676 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:32:52.676 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:32:52.676 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:32:52.676 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:32:52.676 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:32:52.676 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:32:52.676 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:32:52.676 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:32:52.676 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:32:52.676 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:32:52.676 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:32:52.676 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:32:52.676 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:32:52.676 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:32:52.676 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:32:52.676 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:32:52.676 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:32:52.676 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739943172676-0]
+11:32:52.676 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:32:52.677 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:32:52.677 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [161] microsec with size[6062]
+11:32:52.781 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964051
+11:32:52.781 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964051 DumpMsgHandler Starts..
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [ATM_ID] = []
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [FROMQUEUENAME] = [iris_NDC32]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [FROM_MODULE] = [NDC_ATM]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [LOG_ID] = [022539941028964051]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [LOG_LEVEL] = [2]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [MESSAGEPRIORITY] = [0]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [MESSAGE_FORMAT] = [ATM]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [SOURCE_CHANNEL_ID] = [41]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [SOURCE_NETWORK_ID] = [3763]
+11:32:52.781 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964051 [SOURCE_QUEUE] = [9656]
+11:32:52.781 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964051 DumpMsgHandler Ends..
+11:32:52.781 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964051 Source channel ID: 41
+11:32:52.781 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964051 Source network ID: 3763
+11:32:52.781 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964051 Source queue ID: 9656
+11:32:52.781 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964051 ATM ID referred last time was[0225], no need to restored state
+11:32:52.781 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964051 message source: ATM
+11:32:52.781 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964051 Updating Last Message Status
+11:32:52.781 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964051 Last Message DateTime
+11:32:52.781 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964051 f: Status Descriptor = Terminal State
+11:32:52.781 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964051 g: Parsing Terminal State
+11:32:52.781 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964051 g1: Message Identifier = Send Config Info
+11:32:52.782 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964051 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964051 inside
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964051 test-1
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964051 calling setvariable
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964051 test-2
+11:32:52.782 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964051 bna not configured
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964051 config info ok
+11:32:52.782 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964051 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:32:52.782 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964051 status [000000111111]
+11:32:52.782 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964051 inactive
+11:32:52.782 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964051 inactive
+11:32:52.782 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964051 inactive
+11:32:52.782 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964051 inactive
+11:32:52.782 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964051 out
+11:32:52.782 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964051 out
+11:32:52.782 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964051 in
+11:32:52.782 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964051 in
+11:32:52.782 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964051 in
+11:32:52.782 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964051 in
+11:32:52.782 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964051 in
+11:32:52.782 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964051 mode is user mgr
+11:32:52.782 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964051 MODE IS 1
+11:32:52.782 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964051 Hardware Config info Message Receive 
+11:32:52.782 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964051 last state Reason [13]
+11:32:52.782 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964051 Updated in NDCHandlerMap_ map
+11:32:52.782 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964051 NDCHandler serialized object saved in [140] microsec with size[6084]
+11:37:52.782 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	022539941028964051 logid: 
+11:37:52.782 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	 DumpMsgHandler Starts..
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_ID] = []
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ATM_PROCESS_GROUP_ID] = [32]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [COMMAND] = [GET_ATM_CONFIG_INFO]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROMQUEUENAME] = [iris_NDC32]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [FROM_MODULE] = [UICM]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [ID] = []
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [MESSAGEPRIORITY] = [0]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_CHANNEL_ID] = [41]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [SOURCE_NETWORK_ID] = [3763]
+11:37:52.782 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	 [LOG_ID] = []
+11:37:52.782 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	 DumpMsgHandler Ends..
+11:37:52.782 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	 Source channel ID: 41
+11:37:52.782 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	 Source network ID: 3763
+11:37:52.782 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	 Source queue ID: 
+11:37:52.782 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	 ATM ID referred last time was[0225], no need to restored state
+11:37:52.782 	INFO 	NDCHandler.cpp     	0758 	ProcessMsg     	 message source: UI
+11:37:52.782 	INFO 	NDCParser.cpp      	0208 	ParseUIMsg     	 ui command [GET_ATM_CONFIG_INFO] for ATM []
+11:37:52.782 	INFO 	UserCommandManager 	0243 	ProcessCommand 	 Got ATM Config Info 
+11:37:52.782 	DEBUG 	TerminalCommand.cp 	0170 	isValidCommand 	 send configuration information
+11:37:52.782 	DEBUG 	TerminalCommand.cp 	0190 	isValidCommand 	 enhanced config. data
+11:37:52.782 	DEBUG 	Composer.cpp       	0129 	BuildMessageFo 	 Source channel ID: 41
+11:37:52.782 	DEBUG 	Composer.cpp       	0133 	BuildMessageFo 	 Source network ID: 3763
+11:37:52.782 	DEBUG 	Composer.cpp       	0137 	BuildMessageFo 	 Source queue: 
+11:37:52.782 	DEBUG 	Composer.cpp       	0141 	BuildMessageFo 	 logID: 
+11:37:52.782 	INFO 	ProcessHandler.cpp 	0745 	sendMsg        	 module name [9656] id [1]
+11:37:52.782 	DEBUG 	redisstreamsmgr.cp 	0458 	sendMsg        	 Writing message to stream [ iris_9656 ]  , message : [ Š«FROM_MODULE£NDC©FROM_NODE§NDC_ATM¦LOG_ID ¯MESSAGEPRIORITY¡0£MSG­1000000076±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¬SOURCE_QUEUE ©TO_MODULE¤0000§TO_NODE¤0000 ]
+11:37:52.782 	DEBUG 	redisstreamsmgr.cp 	0497 	sendMsg        	 Message sent to stream = [iris_9656] Reply = [1739943472782-0]
+11:37:52.782 	INFO 	UserCommandManager 	0612 	ProcessATMConf 	 ATM Config Info sent sucessfully to COMMS module
+11:37:52.783 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	 Updated in NDCHandlerMap_ map
+11:37:52.783 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	 NDCHandler serialized object saved in [157] microsec with size[6062]
+11:37:52.894 	DEBUG 	NDCHandler.cpp     	0626 	ProcessMsg     	 logid: 022539941028964055
+11:37:52.894 	INFO 	NDCHandler.cpp     	0633 	ProcessMsg     	022539941028964055 DumpMsgHandler Starts..
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [ATM_ID] = []
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [FROMQUEUENAME] = [iris_NDC32]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [FROM_MODULE] = [NDC_ATM]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [LOG_ID] = [022539941028964055]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [LOG_LEVEL] = [2]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [MESSAGEPRIORITY] = [0]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [MESSAGE_FORMAT] = [ATM]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [SOURCE_CHANNEL_ID] = [41]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [SOURCE_NETWORK_ID] = [3763]
+11:37:52.894 	DEBUG 	MessageHandler.cpp 	0274 	DumpMsgHandler 	022539941028964055 [SOURCE_QUEUE] = [9656]
+11:37:52.894 	INFO 	NDCHandler.cpp     	0635 	ProcessMsg     	022539941028964055 DumpMsgHandler Ends..
+11:37:52.894 	DEBUG 	NDCHandler.cpp     	0639 	ProcessMsg     	022539941028964055 Source channel ID: 41
+11:37:52.894 	DEBUG 	NDCHandler.cpp     	0642 	ProcessMsg     	022539941028964055 Source network ID: 3763
+11:37:52.894 	DEBUG 	NDCHandler.cpp     	0646 	ProcessMsg     	022539941028964055 Source queue ID: 9656
+11:37:52.894 	INFO 	NDCHandler.cpp     	0741 	ProcessMsg     	022539941028964055 ATM ID referred last time was[0225], no need to restored state
+11:37:52.894 	INFO 	NDCHandler.cpp     	0763 	ProcessMsg     	022539941028964055 message source: ATM
+11:37:52.894 	INFO 	NDCHandler.cpp     	1128 	ProcessNDCMsg  	022539941028964055 Updating Last Message Status
+11:37:52.894 	DEBUG 	ATM.cpp            	3670 	UpdateLastMess 	022539941028964055 Last Message DateTime
+11:37:52.894 	INFO 	NDCParser.cpp      	1102 	ParseSolicited 	022539941028964055 f: Status Descriptor = Terminal State
+11:37:52.894 	INFO 	NDCParser.cpp      	1154 	ParseSolicited 	022539941028964055 g: Parsing Terminal State
+11:37:52.894 	INFO 	NDCParser.cpp      	1304 	ParseTerminalS 	022539941028964055 g1: Message Identifier = Send Config Info
+11:37:52.894 	INFO 	ATM.cpp            	2748 	UpdateFitnessD 	022539941028964055 disp [0] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] bna [ ] bna cass [1,2,3,4] [ ,  ,  ,  ] depos [0] encr [0] jrnl [0] rcpt [0] mcrw [0] todc [0] hoc [0] sys disk [0] flex disk [0] cpm [0]
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0200 	SetHardwareCon 	022539941028964055 inside
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0217 	SetHardwareCon 	022539941028964055 test-1
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0226 	SetHardwareCon 	022539941028964055 calling setvariable
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0232 	SetHardwareCon 	022539941028964055 test-2
+11:37:52.895 	DEBUG 	HardwareConfigData 	0756 	SetBNAConfig   	022539941028964055 bna not configured
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0438 	SetHardwareCon 	022539941028964055 config info ok
+11:37:52.895 	INFO 	ATM.cpp            	3131 	UpdateSupplies 	022539941028964055 card cap bin [1] rej bin [1] cass-1 [2] cass-2 [2] cass-3 [1] cass-4 [2] rcpt paper [1] jrnp paper [1] night safe [0] env dep bin[0] stmt paper [0] stmt ribbon[0] stmt knife [0] stmt printhead [0] stmt cap bin [0] bna [0] bna cass [1,2,3,4] [0, 0, 0, 0] cpm endorse printer [0] cpm stamper [0] cpm bin [1,2,3] [0, 0, 0]
+11:37:52.895 	DEBUG 	SendConfigInfo.cpp 	0458 	SetSensorsStat 	022539941028964055 status [000000111111]
+11:37:52.895 	INFO 	Defines.h          	0200 	SetVibrantHeat 	022539941028964055 inactive
+11:37:52.895 	INFO 	Defines.h          	0217 	SetDoorContact 	022539941028964055 inactive
+11:37:52.895 	INFO 	Defines.h          	0254 	SetSilentSigna 	022539941028964055 inactive
+11:37:52.895 	INFO 	Defines.h          	0271 	SetElectronics 	022539941028964055 inactive
+11:37:52.895 	INFO 	Defines.h          	0407 	SetDepositBinS 	022539941028964055 out
+11:37:52.895 	INFO 	Defines.h          	0424 	SetCardBinStat 	022539941028964055 out
+11:37:52.895 	INFO 	Defines.h          	0438 	SetRejectBinSt 	022539941028964055 in
+11:37:52.895 	INFO 	Defines.h          	0455 	SetCassetteTyp 	022539941028964055 in
+11:37:52.895 	INFO 	Defines.h          	0472 	SetCassetteTyp 	022539941028964055 in
+11:37:52.895 	INFO 	Defines.h          	0489 	SetCassetteTyp 	022539941028964055 in
+11:37:52.895 	INFO 	Defines.h          	0506 	SetCassetteTyp 	022539941028964055 in
+11:37:52.895 	DEBUG 	NDCHandler.cpp     	1753 	DumpMode       	022539941028964055 mode is user mgr
+11:37:52.895 	INFO 	NDCHandler.cpp     	1230 	ProcessNDCMsg  	022539941028964055 MODE IS 1
+11:37:52.895 	DEBUG 	NDCMessage.cpp     	0624 	IsHardwareConf 	022539941028964055 Hardware Config info Message Receive 
+11:37:52.895 	INFO 	UserCommandManager 	1422 	ProcessATMInit 	022539941028964055 last state Reason [13]
+11:37:52.895 	INFO 	NDCHandler.cpp     	1111 	SaveStateForAT 	022539941028964055 Updated in NDCHandlerMap_ map
+11:37:52.895 	INFO 	NDCHandler.cpp     	1115 	SaveStateForAT 	022539941028964055 NDCHandler serialized object saved in [133] microsec with size[6084]

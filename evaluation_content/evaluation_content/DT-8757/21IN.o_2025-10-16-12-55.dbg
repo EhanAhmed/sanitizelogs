@@ -1,0 +1,1106 @@
+12:55:44.773 	INFO 	transactionprocess 	0981 	startParsing   	60597542365018 Received message with priority [0]
+12:55:44.773 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365018 Message from Channel[21] Endpoint[603]
+12:55:44.773 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365018 Hex dump 
+0000 31 32 31 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1210 0          
+0010 00 00 00 30 31 36 34 37 37 37 39 32 30 30 30 36        0164777920006
+0020 30 34 36 31 36 35 30 31 30 30 30 30 30 30 30 30     0461650100000000
+0030 30 30 31 30 30 30 30 30 31 34 39 39 32 36 32 35     0010000014992625
+0040 31 30 31 36 31 32 35 35 30 39 31 30 31 36 31 31     1016125509101611
+0050 37 32 30 30 30 30 30 30 30 30 30 35 32 38 39 31     7200000000052891
+0060 32 31 34 39 39 32 36 30 30 30 30 30 30 30 30 30     2149926000000000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2B 30 30 30 30 30 30 30 30 30 32 38 39 38     02+0000000002898
+00A0 35 35 30 2B 30 30 30 30 30 30 30 30 30 32 38 39     550+000000000289
+00B0 38 35 35 30 2B 30 30 30 30 30 30 30 30 30 30 30     8550+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30     000000+000000000
+00E0 32 38 39 38 35 35 30 42 44 54 20 20 20 20 20 20     2898550BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 41 54             050SWTAT
+0100 4D                                                  M
+12:55:44.773 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365018 Attaching library ./lib/libtranslatorfinnacle.so
+12:55:44.773 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365018 Configuration key :[Configuration_ATMCMTRACE]
+12:55:44.773 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365018 Configuration value Found
+12:55:44.774 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365018 Setting message format [finnacle]
+12:55:44.774 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365018 Parsing Header
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1210]
+12:55:44.774 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365018 Header parsed successfully
+12:55:44.774 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365018 Parsing message fields
+12:55:44.774 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365018 Bitmap
+12:55:44.774 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365018 BCD or EBCDIC
+12:55:44.774 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365018 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+12:55:44.774 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365018 Secondary bitmap check binary = 1111
+12:55:44.774 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365018 Secondry bitmap found 
+12:55:44.774 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365018 Tertiary bitmap check binary = 0000
+12:55:44.774 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365018 Bitmap set successfully
+12:55:44.774 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365018 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:55:44.774 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365018 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4777920006046165]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000100000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][149926]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016125509]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][72000000000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528912149926]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][000000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+12:55:44.774 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365018 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][ATM]
+12:55:44.774 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365018 Fields parsed successfully
+12:55:44.774 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365018 STEP1: Message fields parsed successfully
+12:55:44.774 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365018 Validating mandatory and conditional fields
+12:55:44.774 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365018 key [1210IN]
+12:55:44.774 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365018 Conditional field [PROCESSING_CODE]
+12:55:44.774 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365018 Conditional field found, value [010000]
+12:55:44.774 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365018 Value subset [01]
+12:55:44.774 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365018 Condition unmatched
+12:55:44.774 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365018 Optional field [FILE_RECORD] not found
+12:55:44.774 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365018 STEP 2: Mandatory fields validated successfully
+12:55:44.774 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365018 track2Data = []
+12:55:44.774 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365018 Relationship ID = []
+12:55:44.774 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365018 PAN = [4777920006046165]
+12:55:44.774 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365018 IMD = [477792]
+12:55:44.774 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365018 STEP 3: Subfields parsed successfully
+12:55:44.774 	DEBUG 	mask.cpp           	0214 	masking        	60597542365018 Applying Partial Masking
+12:55:44.774 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365018 Masked values filled successfully
+12:55:44.774 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365018 CENTURY  = [2025]
+12:55:44.774 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365018 DATE LOCAL  = [20251016]
+12:55:44.774 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365018 TIME LOCAL  = [125509]
+12:55:44.774 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365018 Acct 1  []
+12:55:44.774 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365018 Acct 1  []
+12:55:44.775 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365018 Acct 2  []
+12:55:44.775 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365018 TranCode  [01]
+12:55:44.775 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365018 RESERVED13:   []
+12:55:44.775 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365018 PAN For IBFT INCOMING = [477792******6165]
+12:55:44.775 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365018 Transaction Data = []
+12:55:44.775 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365018 Record Data  []
+12:55:44.775 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365018 Finding mapping for [RESPONSE_CODE]
+12:55:44.775 	INFO 	translator.cpp     	1548 	mapField       	60597542365018 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365018 tranCode [01]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365018 additionalData After trim [2898550]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365018 Addition Data [+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:55:44.775 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365018 Message Type = [0210]
+12:55:44.775 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365018 Transaction Code01
+12:55:44.775 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365018 Reserved 6 [ATM]
+12:55:44.775 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365018 Fetching Channel Type WRT Channel ID [HOST]
+12:55:44.775 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365018 Channel Type HOST
+12:55:44.775 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365018 ACQ INST ID CODE : 72000000000
+12:55:44.775 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365018 Transaction Code :01
+12:55:44.775 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365018 Transaction Code :01
+12:55:44.775 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365018 STEP 4: Incoming fields mapped successfully
+12:55:44.775 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365018 Response Cose [000]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365018 tranCode [01]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365018 additionalData After trim [2898550]
+12:55:44.775 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365018 Addition Data [+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:55:44.775 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365018 STEP 5: Transaction specific fields parsed successfully
+12:55:44.775 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365018 STEP 7: Institution based customization done successfully
+12:55:44.775 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365018 Masking Message Fields
+12:55:44.775 	DEBUG 	mask.cpp           	0214 	masking        	60597542365018 Applying Partial Masking
+12:55:44.775 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365018 Masked values filled successfully
+12:55:44.775 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365018 Message Stamp = [20251016125509149926528912149926477792******6165]
+12:55:44.775 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365018 DateTime = [20251016125509]
+12:55:44.775 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365018 Stan [149926]
+12:55:44.775 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365018 RRN [528912149926]
+12:55:44.775 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365018 Message fields parsed successfully
+12:55:44.775 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365018 Message processed successfully
+12:55:44.775 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365018 Setting message format [FINNACLE]
+12:55:44.775 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365018 hexData [31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303130303030303134393932363235313031363132353530393130313631313732303030303030303030353238393132313439393236303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323839383535302B303030303030303030323839383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383938353530424454202020202020202020202020202030353053575441544D]
+12:55:44.775 	INFO 	transaction.cpp    	1372 	getRequestMess 	60597542365018 Checking if original transaction exists in in-memory database
+12:55:44.775 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365018 key [NetworkMgr_603]
+12:55:44.775 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365018 Network record Found
+12:55:44.775 	DEBUG 	transactionstore.c 	0690 	getTransaction 	60597542365018 destChannelKey = [477792******616520251016125509528912149926]
+12:55:44.776 	DEBUG 	transactionstore.c 	0708 	getTransaction 	60597542365018 Original message as retrieved from database queue
+12:55:44.776 	DEBUG 	transactionstore.c 	0709 	getTransaction 	60597542365018 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxLogID = [397795882] , srcChannelKey = [20251016125509149926]
+12:55:44.776 	INFO 	transaction.cpp    	1385 	getRequestMess 	60597542365018 Original transaction found successfully
+12:55:44.776 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365018 SRC channelType = ATM
+12:55:44.776 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365018 Sending message to TPE_1  sourceChannelID  41
+12:55:44.776 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365018 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ .ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«72000000000·ADDITIONAL_DATA_PRIVATEÙf+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ¬ADD_RES_DATAÙf+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ²AMOUNT_TRANSACTION¬000000100000°AUTH_ID_RESPONSE¦149926±AVAILABLE_BALANCE§2898550­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016·DESTINATION_CHANNEL_KEYÙ*477792******616520251016125509528912149926­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦477792¦LOG_ID®60597542365018©LOG_LEVEL¡2§MESSAGEÚ31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303130303030303134393932363235313031363132353530393130313631313732303030303030303030353238393132313439393236303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323839383535302B303030303030303030323839383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383938353530424454202020202020202020202020202030353053575441544D¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0210¶ORIGINAL_RESPONSE_CODE£000£PAN°477792******6165¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£ATM­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528912149926±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦149926¶TIME_LOCAL_TRANSACTION¦125509«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016125509 ]
+12:55:44.776 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365018 Message sent to stream = [iris_TPE_1] Reply = [1760597744776-0]
+12:55:44.776 	INFO 	transactionprocess 	1030 	startParsing   	60597542365018 THREADTIME 00:00:00.003030
+12:55:44.776 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365018 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+12:57:55.100 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365018 Event received on stream
+12:57:55.100 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365018 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760597875099-0]
+12:57:55.100 	DEBUG 	transactionprocess 	0263 	process        	60597542365018 PROCESSING TRANSACTION
+12:57:55.100 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365018 dateTime [20251016124855]
+12:57:55.100 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365018 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:57:55.100 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365018 dateTime [20251016124855]
+12:57:55.101 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365018 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:57:55.794 	INFO 	transactionprocess 	0981 	startParsing   	60597542365029 Received message with priority [0]
+12:57:55.794 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365029 Message from Channel[21] Endpoint[603]
+12:57:55.794 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365029 Hex dump 
+0000 31 32 31 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1210 0          
+0010 00 00 00 30 31 36 34 37 37 37 39 32 30 30 30 36        0164777920006
+0020 30 34 36 31 36 35 30 31 30 30 30 30 30 30 30 30     0461650100000000
+0030 30 30 31 30 30 30 30 30 31 34 39 39 33 33 32 35     0010000014993325
+0040 31 30 31 36 31 32 35 37 32 31 31 30 31 36 31 31     1016125721101611
+0050 37 32 30 30 30 30 30 30 30 30 30 35 32 38 39 31     7200000000052891
+0060 32 31 34 39 39 33 33 30 30 30 30 30 30 30 30 30     2149933000000000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2B 30 30 30 30 30 30 30 30 30 32 37 39 38     02+0000000002798
+00A0 35 35 30 2B 30 30 30 30 30 30 30 30 30 32 37 39     550+000000000279
+00B0 38 35 35 30 2B 30 30 30 30 30 30 30 30 30 30 30     8550+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30     000000+000000000
+00E0 32 37 39 38 35 35 30 42 44 54 20 20 20 20 20 20     2798550BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 41 54             050SWTAT
+0100 4D                                                  M
+12:57:55.794 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365029 Attaching library ./lib/libtranslatorfinnacle.so
+12:57:55.794 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365029 Configuration key :[Configuration_ATMCMTRACE]
+12:57:55.794 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365029 Configuration value Found
+12:57:55.794 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365029 Setting message format [finnacle]
+12:57:55.795 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365029 Parsing Header
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1210]
+12:57:55.795 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365029 Header parsed successfully
+12:57:55.795 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365029 Parsing message fields
+12:57:55.795 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365029 Bitmap
+12:57:55.795 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365029 BCD or EBCDIC
+12:57:55.795 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365029 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+12:57:55.795 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365029 Secondary bitmap check binary = 1111
+12:57:55.795 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365029 Secondry bitmap found 
+12:57:55.795 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365029 Tertiary bitmap check binary = 0000
+12:57:55.795 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365029 Bitmap set successfully
+12:57:55.795 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365029 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:57:55.795 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365029 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4777920006046165]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000100000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][149933]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016125721]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][72000000000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528912149933]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][000000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+12:57:55.795 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365029 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][ATM]
+12:57:55.795 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365029 Fields parsed successfully
+12:57:55.795 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365029 STEP1: Message fields parsed successfully
+12:57:55.795 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365029 Validating mandatory and conditional fields
+12:57:55.795 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365029 key [1210IN]
+12:57:55.795 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365029 Conditional field [PROCESSING_CODE]
+12:57:55.795 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365029 Conditional field found, value [010000]
+12:57:55.795 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365029 Value subset [01]
+12:57:55.795 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365029 Condition unmatched
+12:57:55.795 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365029 Optional field [FILE_RECORD] not found
+12:57:55.795 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365029 STEP 2: Mandatory fields validated successfully
+12:57:55.795 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365029 track2Data = []
+12:57:55.795 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365029 Relationship ID = []
+12:57:55.795 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365029 PAN = [4777920006046165]
+12:57:55.795 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365029 IMD = [477792]
+12:57:55.795 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365029 STEP 3: Subfields parsed successfully
+12:57:55.795 	DEBUG 	mask.cpp           	0214 	masking        	60597542365029 Applying Partial Masking
+12:57:55.795 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365029 Masked values filled successfully
+12:57:55.795 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365029 CENTURY  = [2025]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365029 DATE LOCAL  = [20251016]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365029 TIME LOCAL  = [125721]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365029 Acct 1  []
+12:57:55.795 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365029 Acct 1  []
+12:57:55.795 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365029 Acct 2  []
+12:57:55.795 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365029 TranCode  [01]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365029 RESERVED13:   []
+12:57:55.795 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365029 PAN For IBFT INCOMING = [477792******6165]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365029 Transaction Data = []
+12:57:55.795 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365029 Record Data  []
+12:57:55.795 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365029 Finding mapping for [RESPONSE_CODE]
+12:57:55.795 	INFO 	translator.cpp     	1548 	mapField       	60597542365029 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365029 tranCode [01]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365029 additionalData After trim [2798550]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365029 Addition Data [+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+12:57:55.795 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365029 Message Type = [0210]
+12:57:55.795 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365029 Transaction Code01
+12:57:55.795 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365029 Reserved 6 [ATM]
+12:57:55.795 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365029 Fetching Channel Type WRT Channel ID [HOST]
+12:57:55.795 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365029 Channel Type HOST
+12:57:55.795 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365029 ACQ INST ID CODE : 72000000000
+12:57:55.795 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365029 Transaction Code :01
+12:57:55.795 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365029 Transaction Code :01
+12:57:55.795 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365029 STEP 4: Incoming fields mapped successfully
+12:57:55.795 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365029 Response Cose [000]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365029 tranCode [01]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365029 additionalData After trim [2798550]
+12:57:55.795 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365029 Addition Data [+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+12:57:55.795 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365029 STEP 5: Transaction specific fields parsed successfully
+12:57:55.795 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365029 STEP 7: Institution based customization done successfully
+12:57:55.795 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365029 Masking Message Fields
+12:57:55.795 	DEBUG 	mask.cpp           	0214 	masking        	60597542365029 Applying Partial Masking
+12:57:55.795 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365029 Masked values filled successfully
+12:57:55.795 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365029 Message Stamp = [20251016125721149933528912149933477792******6165]
+12:57:55.795 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365029 DateTime = [20251016125721]
+12:57:55.795 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365029 Stan [149933]
+12:57:55.795 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365029 RRN [528912149933]
+12:57:55.795 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365029 Message fields parsed successfully
+12:57:55.795 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365029 Message processed successfully
+12:57:55.795 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365029 Setting message format [FINNACLE]
+12:57:55.795 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365029 hexData [31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303130303030303134393933333235313031363132353732313130313631313732303030303030303030353238393132313439393333303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323739383535302B303030303030303030323739383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032373938353530424454202020202020202020202020202030353053575441544D]
+12:57:55.796 	INFO 	transaction.cpp    	1372 	getRequestMess 	60597542365029 Checking if original transaction exists in in-memory database
+12:57:55.796 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365029 key [NetworkMgr_603]
+12:57:55.796 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365029 Network record Found
+12:57:55.796 	DEBUG 	transactionstore.c 	0690 	getTransaction 	60597542365029 destChannelKey = [477792******616520251016125721528912149933]
+12:57:55.796 	DEBUG 	transactionstore.c 	0708 	getTransaction 	60597542365029 Original message as retrieved from database queue
+12:57:55.796 	DEBUG 	transactionstore.c 	0709 	getTransaction 	60597542365029 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxLogID = [397795889] , srcChannelKey = [20251016125721149933]
+12:57:55.796 	INFO 	transaction.cpp    	1385 	getRequestMess 	60597542365029 Original transaction found successfully
+12:57:55.796 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365029 SRC channelType = ATM
+12:57:55.796 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365029 Sending message to TPE_1  sourceChannelID  41
+12:57:55.796 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365029 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ .ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«72000000000·ADDITIONAL_DATA_PRIVATEÙf+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ¬ADD_RES_DATAÙf+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ²AMOUNT_TRANSACTION¬000000100000°AUTH_ID_RESPONSE¦149933±AVAILABLE_BALANCE§2798550­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016·DESTINATION_CHANNEL_KEYÙ*477792******616520251016125721528912149933­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦477792¦LOG_ID®60597542365029©LOG_LEVEL¡2§MESSAGEÚ31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303130303030303134393933333235313031363132353732313130313631313732303030303030303030353238393132313439393333303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323739383535302B303030303030303030323739383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032373938353530424454202020202020202020202020202030353053575441544D¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0210¶ORIGINAL_RESPONSE_CODE£000£PAN°477792******6165¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£ATM­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528912149933±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦149933¶TIME_LOCAL_TRANSACTION¦125721«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016125721 ]
+12:57:55.797 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365029 Message sent to stream = [iris_TPE_1] Reply = [1760597875796-0]
+12:57:55.797 	INFO 	transactionprocess 	1030 	startParsing   	60597542365029 THREADTIME 00:00:00.002336
+12:57:55.797 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365029 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+12:57:59.660 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365029 Event received on stream
+12:57:59.660 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365029 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760597879660-0]
+12:57:59.661 	DEBUG 	transactionprocess 	0263 	process        	60597542365029 PROCESSING TRANSACTION
+12:57:59.661 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365029 dateTime [20251016124855]
+12:57:59.661 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365029 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:57:59.661 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365029 dateTime [20251016124855]
+12:57:59.661 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365029 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:58:00.760 	INFO 	transactionprocess 	0981 	startParsing   	60597542365030 Received message with priority [0]
+12:58:00.760 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365030 Message from Channel[21] Endpoint[603]
+12:58:00.760 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365030 Hex dump 
+0000 31 34 33 30 F0 30 80 01 8E C1 80 00 00 00 00 00     1430 0          
+0010 00 00 00 30 31 36 34 37 37 37 39 32 30 30 30 36        0164777920006
+0020 30 34 36 31 36 35 30 31 30 30 30 30 30 30 30 30     0461650100000000
+0030 30 30 31 30 30 30 30 30 31 34 39 39 33 33 32 35     0010000014993325
+0040 31 30 31 36 31 32 35 37 32 31 31 30 31 36 31 31     1016125721101611
+0050 37 32 30 30 30 30 30 30 30 30 30 31 31 30 30 30     7200000000011000
+0060 30 30 30 30 30 30 30 30 35 32 38 39 31 32 31 34     0000000052891214
+0070 39 39 33 33 55 4E 49 30 30 30 30 30 30 30 32 32     9933UNI000000022
+0080 35 20 20 20 20 20 20 20 20 20 20 20 20 35 31 30     5            510
+0090 31 20 20 20 20 20 20 20 20 20 20 20 31 30 32 2B     1           102+
+00A0 30 30 30 30 30 30 30 30 30 32 38 39 38 35 35 30     0000000002898550
+00B0 2B 30 30 30 30 30 30 30 30 30 32 38 39 38 35 35     +000000000289855
+00C0 30 2B 30 30 30 30 30 30 30 30 30 30 30 30 30 30     0+00000000000000
+00D0 30 30 2B 30 30 30 30 30 30 30 30 30 30 30 30 30     00+0000000000000
+00E0 30 30 30 2B 30 30 30 30 30 30 30 30 30 32 38 39     000+000000000289
+00F0 38 35 35 30 42 44 54 20 20 20 20 20 20 20 20 20     8550BDT         
+0100 20 20 20 20 20 30 35 30 53 57 54 41 54 4D                050SWTATM
+12:58:00.760 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365030 Attaching library ./lib/libtranslatorfinnacle.so
+12:58:00.760 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365030 Configuration key :[Configuration_ATMCMTRACE]
+12:58:00.760 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365030 Configuration value Found
+12:58:00.760 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365030 Setting message format [finnacle]
+12:58:00.760 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365030 Parsing Header
+12:58:00.760 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1430]
+12:58:00.760 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365030 Header parsed successfully
+12:58:00.760 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365030 Parsing message fields
+12:58:00.760 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365030 Bitmap
+12:58:00.760 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365030 BCD or EBCDIC
+12:58:00.760 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365030 Hex dump 
+0000 F0 30 80 01 8E C1 80 00 00 00 00 00 00 00 00 30      0             0
+12:58:00.760 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365030 Secondary bitmap check binary = 1111
+12:58:00.760 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365030 Secondry bitmap found 
+12:58:00.760 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365030 Tertiary bitmap check binary = 0000
+12:58:00.760 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365030 Bitmap set successfully
+12:58:00.760 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365030 Bitmap = [11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:58:00.760 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365030 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-33, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+12:58:00.760 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:58:00.760 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4777920006046165]
+12:58:00.760 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+12:58:00.760 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000100000]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][149933]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016125721]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][72000000000]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 LLVariable->ASCII->Length = [13]Position = [91] DE-33 FORWARD_INSTITUTION_ID_CODE [13][00000000000]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [12]Position = [104] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528912149933]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [6]Position = [116] DE-38 AUTH_ID_RESPONSE [6][UNI000]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [3]Position = [122] DE-39 RESPONSE_CODE [3][000]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [16]Position = [125] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [15]Position = [141] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 LLLVariable->ASCII->Length = [105]Position = [156] DE-48 ADDITIONAL_DATA_PRIVATE [105][+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [3]Position = [261] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [3]Position = [264] DE-123 RESERVED5 [3][SWT]
+12:58:00.761 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365030 Fixed->ASCII->Length = [3]Position = [267] DE-124 RESERVED6 [3][ATM]
+12:58:00.761 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365030 Fields parsed successfully
+12:58:00.761 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365030 STEP1: Message fields parsed successfully
+12:58:00.761 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365030 Validating mandatory and conditional fields
+12:58:00.761 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365030 key [1430IN]
+12:58:00.761 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365030 Optional field [FILE_RECORD] not found
+12:58:00.761 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365030 STEP 2: Mandatory fields validated successfully
+12:58:00.761 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365030 track2Data = []
+12:58:00.761 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365030 Relationship ID = []
+12:58:00.761 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365030 PAN = [4777920006046165]
+12:58:00.761 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365030 IMD = [477792]
+12:58:00.761 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365030 STEP 3: Subfields parsed successfully
+12:58:00.761 	DEBUG 	mask.cpp           	0214 	masking        	60597542365030 Applying Partial Masking
+12:58:00.761 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365030 Masked values filled successfully
+12:58:00.761 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365030 CENTURY  = [2025]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365030 DATE LOCAL  = [20251016]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365030 TIME LOCAL  = [125721]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365030 Acct 1  []
+12:58:00.761 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365030 Acct 1  []
+12:58:00.761 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365030 Acct 2  []
+12:58:00.761 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365030 TranCode  [01]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365030 RESERVED13:   []
+12:58:00.761 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365030 PAN For IBFT INCOMING = [477792******6165]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365030 Transaction Data = []
+12:58:00.761 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365030 Record Data  []
+12:58:00.761 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365030 Finding mapping for [RESPONSE_CODE]
+12:58:00.761 	INFO 	translator.cpp     	1548 	mapField       	60597542365030 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365030 tranCode [01]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365030 additionalData After trim [2898550]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365030 Addition Data [+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:58:00.761 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365030 Message Type = [0430]
+12:58:00.761 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365030 Transaction Code01
+12:58:00.761 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365030 Reserved 6 [ATM]
+12:58:00.761 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365030 Fetching Channel Type WRT Channel ID [HOST]
+12:58:00.761 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365030 Channel Type HOST
+12:58:00.761 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365030 ACQ INST ID CODE : 72000000000
+12:58:00.761 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365030 Transaction Code :01
+12:58:00.761 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365030 Transaction Code :01
+12:58:00.761 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365030 STEP 4: Incoming fields mapped successfully
+12:58:00.761 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365030 Response Cose [000]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365030 tranCode [01]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365030 additionalData After trim [2898550]
+12:58:00.761 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365030 Addition Data [+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ]
+12:58:00.761 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365030 STEP 5: Transaction specific fields parsed successfully
+12:58:00.761 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365030 STEP 7: Institution based customization done successfully
+12:58:00.761 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365030 Masking Message Fields
+12:58:00.761 	DEBUG 	mask.cpp           	0214 	masking        	60597542365030 Applying Partial Masking
+12:58:00.761 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365030 Masked values filled successfully
+12:58:00.761 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365030 Message Stamp = [20251016125721149933528912149933477792******6165]
+12:58:00.761 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365030 DateTime = [20251016125721]
+12:58:00.761 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365030 Stan [149933]
+12:58:00.761 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365030 RRN [528912149933]
+12:58:00.761 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365030 Message fields parsed successfully
+12:58:00.761 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365030 Message processed successfully
+12:58:00.761 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365030 Setting message format [FINNACLE]
+12:58:00.761 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365030 hexData [31343330F03080018EC180000000000000000030313634373737393230303036303436313635303130303030303030303030313030303030313439393333323531303136313235373231313031363131373230303030303030303031313030303030303030303030353238393132313439393333554E49303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323839383535302B303030303030303030323839383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383938353530424454202020202020202020202020202030353053575441544D]
+12:58:00.761 	INFO 	transaction.cpp    	2517 	getAdviceReque 	60597542365030 Getting Advice request send To Acquirer from in-memory db
+12:58:00.761 	DEBUG 	saf.cpp            	1600 	adjustMessageT 	60597542365030 Adjusting message type, to match unique channel key from messageType = [0430] to messageType = [0420]
+12:58:00.761 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365030 key [NetworkMgr_603]
+12:58:00.762 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365030 Network record Found
+12:58:00.762 	DEBUG 	safstore.cpp       	0625 	getSAFRecord   	60597542365030 Get SAF record from in-memory DB for channel key = [477792******616520251016125721528912149933]
+12:58:00.762 	INFO 	safstore.cpp       	0727 	getSAF         	60597542365030 Getting record with key [iris:saf:477792******616520251016125721528912149933-21]
+12:58:00.762 	DEBUG 	safstore.cpp       	0738 	getSAF         	60597542365030 SAFID = [17377302], sentAttempts = [4] status =[1], channelKey =[477792******616520251016125721528912149933], channelID = [21]] toNode =[603], sendTime =[20251016125759], message = [Þ c°ACCOUNT_CURRENCY «ACCOUNT_ID1¹1536102125349001    10050«ACCOUNT_ID2¹                         ¬ACCOUNT_TYPE ¼ACQ_INSTITUTION_COUNTRY_CODE£050·ACQ_INSTITUTION_ID_CODE¦720000·ADDITIONAL_DATA_PRIVATE ¬ADD_RES_DATA ªAMOUNT_FEE ²AMOUNT_FEE_ACCOUNT ºAMOUNT_TRANSACTION_ACCOUNT ·AMOUNT_TRANSACTION_BASE¬000000100000ªAUTHORIZER¢41°AUTH_ID_RESPONSE¦149933µCARD_ACCEPTOR_ID_CODE¤5101»CARD_ACCEPTOR_NAME_LOCATIONÙ(PANCHOGOR AGRI. UNIT ATM PANCHOGOR    BD¹CARD_ACCEPTOR_TERMINAL_ID¤0225»CARD_HOLDER_BILLING_FEE_ISS »CARD_HOLDER_BILL_AMOUNT_ISS ¬CARD_SEQ_NUM ©CARD_TYPE¥DEBIT¾CONV_RATE_CARD_HOLDER_BILL_ISS ¸CONV_RATE_SETTLEMENT_ISS »CURRENCY_CODE_CARD_BILL_ISS ¼CURRENCY_CODE_SETTLEMENT_ISS ½CURRENCY_CODE_TRANSACTION_ISS£050«CUSTOMER_ID®10000004448639¬DATE_CAPTURE ¯DATE_CONVERSION «DATE_EXPIRY¤9999¶DATE_LOCAL_TRANSACTION¨20251016¯DATE_SETTLEMENT ¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603±FEE_CURRENCY_CODE »FORWARD_INSTITUTION_ID_CODE¤0001¦LOG_ID²022560597546169022¶MERCHANT_CATEGORY_CODE¤6011¬MESSAGE_TYPE¤0420·NETWORK_MANAGEMENT_CODE ¶ORIGINAL_DATA_ELEMENTSÙ20200149933      20251016125721      20251016125721²ORIGINAL_DATE_TIME £PAN°477792******6165²POS_CONDITION_CODE ®POS_ENTRY_MODE£901¯PROCESSING_CODE¦110000ªPRODUCT_ID¤4920½RECEIVING_INSTITUTION_ID_CODE «RECORD_DATA ¨REP_AMTS ©RESERVED1 ªRESERVED10£BGDªRESERVED11¢BDªRESERVED12Ùp000201010212313400125289121499320106BBLATM030402255204601153030505802BD5924PANCHOGOR AGRI. UNIT ATM6009PANCHOGORªRESERVED13 ªRESERVED14¢42ªRESERVED15£ATMªRESERVED16¤0225ªRESERVED17 ªRESERVED18¤0001ªRESERVED19¦110000©RESERVED2 ªRESERVED20¢32ªRESERVED21¹Thu Oct 16 12:57:21 2025
+ªRESERVED22 ªRESERVED23¸ATM000000100020202021126ªRESERVED24£NDCªRESERVED25£698©RESERVED3 ©RESERVED4 ©RESERVED5¦1000x1©RESERVED6 ©RESERVED7¡2©RESERVED8 ©RESERVED9 ­RESPONSE_CODE£995ºRETRIEVAL_REFERENCE_NUMBER¬528912149933¦SAF_ID¨17377302±SAF_SEND_ATTEMPTS¡5¬SERVICE_TYPE¦MAGSTRµSETTLEMENT_AMOUNT_ISS ²SETTLEMENT_FEE_ISS ±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¢41¹SYSTEM_TRACE_AUDIT_NUMBER¦149933­TERMINAL_DATA ¶TIME_LOCAL_TRANSACTION¦125721«TRACK2_DATA ¶TRANSACTION_AMOUNT_ISS¬000000000000°TRANSACTION_CODE¢11³TRANSACTION_LINK_ID ²TRANSACTION_LOG_ID©397795889¶TRANSACTION_ORIGINATOR ²TRANSACTION_STATUS¨REVERSED¶TRANSMISSION_DATE_TIME®20251016125721©TRAN_DESC µVISA_AUTH_C_INDICATOR ¯VISA_NETWORK_ID ³VISA_TRANSACTION_ID ], cca =[], responseCode = []
+12:58:00.762 	DEBUG 	safstore.cpp       	0637 	getSAFRecord   	60597542365030 responseCode [000]
+12:58:00.762 	DEBUG 	safstore.cpp       	0648 	getSAFRecord   	60597542365030 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxDateTime = [20251016125721] , srcChannelKey = [477792******616520251016125721528912149933]
+12:58:00.762 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365030 SRC channelType = 
+12:58:00.762 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365030 Sending message to TPE_1  sourceChannelID  41
+12:58:00.762 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365030 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ 0ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«72000000000·ADDITIONAL_DATA_PRIVATEÙf+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ¬ADD_RES_DATAÙf+0000000002898550+0000000002898550+0000000000000000+0000000000000000+0000000002898550BDT              ²AMOUNT_TRANSACTION¬000000100000°AUTH_ID_RESPONSE¦149933±AVAILABLE_BALANCE§2898550­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603»FORWARD_INSTITUTION_ID_CODE«00000000000­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦477792¦LOG_ID®60597542365030©LOG_LEVEL¡2§MESSAGEÚ31343330F03080018EC180000000000000000030313634373737393230303036303436313635303130303030303030303030313030303030313439393333323531303136313235373231313031363131373230303030303030303031313030303030303030303030353238393132313439393333554E49303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323839383535302B303030303030303030323839383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383938353530424454202020202020202020202020202030353053575441544D¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0430¶ORIGINAL_RESPONSE_CODE£000£PAN°477792******6165¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£ATM­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528912149933±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦149933¶TIME_LOCAL_TRANSACTION¦125721«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016125721 ]
+12:58:00.762 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365030 Message sent to stream = [iris_TPE_1] Reply = [1760597880761-0]
+12:58:00.762 	INFO 	transactionprocess 	1030 	startParsing   	60597542365030 THREADTIME 00:00:00.002049
+12:58:00.762 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365030 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+12:58:58.426 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365030 Event received on stream
+12:58:58.426 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365030 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760597938425-0]
+12:58:58.426 	DEBUG 	transactionprocess 	0263 	process        	60597542365030 PROCESSING TRANSACTION
+12:58:58.426 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365030 dateTime [20251016124855]
+12:58:58.426 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365030 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:58:58.426 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365030 dateTime [20251016124855]
+12:58:58.426 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365030 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+12:58:59.160 	INFO 	transactionprocess 	0981 	startParsing   	60597542365035 Received message with priority [0]
+12:58:59.160 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365035 Message from Channel[21] Endpoint[603]
+12:58:59.160 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365035 Hex dump 
+0000 31 32 31 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1210 0          
+0010 00 00 00 30 31 36 34 37 37 37 39 32 30 30 30 36        0164777920006
+0020 30 34 36 31 36 35 30 31 31 30 30 30 30 30 30 30     0461650110000000
+0030 30 30 30 35 30 30 30 30 31 34 39 39 33 39 32 35     0005000014993925
+0040 31 30 31 36 31 32 35 38 32 37 31 30 31 36 31 31     1016125827101611
+0050 37 32 30 30 30 30 30 30 30 30 30 35 32 38 39 31     7200000000052891
+0060 32 31 34 39 39 33 39 30 30 30 30 30 30 30 30 30     2149939000000000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2B 30 30 30 30 30 30 30 30 30 32 38 34 38     02+0000000002848
+00A0 35 35 30 2B 30 30 30 30 30 30 30 30 30 32 38 34     550+000000000284
+00B0 38 35 35 30 2B 30 30 30 30 30 30 30 30 30 30 30     8550+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30     000000+000000000
+00E0 32 38 34 38 35 35 30 42 44 54 20 20 20 20 20 20     2848550BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 41 54             050SWTAT
+0100 4D                                                  M
+12:58:59.160 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365035 Attaching library ./lib/libtranslatorfinnacle.so
+12:58:59.160 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365035 Configuration key :[Configuration_ATMCMTRACE]
+12:58:59.160 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365035 Configuration value Found
+12:58:59.160 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365035 Setting message format [finnacle]
+12:58:59.161 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365035 Parsing Header
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1210]
+12:58:59.161 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365035 Header parsed successfully
+12:58:59.161 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365035 Parsing message fields
+12:58:59.161 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365035 Bitmap
+12:58:59.161 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365035 BCD or EBCDIC
+12:58:59.161 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365035 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+12:58:59.161 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365035 Secondary bitmap check binary = 1111
+12:58:59.161 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365035 Secondry bitmap found 
+12:58:59.161 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365035 Tertiary bitmap check binary = 0000
+12:58:59.161 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365035 Bitmap set successfully
+12:58:59.161 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365035 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:58:59.161 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365035 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4777920006046165]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][011000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000050000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][149939]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016125827]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][72000000000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528912149939]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][000000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][+0000000002848550+0000000002848550+0000000000000000+0000000000000000+0000000002848550BDT              ]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+12:58:59.161 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365035 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][ATM]
+12:58:59.161 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365035 Fields parsed successfully
+12:58:59.161 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365035 STEP1: Message fields parsed successfully
+12:58:59.161 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365035 Validating mandatory and conditional fields
+12:58:59.161 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365035 key [1210IN]
+12:58:59.161 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365035 Conditional field [PROCESSING_CODE]
+12:58:59.161 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365035 Conditional field found, value [011000]
+12:58:59.161 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365035 Value subset [01]
+12:58:59.161 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365035 Condition unmatched
+12:58:59.161 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365035 Optional field [FILE_RECORD] not found
+12:58:59.161 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365035 STEP 2: Mandatory fields validated successfully
+12:58:59.161 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365035 track2Data = []
+12:58:59.161 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365035 Relationship ID = []
+12:58:59.161 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365035 PAN = [4777920006046165]
+12:58:59.161 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365035 IMD = [477792]
+12:58:59.161 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365035 STEP 3: Subfields parsed successfully
+12:58:59.162 	DEBUG 	mask.cpp           	0214 	masking        	60597542365035 Applying Partial Masking
+12:58:59.162 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365035 Masked values filled successfully
+12:58:59.162 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365035 CENTURY  = [2025]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365035 DATE LOCAL  = [20251016]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365035 TIME LOCAL  = [125827]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365035 Acct 1  []
+12:58:59.162 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365035 Acct 1  []
+12:58:59.162 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365035 Acct 2  []
+12:58:59.162 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365035 TranCode  [01]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365035 RESERVED13:   []
+12:58:59.162 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365035 PAN For IBFT INCOMING = [477792******6165]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365035 Transaction Data = []
+12:58:59.162 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365035 Record Data  []
+12:58:59.162 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365035 Finding mapping for [RESPONSE_CODE]
+12:58:59.162 	INFO 	translator.cpp     	1548 	mapField       	60597542365035 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365035 tranCode [01]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365035 additionalData After trim [2848550]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365035 Addition Data [+0000000002848550+0000000002848550+0000000000000000+0000000000000000+0000000002848550BDT              ]
+12:58:59.162 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365035 Message Type = [0210]
+12:58:59.162 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365035 Transaction Code01
+12:58:59.162 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365035 Reserved 6 [ATM]
+12:58:59.162 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365035 Fetching Channel Type WRT Channel ID [HOST]
+12:58:59.162 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365035 Channel Type HOST
+12:58:59.162 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365035 ACQ INST ID CODE : 72000000000
+12:58:59.162 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365035 Transaction Code :01
+12:58:59.162 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365035 Transaction Code :01
+12:58:59.162 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365035 STEP 4: Incoming fields mapped successfully
+12:58:59.162 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365035 Response Cose [000]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365035 tranCode [01]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365035 additionalData After trim [2848550]
+12:58:59.162 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365035 Addition Data [+0000000002848550+0000000002848550+0000000000000000+0000000000000000+0000000002848550BDT              ]
+12:58:59.162 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365035 STEP 5: Transaction specific fields parsed successfully
+12:58:59.162 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365035 STEP 7: Institution based customization done successfully
+12:58:59.162 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365035 Masking Message Fields
+12:58:59.162 	DEBUG 	mask.cpp           	0214 	masking        	60597542365035 Applying Partial Masking
+12:58:59.162 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365035 Masked values filled successfully
+12:58:59.162 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365035 Message Stamp = [20251016125827149939528912149939477792******6165]
+12:58:59.162 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365035 DateTime = [20251016125827]
+12:58:59.162 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365035 Stan [149939]
+12:58:59.162 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365035 RRN [528912149939]
+12:58:59.162 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365035 Message fields parsed successfully
+12:58:59.162 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365035 Message processed successfully
+12:58:59.162 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365035 Setting message format [FINNACLE]
+12:58:59.162 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365035 hexData [31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031313030303030303030303035303030303134393933393235313031363132353832373130313631313732303030303030303030353238393132313439393339303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323834383535302B303030303030303030323834383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383438353530424454202020202020202020202020202030353053575441544D]
+12:58:59.162 	INFO 	transaction.cpp    	1372 	getRequestMess 	60597542365035 Checking if original transaction exists in in-memory database
+12:58:59.163 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365035 key [NetworkMgr_603]
+12:58:59.163 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365035 Network record Found
+12:58:59.163 	DEBUG 	transactionstore.c 	0690 	getTransaction 	60597542365035 destChannelKey = [477792******616520251016125827528912149939]
+12:58:59.164 	DEBUG 	transactionstore.c 	0708 	getTransaction 	60597542365035 Original message as retrieved from database queue
+12:58:59.164 	DEBUG 	transactionstore.c 	0709 	getTransaction 	60597542365035 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxLogID = [397795894] , srcChannelKey = [20251016125827149939]
+12:58:59.164 	INFO 	transaction.cpp    	1385 	getRequestMess 	60597542365035 Original transaction found successfully
+12:58:59.164 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365035 SRC channelType = ATM
+12:58:59.164 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365035 Sending message to TPE_1  sourceChannelID  41
+12:58:59.164 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365035 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ .ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢10·ACQ_INSTITUTION_ID_CODE«72000000000·ADDITIONAL_DATA_PRIVATEÙf+0000000002848550+0000000002848550+0000000000000000+0000000000000000+0000000002848550BDT              ¬ADD_RES_DATAÙf+0000000002848550+0000000002848550+0000000000000000+0000000000000000+0000000002848550BDT              ²AMOUNT_TRANSACTION¬000000050000°AUTH_ID_RESPONSE¦149939±AVAILABLE_BALANCE§2848550­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016·DESTINATION_CHANNEL_KEYÙ*477792******616520251016125827528912149939­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦477792¦LOG_ID®60597542365035©LOG_LEVEL¡2§MESSAGEÚ31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031313030303030303030303035303030303134393933393235313031363132353832373130313631313732303030303030303030353238393132313439393339303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323834383535302B303030303030303030323834383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032383438353530424454202020202020202020202020202030353053575441544D¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0210¶ORIGINAL_RESPONSE_CODE£000£PAN°477792******6165¯PROCESSING_CODE¦011000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£ATM­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528912149939±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦149939¶TIME_LOCAL_TRANSACTION¦125827«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016125827 ]
+12:58:59.164 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365035 Message sent to stream = [iris_TPE_1] Reply = [1760597939164-0]
+12:58:59.164 	INFO 	transactionprocess 	1030 	startParsing   	60597542365035 THREADTIME 00:00:00.004365
+12:58:59.164 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365035 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+13:05:01.767 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365035 Event received on stream
+13:05:01.767 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365035 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760598301767-0]
+13:05:01.767 	DEBUG 	transactionprocess 	0263 	process        	60597542365035 PROCESSING TRANSACTION
+13:05:01.768 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365035 dateTime [20251016124855]
+13:05:01.768 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365035 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:05:01.768 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365035 dateTime [20251016124855]
+13:05:01.768 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365035 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:05:02.363 	INFO 	transactionprocess 	0981 	startParsing   	60597542365066 Received message with priority [0]
+13:05:02.363 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365066 Message from Channel[21] Endpoint[603]
+13:05:02.363 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365066 Hex dump 
+0000 31 32 31 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1210 0          
+0010 00 00 00 30 31 36 34 37 37 37 39 32 30 30 30 36        0164777920006
+0020 30 34 36 31 36 35 30 31 30 30 30 30 30 30 30 30     0461650100000000
+0030 30 30 30 35 30 30 30 30 31 34 39 39 36 30 32 35     0005000014996025
+0040 31 30 31 36 31 33 30 34 33 33 31 30 31 36 31 31     1016130433101611
+0050 37 32 30 30 30 30 30 30 30 30 30 35 32 38 39 31     7200000000052891
+0060 33 31 34 39 39 36 30 30 30 30 30 30 30 30 30 30     3149960000000000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2B 30 30 30 30 30 30 30 30 30 32 37 39 38     02+0000000002798
+00A0 35 35 30 2B 30 30 30 30 30 30 30 30 30 32 37 39     550+000000000279
+00B0 38 35 35 30 2B 30 30 30 30 30 30 30 30 30 30 30     8550+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30     000000+000000000
+00E0 32 37 39 38 35 35 30 42 44 54 20 20 20 20 20 20     2798550BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 41 54             050SWTAT
+0100 4D                                                  M
+13:05:02.363 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365066 Attaching library ./lib/libtranslatorfinnacle.so
+13:05:02.363 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365066 Configuration key :[Configuration_ATMCMTRACE]
+13:05:02.363 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365066 Configuration value Found
+13:05:02.364 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365066 Setting message format [finnacle]
+13:05:02.364 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365066 Parsing Header
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1210]
+13:05:02.364 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365066 Header parsed successfully
+13:05:02.364 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365066 Parsing message fields
+13:05:02.364 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365066 Bitmap
+13:05:02.364 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365066 BCD or EBCDIC
+13:05:02.364 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365066 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+13:05:02.364 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365066 Secondary bitmap check binary = 1111
+13:05:02.364 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365066 Secondry bitmap found 
+13:05:02.364 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365066 Tertiary bitmap check binary = 0000
+13:05:02.364 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365066 Bitmap set successfully
+13:05:02.364 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365066 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:05:02.364 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365066 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4777920006046165]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000050000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][149960]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016130433]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][72000000000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528913149960]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][000000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+13:05:02.364 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365066 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][ATM]
+13:05:02.364 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365066 Fields parsed successfully
+13:05:02.364 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365066 STEP1: Message fields parsed successfully
+13:05:02.364 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365066 Validating mandatory and conditional fields
+13:05:02.364 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365066 key [1210IN]
+13:05:02.364 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365066 Conditional field [PROCESSING_CODE]
+13:05:02.364 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365066 Conditional field found, value [010000]
+13:05:02.364 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365066 Value subset [01]
+13:05:02.364 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365066 Condition unmatched
+13:05:02.364 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365066 Optional field [FILE_RECORD] not found
+13:05:02.364 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365066 STEP 2: Mandatory fields validated successfully
+13:05:02.364 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365066 track2Data = []
+13:05:02.364 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365066 Relationship ID = []
+13:05:02.364 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365066 PAN = [4777920006046165]
+13:05:02.364 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365066 IMD = [477792]
+13:05:02.364 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365066 STEP 3: Subfields parsed successfully
+13:05:02.364 	DEBUG 	mask.cpp           	0214 	masking        	60597542365066 Applying Partial Masking
+13:05:02.364 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365066 Masked values filled successfully
+13:05:02.364 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365066 CENTURY  = [2025]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365066 DATE LOCAL  = [20251016]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365066 TIME LOCAL  = [130433]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365066 Acct 1  []
+13:05:02.364 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365066 Acct 1  []
+13:05:02.364 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365066 Acct 2  []
+13:05:02.364 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365066 TranCode  [01]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365066 RESERVED13:   []
+13:05:02.364 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365066 PAN For IBFT INCOMING = [477792******6165]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365066 Transaction Data = []
+13:05:02.364 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365066 Record Data  []
+13:05:02.364 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365066 Finding mapping for [RESPONSE_CODE]
+13:05:02.364 	INFO 	translator.cpp     	1548 	mapField       	60597542365066 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365066 tranCode [01]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365066 additionalData After trim [2798550]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365066 Addition Data [+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+13:05:02.364 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365066 Message Type = [0210]
+13:05:02.364 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365066 Transaction Code01
+13:05:02.364 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365066 Reserved 6 [ATM]
+13:05:02.364 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365066 Fetching Channel Type WRT Channel ID [HOST]
+13:05:02.364 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365066 Channel Type HOST
+13:05:02.364 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365066 ACQ INST ID CODE : 72000000000
+13:05:02.364 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365066 Transaction Code :01
+13:05:02.364 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365066 Transaction Code :01
+13:05:02.364 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365066 STEP 4: Incoming fields mapped successfully
+13:05:02.364 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365066 Response Cose [000]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365066 tranCode [01]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365066 additionalData After trim [2798550]
+13:05:02.364 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365066 Addition Data [+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ]
+13:05:02.364 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365066 STEP 5: Transaction specific fields parsed successfully
+13:05:02.364 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365066 STEP 7: Institution based customization done successfully
+13:05:02.364 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365066 Masking Message Fields
+13:05:02.364 	DEBUG 	mask.cpp           	0214 	masking        	60597542365066 Applying Partial Masking
+13:05:02.364 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365066 Masked values filled successfully
+13:05:02.364 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365066 Message Stamp = [20251016130433149960528913149960477792******6165]
+13:05:02.364 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365066 DateTime = [20251016130433]
+13:05:02.364 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365066 Stan [149960]
+13:05:02.364 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365066 RRN [528913149960]
+13:05:02.364 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365066 Message fields parsed successfully
+13:05:02.364 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365066 Message processed successfully
+13:05:02.364 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365066 Setting message format [FINNACLE]
+13:05:02.364 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365066 hexData [31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303035303030303134393936303235313031363133303433333130313631313732303030303030303030353238393133313439393630303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323739383535302B303030303030303030323739383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032373938353530424454202020202020202020202020202030353053575441544D]
+13:05:02.365 	INFO 	transaction.cpp    	1372 	getRequestMess 	60597542365066 Checking if original transaction exists in in-memory database
+13:05:02.365 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365066 key [NetworkMgr_603]
+13:05:02.365 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365066 Network record Found
+13:05:02.365 	DEBUG 	transactionstore.c 	0690 	getTransaction 	60597542365066 destChannelKey = [477792******616520251016130433528913149960]
+13:05:02.365 	DEBUG 	transactionstore.c 	0708 	getTransaction 	60597542365066 Original message as retrieved from database queue
+13:05:02.365 	DEBUG 	transactionstore.c 	0709 	getTransaction 	60597542365066 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxLogID = [397795915] , srcChannelKey = [20251016130433149960]
+13:05:02.365 	INFO 	transaction.cpp    	1385 	getRequestMess 	60597542365066 Original transaction found successfully
+13:05:02.365 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365066 SRC channelType = ATM
+13:05:02.365 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365066 Sending message to TPE_1  sourceChannelID  41
+13:05:02.365 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365066 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ .ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«72000000000·ADDITIONAL_DATA_PRIVATEÙf+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ¬ADD_RES_DATAÙf+0000000002798550+0000000002798550+0000000000000000+0000000000000000+0000000002798550BDT              ²AMOUNT_TRANSACTION¬000000050000°AUTH_ID_RESPONSE¦149960±AVAILABLE_BALANCE§2798550­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016·DESTINATION_CHANNEL_KEYÙ*477792******616520251016130433528913149960­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦477792¦LOG_ID®60597542365066©LOG_LEVEL¡2§MESSAGEÚ31323130F03080010EC1800000000000000000303136343737373932303030363034363136353031303030303030303030303035303030303134393936303235313031363133303433333130313631313732303030303030303030353238393133313439393630303030303030303030303232352020202020202020202020203531303120202020202020202020203130322B303030303030303030323739383535302B303030303030303030323739383535302B303030303030303030303030303030302B303030303030303030303030303030302B30303030303030303032373938353530424454202020202020202020202020202030353053575441544D¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0210¶ORIGINAL_RESPONSE_CODE£000£PAN°477792******6165¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£ATM­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913149960±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦149960¶TIME_LOCAL_TRANSACTION¦130433«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016130433 ]
+13:05:02.366 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365066 Message sent to stream = [iris_TPE_1] Reply = [1760598302365-0]
+13:05:02.366 	INFO 	transactionprocess 	1030 	startParsing   	60597542365066 THREADTIME 00:00:00.002414
+13:05:02.366 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365066 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+13:48:33.619 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365066 Event received on stream
+13:48:33.619 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365066 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760600913618-0]
+13:48:33.619 	DEBUG 	transactionprocess 	0263 	process        	60597542365066 PROCESSING TRANSACTION
+13:48:33.619 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365066 dateTime [20251016124855]
+13:48:33.619 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365066 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:48:33.619 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365066 dateTime [20251016124855]
+13:48:33.619 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365066 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:48:34.487 	INFO 	transactionprocess 	0981 	startParsing   	60597542365279 Received message with priority [0]
+13:48:34.487 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365279 Message from Channel[21] Endpoint[603]
+13:48:34.487 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365279 Hex dump 
+0000 31 32 33 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1230 0          
+0010 00 00 00 30 31 36 34 37 36 31 37 33 39 30 30 31        0164761739001
+0020 30 31 30 31 31 39 30 31 30 30 30 30 30 30 30 30     0101190100000000
+0030 30 30 30 35 30 30 30 30 31 35 30 30 37 33 32 35     0005000015007325
+0040 31 30 31 36 31 33 34 38 32 38 31 30 31 36 31 31     1016134828101611
+0050 34 31 38 31 36 30 30 30 30 30 30 35 32 38 39 31     4181600000052891
+0060 33 31 35 30 30 37 33 30 30 36 38 30 38 30 30 30     3150073006808000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2D 30 30 30 30 30 30 32 36 38 30 36 35 30     02-0000002680650
+00A0 30 30 30 2D 30 30 30 30 30 30 32 36 38 30 36 35     000-000000268065
+00B0 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30 30     0000+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2D 30 30 30 30 30 30 32 36 38     000000-000000268
+00E0 30 36 35 30 30 30 30 42 44 54 20 20 20 20 20 20     0650000BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 53 4D             050SWTSM
+0100 53                                                  S
+13:48:34.487 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365279 Attaching library ./lib/libtranslatorfinnacle.so
+13:48:34.487 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365279 Configuration key :[Configuration_ATMCMTRACE]
+13:48:34.487 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365279 Configuration value Found
+13:48:34.487 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365279 Setting message format [finnacle]
+13:48:34.487 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365279 Parsing Header
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1230]
+13:48:34.487 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365279 Header parsed successfully
+13:48:34.487 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365279 Parsing message fields
+13:48:34.487 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365279 Bitmap
+13:48:34.487 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365279 BCD or EBCDIC
+13:48:34.487 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365279 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+13:48:34.487 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365279 Secondary bitmap check binary = 1111
+13:48:34.487 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365279 Secondry bitmap found 
+13:48:34.487 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365279 Tertiary bitmap check binary = 0000
+13:48:34.487 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365279 Bitmap set successfully
+13:48:34.487 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365279 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:48:34.487 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365279 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4761739001010119]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000050000]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][150073]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016134828]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][41816000000]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528913150073]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][006808]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+13:48:34.487 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365279 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][SMS]
+13:48:34.487 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365279 Fields parsed successfully
+13:48:34.487 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365279 STEP1: Message fields parsed successfully
+13:48:34.487 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365279 Validating mandatory and conditional fields
+13:48:34.487 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365279 key [1230IN]
+13:48:34.487 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365279 Conditional field [PROCESSING_CODE]
+13:48:34.487 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365279 Conditional field found, value [010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365279 Value subset [01]
+13:48:34.487 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365279 Condition unmatched
+13:48:34.487 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365279 Conditional field [PROCESSING_CODE]
+13:48:34.487 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365279 Conditional field found, value [010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365279 Value subset [01]
+13:48:34.487 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365279 Condition unmatched
+13:48:34.487 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365279 Conditional field [PROCESSING_CODE]
+13:48:34.487 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365279 Conditional field found, value [010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365279 Value subset [01]
+13:48:34.487 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365279 Condition unmatched
+13:48:34.487 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365279 Conditional field [PROCESSING_CODE]
+13:48:34.487 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365279 Conditional field found, value [010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365279 Value subset [01]
+13:48:34.487 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365279 Condition unmatched
+13:48:34.487 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365279 Conditional field [PROCESSING_CODE]
+13:48:34.487 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365279 Conditional field found, value [010000]
+13:48:34.487 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365279 Value subset [01]
+13:48:34.487 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365279 Condition unmatched
+13:48:34.487 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365279 STEP 2: Mandatory fields validated successfully
+13:48:34.487 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365279 track2Data = []
+13:48:34.487 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365279 Relationship ID = []
+13:48:34.487 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365279 PAN = [4761739001010119]
+13:48:34.487 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365279 IMD = [476173]
+13:48:34.488 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365279 STEP 3: Subfields parsed successfully
+13:48:34.488 	DEBUG 	mask.cpp           	0214 	masking        	60597542365279 Applying Partial Masking
+13:48:34.488 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365279 Masked values filled successfully
+13:48:34.488 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365279 CENTURY  = [2025]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365279 DATE LOCAL  = [20251016]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365279 TIME LOCAL  = [134828]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365279 Acct 1  []
+13:48:34.488 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365279 Acct 1  []
+13:48:34.488 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365279 Acct 2  []
+13:48:34.488 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365279 TranCode  [01]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365279 RESERVED13:   []
+13:48:34.488 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365279 PAN For IBFT INCOMING = [476173******0119]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365279 Transaction Data = []
+13:48:34.488 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365279 Record Data  []
+13:48:34.488 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365279 Finding mapping for [RESPONSE_CODE]
+13:48:34.488 	INFO 	translator.cpp     	1548 	mapField       	60597542365279 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365279 tranCode [01]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365279 additionalData After trim [2680650000]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365279 Addition Data [-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:48:34.488 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365279 Message Type = [0230]
+13:48:34.488 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365279 Transaction Code01
+13:48:34.488 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365279 Reserved 6 [SMS]
+13:48:34.488 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365279 Fetching Channel Type WRT Channel ID [HOST]
+13:48:34.488 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365279 Channel Type HOST
+13:48:34.488 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365279 ACQ INST ID CODE : 41816000000
+13:48:34.488 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365279 Transaction Code :01
+13:48:34.488 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365279 Transaction Code :01
+13:48:34.488 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365279 STEP 4: Incoming fields mapped successfully
+13:48:34.488 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365279 Response Cose [000]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365279 tranCode [01]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365279 additionalData After trim [2680650000]
+13:48:34.488 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365279 Addition Data [-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:48:34.488 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365279 STEP 5: Transaction specific fields parsed successfully
+13:48:34.488 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365279 STEP 7: Institution based customization done successfully
+13:48:34.488 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365279 Masking Message Fields
+13:48:34.488 	DEBUG 	mask.cpp           	0214 	masking        	60597542365279 Applying Partial Masking
+13:48:34.488 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365279 Masked values filled successfully
+13:48:34.488 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365279 Message Stamp = [20251016134828150073528913150073476173******0119]
+13:48:34.488 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365279 DateTime = [20251016134828]
+13:48:34.488 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365279 Stan [150073]
+13:48:34.488 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365279 RRN [528913150073]
+13:48:34.488 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365279 Message fields parsed successfully
+13:48:34.488 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365279 Message processed successfully
+13:48:34.488 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365279 Setting message format [FINNACLE]
+13:48:34.488 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365279 hexData [31323330F03080010EC1800000000000000000303136343736313733393030313031303131393031303030303030303030303035303030303135303037333235313031363133343832383130313631313431383136303030303030353238393133313530303733303036383038303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303635303030302D303030303030323638303635303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303635303030304244542020202020202020202020202020303530535754534D53]
+13:48:34.488 	INFO 	transaction.cpp    	2517 	getAdviceReque 	60597542365279 Getting Advice request send To Acquirer from in-memory db
+13:48:34.488 	DEBUG 	saf.cpp            	1600 	adjustMessageT 	60597542365279 Adjusting message type, to match unique channel key from messageType = [0230] to messageType = [0220]
+13:48:34.488 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365279 key [NetworkMgr_603]
+13:48:34.488 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365279 Network record Found
+13:48:34.488 	DEBUG 	safstore.cpp       	0625 	getSAFRecord   	60597542365279 Get SAF record from in-memory DB for channel key = [476173******011920251016134828528913150073]
+13:48:34.488 	INFO 	safstore.cpp       	0727 	getSAF         	60597542365279 Getting record with key [iris:saf:476173******011920251016134828528913150073-21]
+13:48:34.488 	DEBUG 	safstore.cpp       	0738 	getSAF         	60597542365279 SAFID = [17377303], sentAttempts = [4] status =[1], channelKey =[476173******011920251016134828528913150073], channelID = [21]] toNode =[603], sendTime =[20251016134833], message = [Þ c°ACCOUNT_CURRENCY «ACCOUNT_ID1 «ACCOUNT_ID2¹                         ¬ACCOUNT_TYPE ¼ACQ_INSTITUTION_COUNTRY_CODE£050·ACQ_INSTITUTION_ID_CODE¦720000·ADDITIONAL_DATA_PRIVATE ¬ADD_RES_DATA ªAMOUNT_FEE ²AMOUNT_FEE_ACCOUNT ºAMOUNT_TRANSACTION_ACCOUNT ·AMOUNT_TRANSACTION_BASE ªAUTHORIZER¤0000°AUTH_ID_RESPONSE¦006808µCARD_ACCEPTOR_ID_CODE¤5101»CARD_ACCEPTOR_NAME_LOCATIONÙ(PANCHOGOR AGRI. UNIT ATM PANCHOGOR    BD¹CARD_ACCEPTOR_TERMINAL_ID¤0225»CARD_HOLDER_BILLING_FEE_ISS »CARD_HOLDER_BILL_AMOUNT_ISS ¬CARD_SEQ_NUM£001©CARD_TYPE¥OFFUS¾CONV_RATE_CARD_HOLDER_BILL_ISS ¸CONV_RATE_SETTLEMENT_ISS »CURRENCY_CODE_CARD_BILL_ISS ¼CURRENCY_CODE_SETTLEMENT_ISS ½CURRENCY_CODE_TRANSACTION_ISS£050«CUSTOMER_ID ¬DATE_CAPTURE ¯DATE_CONVERSION «DATE_EXPIRY¤2212¶DATE_LOCAL_TRANSACTION¨20251016¯DATE_SETTLEMENT ¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603±FEE_CURRENCY_CODE »FORWARD_INSTITUTION_ID_CODE¤0001¦LOG_ID®60597542365278¶MERCHANT_CATEGORY_CODE¤6011¬MESSAGE_TYPE¤1220·NETWORK_MANAGEMENT_CODE ¶ORIGINAL_DATA_ELEMENTS ²ORIGINAL_DATE_TIME £PAN°476173******0119²POS_CONDITION_CODE ®POS_ENTRY_MODE£051¯PROCESSING_CODE¦010000ªPRODUCT_ID ½RECEIVING_INSTITUTION_ID_CODE¦418160«RECORD_DATA ¨REP_AMTS ©RESERVED1 ªRESERVED10£BGDªRESERVED11¢BDªRESERVED12 ªRESERVED13 ªRESERVED14 ªRESERVED15Ù°9F0306000000000000950580C00480009F3704E7C37E6E9F100706010A03A0A8F09F2608396C60FEA06A335E9F360207A782025C009C01019F1A0200509A032510169F02060000000500005F2A0200505F3401019F270180ªRESERVED16 ªRESERVED17 ªRESERVED18 ªRESERVED19 ©RESERVED2 ªRESERVED20£201ªRESERVED21¢44ªRESERVED22 ªRESERVED23¢21ªRESERVED24¨00218120ªRESERVED25 ©RESERVED3 ©RESERVED4 ©RESERVED5º500x1|1000x0|1000x0|1000x0©RESERVED6 ©RESERVED7 ©RESERVED8 ©RESERVED9 ­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150073¦SAF_ID¨17377303±SAF_SEND_ATTEMPTS¡5¬SERVICE_TYPE£ICCµSETTLEMENT_AMOUNT_ISS ²SETTLEMENT_FEE_ISS ±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¹SYSTEM_TRACE_AUDIT_NUMBER¦150073­TERMINAL_DATA ¶TIME_LOCAL_TRANSACTION¦134828«TRACK2_DATA ¶TRANSACTION_AMOUNT_ISS¬000000050000°TRANSACTION_CODE¢01³TRANSACTION_LINK_ID ²TRANSACTION_LOG_ID©397796026¶TRANSACTION_ORIGINATOR ²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016134828©TRAN_DESC µVISA_AUTH_C_INDICATOR ¯VISA_NETWORK_ID ³VISA_TRANSACTION_ID ], cca =[], responseCode = []
+13:48:34.488 	DEBUG 	safstore.cpp       	0637 	getSAFRecord   	60597542365279 responseCode [000]
+13:48:34.488 	DEBUG 	safstore.cpp       	0648 	getSAFRecord   	60597542365279 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxDateTime = [20251016134828] , srcChannelKey = [476173******011920251016134828528913150073]
+13:48:34.488 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365279 SRC channelType = 
+13:48:34.489 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365279 Sending message to TPE_1  sourceChannelID  41
+13:48:34.489 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365279 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ /ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«41816000000·ADDITIONAL_DATA_PRIVATEÙf-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ¬ADD_RES_DATAÙf-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ²AMOUNT_TRANSACTION¬000000050000°AUTH_ID_RESPONSE¦150073±AVAILABLE_BALANCEª2680650000­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦476173¦LOG_ID®60597542365279©LOG_LEVEL¡2§MESSAGEÚ31323330F03080010EC1800000000000000000303136343736313733393030313031303131393031303030303030303030303035303030303135303037333235313031363133343832383130313631313431383136303030303030353238393133313530303733303036383038303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303635303030302D303030303030323638303635303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303635303030304244542020202020202020202020202020303530535754534D53¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0230¶ORIGINAL_RESPONSE_CODE£000£PAN°476173******0119¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£SMS­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150073±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦150073¶TIME_LOCAL_TRANSACTION¦134828«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016134828 ]
+13:48:34.489 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365279 Message sent to stream = [iris_TPE_1] Reply = [1760600914488-0]
+13:48:34.489 	INFO 	transactionprocess 	1030 	startParsing   	60597542365279 THREADTIME 00:00:00.002077
+13:48:34.489 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365279 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+13:55:52.79 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365279 Event received on stream
+13:55:52.80 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365279 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760601352079-0]
+13:55:52.80 	DEBUG 	transactionprocess 	0263 	process        	60597542365279 PROCESSING TRANSACTION
+13:55:52.80 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365279 dateTime [20251016124855]
+13:55:52.80 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365279 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:55:52.80 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365279 dateTime [20251016124855]
+13:55:52.80 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365279 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:55:53.446 	INFO 	transactionprocess 	0981 	startParsing   	60597542365317 Received message with priority [0]
+13:55:53.446 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365317 Message from Channel[21] Endpoint[603]
+13:55:53.446 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365317 Hex dump 
+0000 31 32 33 30 F0 30 80 01 0E C1 80 00 00 00 00 00     1230 0          
+0010 00 00 00 30 31 36 34 37 36 31 37 33 39 30 30 31        0164761739001
+0020 30 31 30 31 31 39 30 31 30 30 30 30 30 30 30 30     0101190100000000
+0030 30 30 31 30 30 30 30 30 31 35 30 30 39 33 32 35     0010000015009325
+0040 31 30 31 36 31 33 35 35 34 32 31 30 31 36 31 31     1016135542101611
+0050 34 31 38 31 36 30 30 30 30 30 30 35 32 38 39 31     4181600000052891
+0060 33 31 35 30 30 39 33 30 30 38 32 32 39 30 30 30     3150093008229000
+0070 30 32 32 35 20 20 20 20 20 20 20 20 20 20 20 20     0225            
+0080 35 31 30 31 20 20 20 20 20 20 20 20 20 20 20 31     5101           1
+0090 30 32 2D 30 30 30 30 30 30 32 36 38 30 37 35 30     02-0000002680750
+00A0 30 30 30 2D 30 30 30 30 30 30 32 36 38 30 37 35     000-000000268075
+00B0 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30 30     0000+00000000000
+00C0 30 30 30 30 30 2B 30 30 30 30 30 30 30 30 30 30     00000+0000000000
+00D0 30 30 30 30 30 30 2D 30 30 30 30 30 30 32 36 38     000000-000000268
+00E0 30 37 35 30 30 30 30 42 44 54 20 20 20 20 20 20     0750000BDT      
+00F0 20 20 20 20 20 20 20 20 30 35 30 53 57 54 53 4D             050SWTSM
+0100 53                                                  S
+13:55:53.446 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365317 Attaching library ./lib/libtranslatorfinnacle.so
+13:55:53.446 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365317 Configuration key :[Configuration_ATMCMTRACE]
+13:55:53.446 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365317 Configuration value Found
+13:55:53.446 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365317 Setting message format [finnacle]
+13:55:53.446 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365317 Parsing Header
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1230]
+13:55:53.446 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365317 Header parsed successfully
+13:55:53.446 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365317 Parsing message fields
+13:55:53.446 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365317 Bitmap
+13:55:53.446 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365317 BCD or EBCDIC
+13:55:53.446 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365317 Hex dump 
+0000 F0 30 80 01 0E C1 80 00 00 00 00 00 00 00 00 30      0             0
+13:55:53.446 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365317 Secondary bitmap check binary = 1111
+13:55:53.446 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365317 Secondry bitmap found 
+13:55:53.446 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365317 Tertiary bitmap check binary = 0000
+13:55:53.446 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365317 Bitmap set successfully
+13:55:53.446 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365317 Bitmap = [11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:55:53.446 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365317 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, ]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4761739001010119]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000100000]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][150093]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016135542]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][41816000000]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [12]Position = [91] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528913150093]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [6]Position = [103] DE-38 AUTH_ID_RESPONSE [6][008229]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [3]Position = [109] DE-39 RESPONSE_CODE [3][000]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [16]Position = [112] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [15]Position = [128] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 LLLVariable->ASCII->Length = [105]Position = [143] DE-48 ADDITIONAL_DATA_PRIVATE [105][-0000002680750000-0000002680750000+0000000000000000+0000000000000000-0000002680750000BDT              ]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [3]Position = [248] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [3]Position = [251] DE-123 RESERVED5 [3][SWT]
+13:55:53.446 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365317 Fixed->ASCII->Length = [3]Position = [254] DE-124 RESERVED6 [3][SMS]
+13:55:53.446 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365317 Fields parsed successfully
+13:55:53.446 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365317 STEP1: Message fields parsed successfully
+13:55:53.446 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365317 Validating mandatory and conditional fields
+13:55:53.446 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365317 key [1230IN]
+13:55:53.446 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365317 Conditional field [PROCESSING_CODE]
+13:55:53.446 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365317 Conditional field found, value [010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365317 Value subset [01]
+13:55:53.446 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365317 Condition unmatched
+13:55:53.446 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365317 Conditional field [PROCESSING_CODE]
+13:55:53.446 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365317 Conditional field found, value [010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365317 Value subset [01]
+13:55:53.446 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365317 Condition unmatched
+13:55:53.446 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365317 Conditional field [PROCESSING_CODE]
+13:55:53.446 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365317 Conditional field found, value [010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365317 Value subset [01]
+13:55:53.446 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365317 Condition unmatched
+13:55:53.446 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365317 Conditional field [PROCESSING_CODE]
+13:55:53.446 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365317 Conditional field found, value [010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365317 Value subset [01]
+13:55:53.446 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365317 Condition unmatched
+13:55:53.446 	DEBUG 	translator.cpp     	1617 	CheckCondition 	60597542365317 Conditional field [PROCESSING_CODE]
+13:55:53.446 	DEBUG 	translator.cpp     	1627 	CheckCondition 	60597542365317 Conditional field found, value [010000]
+13:55:53.446 	DEBUG 	translator.cpp     	1648 	CheckCondition 	60597542365317 Value subset [01]
+13:55:53.446 	ERROR 	translator.cpp     	1662 	CheckCondition 	60597542365317 Condition unmatched
+13:55:53.446 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365317 STEP 2: Mandatory fields validated successfully
+13:55:53.446 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365317 track2Data = []
+13:55:53.446 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365317 Relationship ID = []
+13:55:53.446 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365317 PAN = [4761739001010119]
+13:55:53.446 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365317 IMD = [476173]
+13:55:53.446 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365317 STEP 3: Subfields parsed successfully
+13:55:53.446 	DEBUG 	mask.cpp           	0214 	masking        	60597542365317 Applying Partial Masking
+13:55:53.446 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365317 Masked values filled successfully
+13:55:53.446 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365317 CENTURY  = [2025]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365317 DATE LOCAL  = [20251016]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365317 TIME LOCAL  = [135542]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365317 Acct 1  []
+13:55:53.446 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365317 Acct 1  []
+13:55:53.446 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365317 Acct 2  []
+13:55:53.446 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365317 TranCode  [01]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365317 RESERVED13:   []
+13:55:53.446 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365317 PAN For IBFT INCOMING = [476173******0119]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365317 Transaction Data = []
+13:55:53.446 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365317 Record Data  []
+13:55:53.446 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365317 Finding mapping for [RESPONSE_CODE]
+13:55:53.446 	INFO 	translator.cpp     	1548 	mapField       	60597542365317 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+13:55:53.446 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365317 tranCode [01]
+13:55:53.446 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365317 additionalData After trim [2680750000]
+13:55:53.446 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365317 Addition Data [-0000002680750000-0000002680750000+0000000000000000+0000000000000000-0000002680750000BDT              ]
+13:55:53.446 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365317 Message Type = [0230]
+13:55:53.446 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365317 Transaction Code01
+13:55:53.446 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365317 Reserved 6 [SMS]
+13:55:53.447 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365317 Fetching Channel Type WRT Channel ID [HOST]
+13:55:53.447 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365317 Channel Type HOST
+13:55:53.447 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365317 ACQ INST ID CODE : 41816000000
+13:55:53.447 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365317 Transaction Code :01
+13:55:53.447 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365317 Transaction Code :01
+13:55:53.447 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365317 STEP 4: Incoming fields mapped successfully
+13:55:53.447 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365317 Response Cose [000]
+13:55:53.447 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365317 tranCode [01]
+13:55:53.447 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365317 additionalData After trim [2680750000]
+13:55:53.447 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365317 Addition Data [-0000002680750000-0000002680750000+0000000000000000+0000000000000000-0000002680750000BDT              ]
+13:55:53.447 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365317 STEP 5: Transaction specific fields parsed successfully
+13:55:53.447 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365317 STEP 7: Institution based customization done successfully
+13:55:53.447 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365317 Masking Message Fields
+13:55:53.447 	DEBUG 	mask.cpp           	0214 	masking        	60597542365317 Applying Partial Masking
+13:55:53.447 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365317 Masked values filled successfully
+13:55:53.447 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365317 Message Stamp = [20251016135542150093528913150093476173******0119]
+13:55:53.447 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365317 DateTime = [20251016135542]
+13:55:53.447 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365317 Stan [150093]
+13:55:53.447 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365317 RRN [528913150093]
+13:55:53.447 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365317 Message fields parsed successfully
+13:55:53.447 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365317 Message processed successfully
+13:55:53.447 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365317 Setting message format [FINNACLE]
+13:55:53.447 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365317 hexData [31323330F03080010EC1800000000000000000303136343736313733393030313031303131393031303030303030303030303130303030303135303039333235313031363133353534323130313631313431383136303030303030353238393133313530303933303038323239303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303735303030302D303030303030323638303735303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303735303030304244542020202020202020202020202020303530535754534D53]
+13:55:53.447 	INFO 	transaction.cpp    	2517 	getAdviceReque 	60597542365317 Getting Advice request send To Acquirer from in-memory db
+13:55:53.447 	DEBUG 	saf.cpp            	1600 	adjustMessageT 	60597542365317 Adjusting message type, to match unique channel key from messageType = [0230] to messageType = [0220]
+13:55:53.447 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365317 key [NetworkMgr_603]
+13:55:53.447 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365317 Network record Found
+13:55:53.447 	DEBUG 	safstore.cpp       	0625 	getSAFRecord   	60597542365317 Get SAF record from in-memory DB for channel key = [476173******011920251016135542528913150093]
+13:55:53.447 	INFO 	safstore.cpp       	0727 	getSAF         	60597542365317 Getting record with key [iris:saf:476173******011920251016135542528913150093-21]
+13:55:53.447 	DEBUG 	safstore.cpp       	0738 	getSAF         	60597542365317 SAFID = [17377304], sentAttempts = [4] status =[1], channelKey =[476173******011920251016135542528913150093], channelID = [21]] toNode =[603], sendTime =[20251016135552], message = [Þ c°ACCOUNT_CURRENCY «ACCOUNT_ID1 «ACCOUNT_ID2¹                         ¬ACCOUNT_TYPE ¼ACQ_INSTITUTION_COUNTRY_CODE£050·ACQ_INSTITUTION_ID_CODE¦720000·ADDITIONAL_DATA_PRIVATE ¬ADD_RES_DATA ªAMOUNT_FEE ²AMOUNT_FEE_ACCOUNT ºAMOUNT_TRANSACTION_ACCOUNT ·AMOUNT_TRANSACTION_BASE ªAUTHORIZER¤0000°AUTH_ID_RESPONSE¦008229µCARD_ACCEPTOR_ID_CODE¤5101»CARD_ACCEPTOR_NAME_LOCATIONÙ(PANCHOGOR AGRI. UNIT ATM PANCHOGOR    BD¹CARD_ACCEPTOR_TERMINAL_ID¤0225»CARD_HOLDER_BILLING_FEE_ISS »CARD_HOLDER_BILL_AMOUNT_ISS ¬CARD_SEQ_NUM£001©CARD_TYPE¥OFFUS¾CONV_RATE_CARD_HOLDER_BILL_ISS ¸CONV_RATE_SETTLEMENT_ISS »CURRENCY_CODE_CARD_BILL_ISS ¼CURRENCY_CODE_SETTLEMENT_ISS ½CURRENCY_CODE_TRANSACTION_ISS£050«CUSTOMER_ID ¬DATE_CAPTURE ¯DATE_CONVERSION «DATE_EXPIRY¤2212¶DATE_LOCAL_TRANSACTION¨20251016¯DATE_SETTLEMENT ¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603±FEE_CURRENCY_CODE »FORWARD_INSTITUTION_ID_CODE¤0001¦LOG_ID®60597542365316¶MERCHANT_CATEGORY_CODE¤6011¬MESSAGE_TYPE¤1220·NETWORK_MANAGEMENT_CODE ¶ORIGINAL_DATA_ELEMENTS ²ORIGINAL_DATE_TIME £PAN°476173******0119²POS_CONDITION_CODE ®POS_ENTRY_MODE£051¯PROCESSING_CODE¦010000ªPRODUCT_ID ½RECEIVING_INSTITUTION_ID_CODE¦418160«RECORD_DATA ¨REP_AMTS ©RESERVED1 ªRESERVED10£BGDªRESERVED11¢BDªRESERVED12 ªRESERVED13 ªRESERVED14 ªRESERVED15Ù°9F0306000000000000950580C00480009F3704BB4C00E19F100706010A03A0A8F09F2608D0278B3EF69CF2009F360207A882025C009C01019F1A0200509A032510169F02060000001000005F2A0200505F3401019F270180ªRESERVED16 ªRESERVED17 ªRESERVED18 ªRESERVED19 ©RESERVED2 ªRESERVED20£201ªRESERVED21¢44ªRESERVED22 ªRESERVED23¢21ªRESERVED24¨00218120ªRESERVED25 ©RESERVED3 ©RESERVED4 ©RESERVED5º500x0|1000x0|1000x0|1000x1©RESERVED6 ©RESERVED7 ©RESERVED8 ©RESERVED9 ­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150093¦SAF_ID¨17377304±SAF_SEND_ATTEMPTS¡5¬SERVICE_TYPE£ICCµSETTLEMENT_AMOUNT_ISS ²SETTLEMENT_FEE_ISS ±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¹SYSTEM_TRACE_AUDIT_NUMBER¦150093­TERMINAL_DATA ¶TIME_LOCAL_TRANSACTION¦135542«TRACK2_DATA ¶TRANSACTION_AMOUNT_ISS¬000000100000°TRANSACTION_CODE¢01³TRANSACTION_LINK_ID ²TRANSACTION_LOG_ID©397796045¶TRANSACTION_ORIGINATOR ²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016135542©TRAN_DESC µVISA_AUTH_C_INDICATOR ¯VISA_NETWORK_ID ³VISA_TRANSACTION_ID ], cca =[], responseCode = []
+13:55:53.447 	DEBUG 	safstore.cpp       	0637 	getSAFRecord   	60597542365317 responseCode [000]
+13:55:53.447 	DEBUG 	safstore.cpp       	0648 	getSAFRecord   	60597542365317 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxDateTime = [20251016135542] , srcChannelKey = [476173******011920251016135542528913150093]
+13:55:53.447 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365317 SRC channelType = 
+13:55:53.448 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365317 Sending message to TPE_1  sourceChannelID  41
+13:55:53.448 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365317 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ /ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«41816000000·ADDITIONAL_DATA_PRIVATEÙf-0000002680750000-0000002680750000+0000000000000000+0000000000000000-0000002680750000BDT              ¬ADD_RES_DATAÙf-0000002680750000-0000002680750000+0000000000000000+0000000000000000-0000002680750000BDT              ²AMOUNT_TRANSACTION¬000000100000°AUTH_ID_RESPONSE¦150093±AVAILABLE_BALANCEª2680750000­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001000011101100000110000000000000000000000000000000000000000000000000000000000000000000000000110000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦476173¦LOG_ID®60597542365317©LOG_LEVEL¡2§MESSAGEÚ31323330F03080010EC1800000000000000000303136343736313733393030313031303131393031303030303030303030303130303030303135303039333235313031363133353534323130313631313431383136303030303030353238393133313530303933303038323239303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303735303030302D303030303030323638303735303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303735303030304244542020202020202020202020202020303530535754534D53¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0230¶ORIGINAL_RESPONSE_CODE£000£PAN°476173******0119¯PROCESSING_CODE¦010000«RECORD_DATA ¯RELATIONSHIP_ID ©RESERVED5£SWT©RESERVED6£SMS­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150093±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦150093¶TIME_LOCAL_TRANSACTION¦135542«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016135542 ]
+13:55:53.448 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365317 Message sent to stream = [iris_TPE_1] Reply = [1760601353447-0]
+13:55:53.448 	INFO 	transactionprocess 	1030 	startParsing   	60597542365317 THREADTIME 00:00:00.002241
+13:55:53.448 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365317 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+13:56:45.2 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365317 Event received on stream
+13:56:45.2 	INFO 	redisstreamreader. 	0453 	handleStreamRe 	60597542365317 Acknowledging read on stream [iris_TPE_7] group [iris_TPE_7GROUP] message-ID [1760601405001-0]
+13:56:45.2 	DEBUG 	transactionprocess 	0263 	process        	60597542365317 PROCESSING TRANSACTION
+13:56:45.2 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365317 dateTime [20251016124855]
+13:56:45.2 	INFO 	transactionprocess 	1135 	checkUpdate    	60597542365317 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:56:45.2 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	60597542365317 dateTime [20251016124855]
+13:56:45.2 	INFO 	translationmgr.cpp 	1496 	checkUpdate    	60597542365317 Updated datetime in shared memory is [20251016124855], transactions were loaded at [20251016124855]
+13:56:45.409 	INFO 	transactionprocess 	0981 	startParsing   	60597542365323 Received message with priority [0]
+13:56:45.409 	DEBUG 	translationmgr.cpp 	0673 	processIncomin 	60597542365323 Message from Channel[21] Endpoint[603]
+13:56:45.409 	DEBUG 	translationmgr.cpp 	0678 	processIncomin 	60597542365323 Hex dump 
+0000 31 34 33 30 F0 30 80 01 8E C1 80 00 00 00 00 00     1430 0          
+0010 00 00 00 38 31 36 34 37 36 31 37 33 39 30 30 31        8164761739001
+0020 30 31 30 31 31 39 30 31 30 30 30 30 30 30 30 30     0101190100000000
+0030 30 30 31 30 30 30 30 30 31 35 30 30 39 33 32 35     0010000015009325
+0040 31 30 31 36 31 33 35 35 34 32 31 30 31 36 31 31     1016135542101611
+0050 34 31 38 31 36 30 30 30 30 30 30 31 31 30 30 30     4181600000011000
+0060 30 30 30 30 30 30 30 30 35 32 38 39 31 33 31 35     0000000052891315
+0070 30 30 39 35 55 4E 49 30 30 30 30 30 30 30 32 32     0095UNI000000022
+0080 35 20 20 20 20 20 20 20 20 20 20 20 20 35 31 30     5            510
+0090 31 20 20 20 20 20 20 20 20 20 20 20 31 30 32 2D     1           102-
+00A0 30 30 30 30 30 30 32 36 38 30 36 35 30 30 30 30     0000002680650000
+00B0 2D 30 30 30 30 30 30 32 36 38 30 36 35 30 30 30     -000000268065000
+00C0 30 2B 30 30 30 30 30 30 30 30 30 30 30 30 30 30     0+00000000000000
+00D0 30 30 2B 30 30 30 30 30 30 30 30 30 30 30 30 30     00+0000000000000
+00E0 30 30 30 2D 30 30 30 30 30 30 32 36 38 30 36 35     000-000000268065
+00F0 30 30 30 30 42 44 54 20 20 20 20 20 20 20 20 20     0000BDT         
+0100 20 20 20 20 20 30 35 30 53 57 54 53 4D 53 30 31          050SWTSMS01
+0110 39 30 35 30 20 20 20 20 30 30 30 30 30 30 31 30     9050    00000010
+0120 30 30 30 30                                         0000
+13:56:45.409 	INFO 	translationmgr.cpp 	0462 	getTranslator  	60597542365323 Attaching library ./lib/libtranslatorfinnacle.so
+13:56:45.409 	DEBUG 	configuration.cpp  	0105 	checkCache     	60597542365323 Configuration key :[Configuration_ATMCMTRACE]
+13:56:45.409 	DEBUG 	configuration.cpp  	0107 	checkCache     	60597542365323 Configuration value Found
+13:56:45.409 	INFO 	translationmgr.cpp 	0721 	processIncomin 	60597542365323 Setting message format [finnacle]
+13:56:45.409 	INFO 	translatoriso.cpp  	0034 	parseMessage   	60597542365323 Parsing Header
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [4]Position = [0] DE-7 MESSAGE_TYPE [4][1430]
+13:56:45.409 	INFO 	translatoriso.cpp  	0041 	parseMessage   	60597542365323 Header parsed successfully
+13:56:45.409 	INFO 	translatoriso.cpp  	0043 	parseMessage   	60597542365323 Parsing message fields
+13:56:45.409 	DEBUG 	translator.cpp     	0987 	getElement     	60597542365323 Bitmap
+13:56:45.409 	DEBUG 	translator.cpp     	0994 	getElement     	60597542365323 BCD or EBCDIC
+13:56:45.409 	DEBUG 	translator.cpp     	0998 	getElement     	60597542365323 Hex dump 
+0000 F0 30 80 01 8E C1 80 00 00 00 00 00 00 00 00 38      0             8
+13:56:45.409 	DEBUG 	translator.cpp     	1003 	getElement     	60597542365323 Secondary bitmap check binary = 1111
+13:56:45.409 	DEBUG 	translator.cpp     	1012 	getElement     	60597542365323 Secondry bitmap found 
+13:56:45.409 	DEBUG 	translator.cpp     	1020 	getElement     	60597542365323 Tertiary bitmap check binary = 0000
+13:56:45.409 	INFO 	translatoriso.cpp  	0164 	fillBitmap     	60597542365323 Bitmap set successfully
+13:56:45.409 	INFO 	translatoriso.cpp  	0186 	showBitmap     	60597542365323 Bitmap = [11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000111000]
+13:56:45.409 	INFO 	translatoriso.cpp  	0213 	showBitmapFiel 	60597542365323 Fields = [SecondaryBitmap, DE-2, DE-3, DE-4, DE-11, DE-12, DE-17, DE-32, DE-33, DE-37, DE-38, DE-39, DE-41, DE-42, DE-48, DE-49, Tertiary Bitmap , DE-123, DE-124, DE-125, ]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Bitmap->Length = [16]Position = [4] DE-1 BITMAP [16][11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000111000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 LLVariable->ASCII->Length = [18]Position = [20] DE-2 PAN [18][4761739001010119]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [6]Position = [38] DE-3 PROCESSING_CODE [6][010000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [12]Position = [44] DE-4 AMOUNT_TRANSACTION [12][000000100000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [6]Position = [56] DE-11 SYSTEM_TRACE_AUDIT_NUMBER [6][150093]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [12]Position = [62] DE-12 TRANSMISSION_DATE_TIME [12][251016135542]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [4]Position = [74] DE-17 DATE_CAPTURE [4][1016]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 LLVariable->ASCII->Length = [13]Position = [78] DE-32 ACQ_INSTITUTION_ID_CODE [13][41816000000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 LLVariable->ASCII->Length = [13]Position = [91] DE-33 FORWARD_INSTITUTION_ID_CODE [13][00000000000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [12]Position = [104] DE-37 RETRIEVAL_REFERENCE_NUMBER [12][528913150095]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [6]Position = [116] DE-38 AUTH_ID_RESPONSE [6][UNI000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [3]Position = [122] DE-39 RESPONSE_CODE [3][000]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [16]Position = [125] DE-41 CARD_ACCEPTOR_TERMINAL_ID [16][0225            ]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [15]Position = [141] DE-42 CARD_ACCEPTOR_ID_CODE [15][5101           ]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 LLLVariable->ASCII->Length = [105]Position = [156] DE-48 ADDITIONAL_DATA_PRIVATE [105][-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [3]Position = [261] DE-49 CURRENCY_CODE_TRANSACTION [3][050]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [3]Position = [264] DE-123 RESERVED5 [3][SWT]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 Fixed->ASCII->Length = [3]Position = [267] DE-124 RESERVED6 [3][SMS]
+13:56:45.409 	DEBUG 	translator.cpp     	1150 	getElement     	60597542365323 LLLVariable->ASCII->Length = [22]Position = [270] DE-125 RESERVED2 [22][050    000000100000]
+13:56:45.409 	INFO 	translatoriso.cpp  	0050 	parseMessage   	60597542365323 Fields parsed successfully
+13:56:45.409 	INFO 	translator.cpp     	0077 	ProcessIncomin 	60597542365323 STEP1: Message fields parsed successfully
+13:56:45.409 	DEBUG 	translator.cpp     	0114 	ProcessIncomin 	60597542365323 Validating mandatory and conditional fields
+13:56:45.409 	DEBUG 	translator.cpp     	0119 	ProcessIncomin 	60597542365323 key [1430IN]
+13:56:45.409 	DEBUG 	translator.cpp     	1725 	CheckCondition 	60597542365323 Optional field [FILE_RECORD] not found
+13:56:45.409 	INFO 	translator.cpp     	0136 	ProcessIncomin 	60597542365323 STEP 2: Mandatory fields validated successfully
+13:56:45.409 	DEBUG 	translatorfinnacle 	1055 	getRelationshi 	60597542365323 track2Data = []
+13:56:45.409 	DEBUG 	translatorfinnacle 	1059 	getRelationshi 	60597542365323 Relationship ID = []
+13:56:45.409 	DEBUG 	translatorfinnacle 	1079 	getPrimaryAcco 	60597542365323 PAN = [4761739001010119]
+13:56:45.409 	DEBUG 	translatorfinnacle 	1080 	getPrimaryAcco 	60597542365323 IMD = [476173]
+13:56:45.409 	INFO 	translator.cpp     	0146 	ProcessIncomin 	60597542365323 STEP 3: Subfields parsed successfully
+13:56:45.409 	DEBUG 	mask.cpp           	0214 	masking        	60597542365323 Applying Partial Masking
+13:56:45.409 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365323 Masked values filled successfully
+13:56:45.409 	DEBUG 	translatorfinnacle 	0122 	mapIncomingFie 	60597542365323 CENTURY  = [2025]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0129 	mapIncomingFie 	60597542365323 DATE LOCAL  = [20251016]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0130 	mapIncomingFie 	60597542365323 TIME LOCAL  = [135542]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0132 	mapIncomingFie 	60597542365323 Acct 1  []
+13:56:45.409 	DEBUG 	translatorfinnacle 	0133 	mapIncomingFie 	60597542365323 Acct 1  []
+13:56:45.409 	DEBUG 	translatorfinnacle 	0134 	mapIncomingFie 	60597542365323 Acct 2  []
+13:56:45.409 	DEBUG 	translatorfinnacle 	0219 	mapIncomingFie 	60597542365323 TranCode  [01]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0230 	mapIncomingFie 	60597542365323 RESERVED13:   []
+13:56:45.409 	DEBUG 	translatorfinnacle 	0270 	mapIncomingFie 	60597542365323 PAN For IBFT INCOMING = [476173******0119]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0271 	mapIncomingFie 	60597542365323 Transaction Data = [050    000000100000]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0272 	mapIncomingFie 	60597542365323 Record Data  [050    000000100000]
+13:56:45.409 	DEBUG 	translator.cpp     	1525 	mapField       	60597542365323 Finding mapping for [RESPONSE_CODE]
+13:56:45.409 	INFO 	translator.cpp     	1548 	mapField       	60597542365323 Mapping found successfully for [RESPONSE_CODE] value = [000], mapped value = [000]
+13:56:45.409 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365323 tranCode [01]
+13:56:45.409 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365323 additionalData After trim [2680650000]
+13:56:45.409 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365323 Addition Data [-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:56:45.409 	DEBUG 	translatorfinnacle 	0290 	mapIncomingFie 	60597542365323 Message Type = [0430]
+13:56:45.409 	DEBUG 	translatorfinnacle 	1202 	getProcessingC 	60597542365323 Transaction Code01
+13:56:45.409 	DEBUG 	translatorfinnacle 	1204 	getProcessingC 	60597542365323 Reserved 6 [SMS]
+13:56:45.410 	DEBUG 	translatorfinnacle 	1209 	getProcessingC 	60597542365323 Fetching Channel Type WRT Channel ID [HOST]
+13:56:45.410 	DEBUG 	translatorfinnacle 	1211 	getProcessingC 	60597542365323 Channel Type HOST
+13:56:45.410 	DEBUG 	translatorfinnacle 	1214 	getProcessingC 	60597542365323 ACQ INST ID CODE : 41816000000
+13:56:45.410 	DEBUG 	translatorfinnacle 	1218 	getProcessingC 	60597542365323 Transaction Code :01
+13:56:45.410 	DEBUG 	translatorfinnacle 	1341 	getProcessingC 	60597542365323 Transaction Code :01
+13:56:45.410 	INFO 	translator.cpp     	0157 	ProcessIncomin 	60597542365323 STEP 4: Incoming fields mapped successfully
+13:56:45.410 	DEBUG 	translatorfinnacle 	2302 	parseForWithdr 	60597542365323 Response Cose [000]
+13:56:45.410 	DEBUG 	translatorfinnacle 	2207 	getAdditionalR 	60597542365323 tranCode [01]
+13:56:45.410 	DEBUG 	translatorfinnacle 	2214 	getAdditionalR 	60597542365323 additionalData After trim [2680650000]
+13:56:45.410 	DEBUG 	translatorfinnacle 	2238 	getAdditionalR 	60597542365323 Addition Data [-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ]
+13:56:45.410 	INFO 	translator.cpp     	0170 	ProcessIncomin 	60597542365323 STEP 5: Transaction specific fields parsed successfully
+13:56:45.410 	INFO 	translator.cpp     	0204 	ProcessIncomin 	60597542365323 STEP 7: Institution based customization done successfully
+13:56:45.410 	INFO 	translator.cpp     	0206 	ProcessIncomin 	60597542365323 Masking Message Fields
+13:56:45.410 	DEBUG 	mask.cpp           	0214 	masking        	60597542365323 Applying Partial Masking
+13:56:45.410 	DEBUG 	translator.cpp     	2707 	maskMessage    	60597542365323 Masked values filled successfully
+13:56:45.410 	INFO 	message.cpp        	1675 	printMessageSt 	60597542365323 Message Stamp = [20251016135542150093528913150095476173******0119]
+13:56:45.410 	INFO 	message.cpp        	1676 	printMessageSt 	60597542365323 DateTime = [20251016135542]
+13:56:45.410 	INFO 	message.cpp        	1677 	printMessageSt 	60597542365323 Stan [150093]
+13:56:45.410 	INFO 	message.cpp        	1678 	printMessageSt 	60597542365323 RRN [528913150095]
+13:56:45.410 	INFO 	translator.cpp     	0216 	ProcessIncomin 	60597542365323 Message fields parsed successfully
+13:56:45.410 	DEBUG 	translator.cpp     	0416 	ProcessIncomin 	60597542365323 Message processed successfully
+13:56:45.410 	INFO 	translationmgr.cpp 	0757 	processIncomin 	60597542365323 Setting message format [FINNACLE]
+13:56:45.410 	DEBUG 	translationmgr.cpp 	0803 	processIncomin 	60597542365323 hexData [31343330F03080018EC180000000000000000038313634373631373339303031303130313139303130303030303030303030313030303030313530303933323531303136313335353432313031363131343138313630303030303031313030303030303030303030353238393133313530303935554E49303030303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303635303030302D303030303030323638303635303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303635303030304244542020202020202020202020202020303530535754534D5330313930353020202020303030303030313030303030]
+13:56:45.410 	INFO 	transaction.cpp    	2517 	getAdviceReque 	60597542365323 Getting Advice request send To Acquirer from in-memory db
+13:56:45.410 	DEBUG 	saf.cpp            	1600 	adjustMessageT 	60597542365323 Adjusting message type, to match unique channel key from messageType = [0430] to messageType = [0420]
+13:56:45.410 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	60597542365323 key [NetworkMgr_603]
+13:56:45.410 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	60597542365323 Network record Found
+13:56:45.410 	DEBUG 	safstore.cpp       	0625 	getSAFRecord   	60597542365323 Get SAF record from in-memory DB for channel key = [476173******011920251016135542528913150095]
+13:56:45.410 	INFO 	safstore.cpp       	0727 	getSAF         	60597542365323 Getting record with key [iris:saf:476173******011920251016135542528913150095-21]
+13:56:45.410 	DEBUG 	safstore.cpp       	0738 	getSAF         	60597542365323 SAFID = [17377305], sentAttempts = [4] status =[1], channelKey =[476173******011920251016135542528913150095], channelID = [21]] toNode =[603], sendTime =[20251016135645], message = [Þ c°ACCOUNT_CURRENCY «ACCOUNT_ID1 «ACCOUNT_ID2¹                         ¬ACCOUNT_TYPE ¼ACQ_INSTITUTION_COUNTRY_CODE£050·ACQ_INSTITUTION_ID_CODE¦720000·ADDITIONAL_DATA_PRIVATE ¬ADD_RES_DATA ªAMOUNT_FEE ²AMOUNT_FEE_ACCOUNT ºAMOUNT_TRANSACTION_ACCOUNT ·AMOUNT_TRANSACTION_BASE ªAUTHORIZER °AUTH_ID_RESPONSE¦008229µCARD_ACCEPTOR_ID_CODE¤5101»CARD_ACCEPTOR_NAME_LOCATIONÙ(PANCHOGOR AGRI. UNIT ATM PANCHOGOR    BD¹CARD_ACCEPTOR_TERMINAL_ID¤0225»CARD_HOLDER_BILLING_FEE_ISS »CARD_HOLDER_BILL_AMOUNT_ISS ¬CARD_SEQ_NUM£001©CARD_TYPE¥OFFUS¾CONV_RATE_CARD_HOLDER_BILL_ISS ¸CONV_RATE_SETTLEMENT_ISS »CURRENCY_CODE_CARD_BILL_ISS ¼CURRENCY_CODE_SETTLEMENT_ISS ½CURRENCY_CODE_TRANSACTION_ISS£050«CUSTOMER_ID ¬DATE_CAPTURE ¯DATE_CONVERSION «DATE_EXPIRY¤2212¶DATE_LOCAL_TRANSACTION¨20251016¯DATE_SETTLEMENT ¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603±FEE_CURRENCY_CODE »FORWARD_INSTITUTION_ID_CODE¤0001¦LOG_ID²022560597546169122¶MERCHANT_CATEGORY_CODE¤6011¬MESSAGE_TYPE¤1420·NETWORK_MANAGEMENT_CODE ¶ORIGINAL_DATA_ELEMENTSÙ20205150093      20251016135542      20251016135542²ORIGINAL_DATE_TIME £PAN°476173******0119²POS_CONDITION_CODE ®POS_ENTRY_MODE£051¯PROCESSING_CODE¦010000ªPRODUCT_ID ½RECEIVING_INSTITUTION_ID_CODE «RECORD_DATA ¨REP_AMTS ©RESERVED1 ªRESERVED10£BGDªRESERVED11¢BDªRESERVED12 ªRESERVED13 ªRESERVED14 ªRESERVED15Ù°9F0306000000000000950580C00480009F3704BB4C00E19F100706010A03A0A8F09F2608D0278B3EF69CF2009F360207A882025C009C01019F1A0200509A032510169F02060000001000005F2A0200505F3401019F270180ªRESERVED16 ªRESERVED17 ªRESERVED18 ªRESERVED19 ©RESERVED2 ªRESERVED20£201ªRESERVED21¢44ªRESERVED22 ªRESERVED23¢21ªRESERVED24¨00218120ªRESERVED25 ©RESERVED3 ©RESERVED4 ©RESERVED5º500x0|1000x0|1000x0|1000x1©RESERVED6 ©RESERVED7 ©RESERVED8 ©RESERVED9 ­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150095¦SAF_ID¨17377305±SAF_SEND_ATTEMPTS¡5¬SERVICE_TYPE£ICCµSETTLEMENT_AMOUNT_ISS ²SETTLEMENT_FEE_ISS ±SOURCE_CHANNEL_ID¢41±SOURCE_NETWORK_ID¤3763¹SYSTEM_TRACE_AUDIT_NUMBER¦150095­TERMINAL_DATA ¶TIME_LOCAL_TRANSACTION¦135542«TRACK2_DATA ¶TRANSACTION_AMOUNT_ISS¬000000100000°TRANSACTION_CODE¢01³TRANSACTION_LINK_ID ²TRANSACTION_LOG_ID©397796045¶TRANSACTION_ORIGINATOR ²TRANSACTION_STATUS¨REVERSED¶TRANSMISSION_DATE_TIME®20251016135542©TRAN_DESC µVISA_AUTH_C_INDICATOR ¯VISA_NETWORK_ID ³VISA_TRANSACTION_ID ], cca =[], responseCode = []
+13:56:45.410 	DEBUG 	safstore.cpp       	0637 	getSAFRecord   	60597542365323 responseCode [000]
+13:56:45.410 	DEBUG 	safstore.cpp       	0648 	getSAFRecord   	60597542365323 Message as it is retrieved from internal database srcChannelId = [41] , destChannelId = [21] , trxDateTime = [20251016135542] , srcChannelKey = [476173******011920251016135542528913150095]
+13:56:45.410 	DEBUG 	transactionprocess 	0178 	routeMessage   	60597542365323 SRC channelType = 
+13:56:45.410 	DEBUG 	transactionprocess 	0181 	routeMessage   	60597542365323 Sending message to TPE_1  sourceChannelID  41
+13:56:45.410 	DEBUG 	redisstreamsmgr.cp 	0460 	sendMsg        	60597542365323 Writing message to stream [ iris_TPE_1 ]  , message : [ Þ 2ªACCOUNT_ID «ACCOUNT_ID1 «ACCOUNT_ID2 ¬ACCOUNT_TYPE¢00·ACQ_INSTITUTION_ID_CODE«41816000000·ADDITIONAL_DATA_PRIVATEÙf-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ¬ADD_RES_DATAÙf-0000002680650000-0000002680650000+0000000000000000+0000000000000000-0000002680650000BDT              ²AMOUNT_TRANSACTION¬000000100000°AUTH_ID_RESPONSE¦150093±AVAILABLE_BALANCEª2680650000­AWK_KEY_INDEX¢01¦BITMAPÙ€11110000001100001000000000000001100011101100000110000000000000000000000000000000000000000000000000000000000000000000000000111000µCARD_ACCEPTOR_ID_CODE¯5101           ¹CARD_ACCEPTOR_TERMINAL_ID°0225            ¬CHANNEL_TYPE¤HOST¹CURRENCY_CODE_TRANSACTION£050¬DATE_CAPTURE¤1016¶DATE_LOCAL_TRANSACTION¨20251016¶DESTINATION_CHANNEL_ID¢21¶DESTINATION_NETWORK_ID£603»FORWARD_INSTITUTION_ID_CODE«00000000000­FROMQUEUENAME©iris_XLI7¨FUNCTION¥PARSE£IMD¦476173¦LOG_ID®60597542365323©LOG_LEVEL¡2§MESSAGEÚH31343330F03080018EC180000000000000000038313634373631373339303031303130313139303130303030303030303030313030303030313530303933323531303136313335353432313031363131343138313630303030303031313030303030303030303030353238393133313530303935554E49303030303030303232352020202020202020202020203531303120202020202020202020203130322D303030303030323638303635303030302D303030303030323638303635303030302B303030303030303030303030303030302B303030303030303030303030303030302D303030303030323638303635303030304244542020202020202020202020202020303530535754534D5330313930353020202020303030303030313030303030¯MESSAGEPRIORITY¡1®MESSAGE_FORMAT¨FINNACLE¬MESSAGE_TYPE¤0430¶ORIGINAL_RESPONSE_CODE£000£PAN°476173******0119¯PROCESSING_CODE¦010000«RECORD_DATA³050    000000100000¯RELATIONSHIP_ID ©RESERVED2³050    000000100000©RESERVED5£SWT©RESERVED6£SMS­RESPONSE_CODE£000ºRETRIEVAL_REFERENCE_NUMBER¬528913150095±SOURCE_CHANNEL_ID¢21±SOURCE_NETWORK_ID£603¬SOURCE_QUEUE¤N603¹SYSTEM_TRACE_AUDIT_NUMBER¦150093¶TIME_LOCAL_TRANSACTION¦135542«TRACK2_DATA °TRANSACTION_CODE¢01²TRANSACTION_STATUS ¶TRANSMISSION_DATE_TIME®20251016135542§TXNData³050    000000100000 ]
+13:56:45.411 	DEBUG 	redisstreamsmgr.cp 	0499 	sendMsg        	60597542365323 Message sent to stream = [iris_TPE_1] Reply = [1760601405410-0]
+13:56:45.411 	INFO 	transactionprocess 	1030 	startParsing   	60597542365323 THREADTIME 00:00:00.002097
+13:56:45.411 	DEBUG 	redisstreamreader. 	0390 	getMessage     	60597542365323 Waiting for message, stream[iris_XLI7] group[iris_XLI7GROUP]
+16:51:26.207 	INFO 	redisstreamreader. 	0522 	stopReading    	60597542365323 Stopping the stream reader
+16:51:26.207 	DEBUG 	redisstreamreader. 	0404 	handleStreamRe 	60597542365323 Event received on stream
+16:51:26.207 	ERROR 	redisstreamreader. 	0406 	handleStreamRe 	60597542365323 Failed receiving message from stream 
+16:51:26.207 	ERROR 	redisstreamreader. 	0407 	handleStreamRe 	60597542365323 
+16:51:26.207 	INFO 	redisstreamreader. 	0561 	onDisconnect   	60597542365323 Stream Reader disconnect called

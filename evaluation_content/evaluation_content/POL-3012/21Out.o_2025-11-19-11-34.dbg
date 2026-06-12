@@ -1,0 +1,630 @@
+11:34:47.537 	INFO 	transactionprocess 	1059 	startBuildingM 	1447463532548670085 Received message with priority [1]
+11:34:47.539 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670085 Configuration key :[Configuration_PEBIN_RANGE]
+11:34:47.539 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670085 Configuration value Found
+11:34:47.540 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670085 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+11:34:47.540 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670085 Configuration value Found
+11:34:47.540 	INFO 	imd.cpp            	0327 	getIMD         	1447463532548670085 Bin Max Range is 11
+11:34:47.541 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670085 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+11:34:47.541 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670085 Configuration value Found
+11:34:47.541 	INFO 	imd.cpp            	0333 	getIMD         	1447463532548670085 Bin Min Range is 1
+11:34:47.541 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.541 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:IMD_99999999999
+11:34:47.541 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [99999999999]
+11:34:47.541 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670085 IMD Key [IMD_99999999999] not found in Cache
+11:34:47.541 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670085 IMD Cutting
+11:34:47.541 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670085 BIN after cutting[9999999999]
+11:34:47.541 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.541 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:IMD_9999999999
+11:34:47.541 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [9999999999]
+11:34:47.541 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670085 IMD Key [IMD_9999999999] not found in Cache
+11:34:47.541 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670085 IMD Cutting
+11:34:47.541 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670085 BIN after cutting[999999999]
+11:34:47.542 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.542 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:IMD_999999999
+11:34:47.542 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [999999999]
+11:34:47.542 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670085 IMD Key [IMD_999999999] not found in Cache
+11:34:47.542 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670085 IMD Cutting
+11:34:47.542 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670085 BIN after cutting[99999999]
+11:34:47.544 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.544 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:IMD_99999999
+11:34:47.544 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [99999999]
+11:34:47.544 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670085 IMD Key [IMD_99999999] not found in Cache
+11:34:47.544 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670085 IMD Cutting
+11:34:47.544 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670085 BIN after cutting[9999999]
+11:34:47.545 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.545 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:IMD_9999999
+11:34:47.545 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [9999999]
+11:34:47.545 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670085 IMD Key [IMD_9999999] not found in Cache
+11:34:47.545 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670085 IMD Cutting
+11:34:47.545 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670085 BIN after cutting[999999]
+11:34:47.545 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670085 BIN [999999]
+11:34:47.545 	INFO 	imd.cpp            	0353 	getIMD         	1447463532548670085 IMD Found
+11:34:47.546 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1447463532548670085 Message type received = [0210]
+11:34:47.546 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.546 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:Configuration_CUSTOMRC_ATM
+11:34:47.546 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670085 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:34:47.546 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670085 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:34:47.546 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1447463532548670085 MAPPING PARAMETERS IS EMPTY
+11:34:47.546 	INFO 	message.cpp        	1675 	printMessageSt 	1447463532548670085 Message Stamp = [202511191134461724725323111724729999999999999999]
+11:34:47.546 	INFO 	message.cpp        	1676 	printMessageSt 	1447463532548670085 DateTime = [20251119113446]
+11:34:47.546 	INFO 	message.cpp        	1677 	printMessageSt 	1447463532548670085 Stan [172472]
+11:34:47.546 	INFO 	message.cpp        	1678 	printMessageSt 	1447463532548670085 RRN [532311172472]
+11:34:47.548 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670085 key [NetworkMgr_8671]
+11:34:47.548 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670085 Network record Found
+11:34:47.548 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1447463532548670085 Source Channel Key [20251119113446532311172472172472]
+11:34:47.548 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1447463532548670085 Response received from channel = [81]
+11:34:47.548 	INFO 	transaction.cpp    	1679 	getRequestMess 	1447463532548670085 Checking if original transaction exists in in-memory database
+11:34:47.550 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670085 key [NetworkMgr_8671]
+11:34:47.550 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670085 Network record Found
+11:34:47.550 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1447463532548670085 destChannelKey = [20251119113446532311172472172472]
+11:34:47.551 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.551 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1447463532548670085 Failed Getting source channel key from destination channel key
+11:34:47.551 	ERROR 	transactionstore.c 	0698 	getTransaction 	1447463532548670085 Failed getting request message from in-memory db, late or invalid response received
+11:34:47.551 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1447463532548670085 Original transaction not found, cancel further processing of message.
+11:34:47.551 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1447463532548670085 Original transaction not found in in-memory db.
+11:34:47.551 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1447463532548670085 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+11:34:47.551 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1447463532548670085 :1 IN	inDestinationChannelKey = [20251119113446532311172472172472]
+11:34:47.551 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1447463532548670085 :2 OUT	outCursor TYPE CURSOR
+11:34:47.551 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1447463532548670085 :2 OUT	outCursor TYPE CURSOR
+11:34:47.551 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1447463532548670085 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+11:34:47.574 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1447463532548670085 Number of rows returned from database = 1
+11:34:47.574 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1447463532548670085 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496626, PAN 9999999999999999, PROCESSING_CODE A70000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172472, TIME_LOCAL_TRANSACTION 113446, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532311172472, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0004, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 , ACCOUNT_ID2                          , RECORD_DATA , MESSAGE_TYPE 0200, CUSTOMER_ID , SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119113446, SOURCE_CHANNEL_KEY 20251119113446532311172472172472, DESTINATION_NETWORK_ID , SOURCE_NETWORK_ID 8671, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 9999999999999999, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119113446532311172472172472, TRANSACTION_CODE A7, PRODUCT_ID , AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0004, CARD_ACCEPTOR_NAME_LOCATION KARACHI                  135          PK, CARD_ACCEPTOR_ID_CODE 0011, POS_ENTRY_MODE 901, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY , ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 , RESERVED11 , RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 , RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 99999999999, FEEWAIVER_LOG_ID , CARD_SEQ_NUM , SERVICE_TYPE MAGSTR, FEE_CURRENCY_CODE , 
+11:34:47.575 	INFO 	transaction.cpp    	2996 	getRequestMess 	1447463532548670085 Original transaction found successfully.
+11:34:47.575 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670085 No record found
+11:34:47.575 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670085 Unable to find key:Configuration_CUSTOMRC_ATM
+11:34:47.575 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670085 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:34:47.575 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670085 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1447463532548670085 MAPPING PARAMETERS IS EMPTY
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1447463532548670085 HOP []
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1447463532548670085 HOP  []
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM***0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM***0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7ATM*********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7****0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7****0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [NA7**********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM***0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM***0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*ATM*********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***90*0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***90*******]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*****0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***********]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N*****0200*****]
+11:34:47.575 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670085 Searching with key [N***********]
+11:34:47.575 	ERROR 	transactionmgr.cpp 	1303 	getLibrary     	1447463532548670085 Unsupported combination of transaction code = [A7] , sourceChannelType = [ATM] , imd Flag [N] and HOP  = [*] posConditionCode [*] PANEntryMode[90] messageType[0200acquiringType [*] parameter1 = [*] and parameter2 = [*]
+11:34:47.575 	ERROR 	transactionmgr.cpp 	1494 	processRespons 	1447463532548670085 Failed getting transaction library.
+11:34:47.575 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1447463532548670085 Failed processing response message
+11:34:47.575 	INFO 	transactionprocess 	1110 	startBuildingM 	1447463532548670085 THREADTIME 00:00:00.038559
+11:34:47.575 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1447463532548670085 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
+11:36:28.421 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1447463532548670085 Event received on stream
+11:36:28.421 	DEBUG 	transactionprocess 	0267 	process        	1447463532548670085 PROCESSING TRANSACTION
+11:36:28.421 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670085 dateTime [20251119110927]
+11:36:28.421 	INFO 	transactionprocess 	1119 	checkUpdate    	1447463532548670085 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+11:36:28.421 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670085 dateTime [20251119110927]
+11:36:28.421 	INFO 	translationmgr.cpp 	1501 	checkUpdate    	1447463532548670085 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+11:36:28.542 	INFO 	transactionprocess 	1059 	startBuildingM 	1447463532548670095 Received message with priority [1]
+11:36:28.542 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670095 Configuration key :[Configuration_PEBIN_RANGE]
+11:36:28.542 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670095 Configuration value Found
+11:36:28.542 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670095 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+11:36:28.542 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670095 Configuration value Found
+11:36:28.542 	INFO 	imd.cpp            	0327 	getIMD         	1447463532548670095 Bin Max Range is 11
+11:36:28.542 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670095 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+11:36:28.542 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670095 Configuration value Found
+11:36:28.542 	INFO 	imd.cpp            	0333 	getIMD         	1447463532548670095 Bin Min Range is 1
+11:36:28.542 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.542 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:IMD_99999999999
+11:36:28.542 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [99999999999]
+11:36:28.542 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670095 IMD Key [IMD_99999999999] not found in Cache
+11:36:28.542 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670095 IMD Cutting
+11:36:28.542 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670095 BIN after cutting[9999999999]
+11:36:28.543 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.543 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:IMD_9999999999
+11:36:28.543 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [9999999999]
+11:36:28.543 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670095 IMD Key [IMD_9999999999] not found in Cache
+11:36:28.543 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670095 IMD Cutting
+11:36:28.543 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670095 BIN after cutting[999999999]
+11:36:28.543 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.543 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:IMD_999999999
+11:36:28.543 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [999999999]
+11:36:28.543 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670095 IMD Key [IMD_999999999] not found in Cache
+11:36:28.543 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670095 IMD Cutting
+11:36:28.543 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670095 BIN after cutting[99999999]
+11:36:28.543 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.543 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:IMD_99999999
+11:36:28.543 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [99999999]
+11:36:28.543 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670095 IMD Key [IMD_99999999] not found in Cache
+11:36:28.543 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670095 IMD Cutting
+11:36:28.543 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670095 BIN after cutting[9999999]
+11:36:28.544 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.544 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:IMD_9999999
+11:36:28.544 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [9999999]
+11:36:28.544 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670095 IMD Key [IMD_9999999] not found in Cache
+11:36:28.544 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670095 IMD Cutting
+11:36:28.544 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670095 BIN after cutting[999999]
+11:36:28.544 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670095 BIN [999999]
+11:36:28.544 	INFO 	imd.cpp            	0353 	getIMD         	1447463532548670095 IMD Found
+11:36:28.544 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1447463532548670095 Message type received = [0210]
+11:36:28.545 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.545 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:Configuration_CUSTOMRC_ATM
+11:36:28.545 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670095 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:36:28.545 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670095 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:36:28.545 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1447463532548670095 MAPPING PARAMETERS IS EMPTY
+11:36:28.545 	INFO 	message.cpp        	1675 	printMessageSt 	1447463532548670095 Message Stamp = [202511191136281724735323111724739999999999999999]
+11:36:28.545 	INFO 	message.cpp        	1676 	printMessageSt 	1447463532548670095 DateTime = [20251119113628]
+11:36:28.545 	INFO 	message.cpp        	1677 	printMessageSt 	1447463532548670095 Stan [172473]
+11:36:28.545 	INFO 	message.cpp        	1678 	printMessageSt 	1447463532548670095 RRN [532311172473]
+11:36:28.545 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670095 key [NetworkMgr_8671]
+11:36:28.545 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670095 Network record Found
+11:36:28.545 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1447463532548670095 Source Channel Key [20251119113628532311172473172473]
+11:36:28.545 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1447463532548670095 Response received from channel = [81]
+11:36:28.545 	INFO 	transaction.cpp    	1679 	getRequestMess 	1447463532548670095 Checking if original transaction exists in in-memory database
+11:36:28.546 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670095 key [NetworkMgr_8671]
+11:36:28.546 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670095 Network record Found
+11:36:28.546 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1447463532548670095 destChannelKey = [20251119113628532311172473172473]
+11:36:28.546 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.546 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1447463532548670095 Failed Getting source channel key from destination channel key
+11:36:28.546 	ERROR 	transactionstore.c 	0698 	getTransaction 	1447463532548670095 Failed getting request message from in-memory db, late or invalid response received
+11:36:28.546 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1447463532548670095 Original transaction not found, cancel further processing of message.
+11:36:28.546 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1447463532548670095 Original transaction not found in in-memory db.
+11:36:28.546 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1447463532548670095 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+11:36:28.546 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1447463532548670095 :1 IN	inDestinationChannelKey = [20251119113628532311172473172473]
+11:36:28.546 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1447463532548670095 :2 OUT	outCursor TYPE CURSOR
+11:36:28.546 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1447463532548670095 :2 OUT	outCursor TYPE CURSOR
+11:36:28.546 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1447463532548670095 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+11:36:28.550 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1447463532548670095 Number of rows returned from database = 1
+11:36:28.550 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1447463532548670095 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496627, PAN 9999999999999999, PROCESSING_CODE A70000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172473, TIME_LOCAL_TRANSACTION 113628, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532311172473, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0004, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 , ACCOUNT_ID2                          , RECORD_DATA , MESSAGE_TYPE 0200, CUSTOMER_ID , SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119113628, SOURCE_CHANNEL_KEY 20251119113628532311172473172473, DESTINATION_NETWORK_ID , SOURCE_NETWORK_ID 8671, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 9999999999999999, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119113628532311172473172473, TRANSACTION_CODE A7, PRODUCT_ID , AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0004, CARD_ACCEPTOR_NAME_LOCATION KARACHI                  135          PK, CARD_ACCEPTOR_ID_CODE 0011, POS_ENTRY_MODE 901, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY , ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 , RESERVED11 , RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 , RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 99999999999, FEEWAIVER_LOG_ID , CARD_SEQ_NUM , SERVICE_TYPE MAGSTR, FEE_CURRENCY_CODE , 
+11:36:28.552 	INFO 	transaction.cpp    	2996 	getRequestMess 	1447463532548670095 Original transaction found successfully.
+11:36:28.553 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670095 No record found
+11:36:28.553 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670095 Unable to find key:Configuration_CUSTOMRC_ATM
+11:36:28.553 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670095 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:36:28.553 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670095 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1447463532548670095 MAPPING PARAMETERS IS EMPTY
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1447463532548670095 HOP []
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1447463532548670095 HOP  []
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM***0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM***0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7ATM*********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7****0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7****0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [NA7**********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM***0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM***0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*ATM*********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***90*0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***90*******]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*****0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***********]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N*****0200*****]
+11:36:28.553 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670095 Searching with key [N***********]
+11:36:28.553 	ERROR 	transactionmgr.cpp 	1303 	getLibrary     	1447463532548670095 Unsupported combination of transaction code = [A7] , sourceChannelType = [ATM] , imd Flag [N] and HOP  = [*] posConditionCode [*] PANEntryMode[90] messageType[0200acquiringType [*] parameter1 = [*] and parameter2 = [*]
+11:36:28.553 	ERROR 	transactionmgr.cpp 	1494 	processRespons 	1447463532548670095 Failed getting transaction library.
+11:36:28.553 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1447463532548670095 Failed processing response message
+11:36:28.553 	INFO 	transactionprocess 	1110 	startBuildingM 	1447463532548670095 THREADTIME 00:00:00.011429
+11:36:28.553 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1447463532548670095 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
+11:55:02.655 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1447463532548670095 Event received on stream
+11:55:02.655 	DEBUG 	transactionprocess 	0267 	process        	1447463532548670095 PROCESSING TRANSACTION
+11:55:02.656 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670095 dateTime [20251119110927]
+11:55:02.656 	INFO 	transactionprocess 	1119 	checkUpdate    	1447463532548670095 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+11:55:02.656 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670095 dateTime [20251119110927]
+11:55:02.656 	INFO 	translationmgr.cpp 	1501 	checkUpdate    	1447463532548670095 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+11:55:06.991 	INFO 	transactionprocess 	1059 	startBuildingM 	1447463532548670151 Received message with priority [1]
+11:55:06.991 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670151 Configuration key :[Configuration_PEBIN_RANGE]
+11:55:06.991 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670151 Configuration value Found
+11:55:06.991 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670151 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+11:55:06.991 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670151 Configuration value Found
+11:55:06.991 	INFO 	imd.cpp            	0327 	getIMD         	1447463532548670151 Bin Max Range is 11
+11:55:06.992 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670151 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+11:55:06.992 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670151 Configuration value Found
+11:55:06.992 	INFO 	imd.cpp            	0333 	getIMD         	1447463532548670151 Bin Min Range is 1
+11:55:06.992 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.992 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:IMD_42133970000
+11:55:06.992 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [42133970000]
+11:55:06.992 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670151 IMD Key [IMD_42133970000] not found in Cache
+11:55:06.992 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670151 IMD Cutting
+11:55:06.992 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670151 BIN after cutting[4213397000]
+11:55:06.992 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.992 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:IMD_4213397000
+11:55:06.992 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [4213397000]
+11:55:06.992 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670151 IMD Key [IMD_4213397000] not found in Cache
+11:55:06.992 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670151 IMD Cutting
+11:55:06.992 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670151 BIN after cutting[421339700]
+11:55:06.993 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.993 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:IMD_421339700
+11:55:06.993 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [421339700]
+11:55:06.993 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670151 IMD Key [IMD_421339700] not found in Cache
+11:55:06.993 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670151 IMD Cutting
+11:55:06.993 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670151 BIN after cutting[42133970]
+11:55:06.993 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.993 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:IMD_42133970
+11:55:06.993 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [42133970]
+11:55:06.993 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670151 IMD Key [IMD_42133970] not found in Cache
+11:55:06.993 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670151 IMD Cutting
+11:55:06.993 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670151 BIN after cutting[4213397]
+11:55:06.993 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.993 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:IMD_4213397
+11:55:06.993 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [4213397]
+11:55:06.993 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670151 IMD Key [IMD_4213397] not found in Cache
+11:55:06.993 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670151 IMD Cutting
+11:55:06.993 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670151 BIN after cutting[421339]
+11:55:06.994 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670151 BIN [421339]
+11:55:06.994 	INFO 	imd.cpp            	0353 	getIMD         	1447463532548670151 IMD Found
+11:55:06.994 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1447463532548670151 Message type received = [0210]
+11:55:06.994 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.994 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:Configuration_CUSTOMRC_ATM
+11:55:06.994 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670151 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:55:06.994 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670151 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:55:06.994 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1447463532548670151 MAPPING PARAMETERS IS EMPTY
+11:55:06.994 	INFO 	message.cpp        	1675 	printMessageSt 	1447463532548670151 Message Stamp = [202511191155021724785323111724784213397000000005]
+11:55:06.994 	INFO 	message.cpp        	1676 	printMessageSt 	1447463532548670151 DateTime = [20251119115502]
+11:55:06.994 	INFO 	message.cpp        	1677 	printMessageSt 	1447463532548670151 Stan [172478]
+11:55:06.994 	INFO 	message.cpp        	1678 	printMessageSt 	1447463532548670151 RRN [532311172478]
+11:55:06.995 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670151 key [NetworkMgr_8671]
+11:55:06.995 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670151 Network record Found
+11:55:06.995 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1447463532548670151 Source Channel Key [20251119115502532311172478172478]
+11:55:06.995 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1447463532548670151 Response received from channel = [81]
+11:55:06.995 	INFO 	transaction.cpp    	1679 	getRequestMess 	1447463532548670151 Checking if original transaction exists in in-memory database
+11:55:06.995 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670151 key [NetworkMgr_8671]
+11:55:06.995 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670151 Network record Found
+11:55:06.995 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1447463532548670151 destChannelKey = [20251119115502532311172478172478]
+11:55:06.996 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:06.996 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1447463532548670151 Failed Getting source channel key from destination channel key
+11:55:06.996 	ERROR 	transactionstore.c 	0698 	getTransaction 	1447463532548670151 Failed getting request message from in-memory db, late or invalid response received
+11:55:06.996 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1447463532548670151 Original transaction not found, cancel further processing of message.
+11:55:06.996 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1447463532548670151 Original transaction not found in in-memory db.
+11:55:06.996 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1447463532548670151 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+11:55:06.996 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1447463532548670151 :1 IN	inDestinationChannelKey = [20251119115502532311172478172478]
+11:55:06.996 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1447463532548670151 :2 OUT	outCursor TYPE CURSOR
+11:55:06.996 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1447463532548670151 :2 OUT	outCursor TYPE CURSOR
+11:55:06.996 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1447463532548670151 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+11:55:06.999 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1447463532548670151 Number of rows returned from database = 1
+11:55:06.999 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1447463532548670151 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496634, PAN 4213397000000005, PROCESSING_CODE 570000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172478, TIME_LOCAL_TRANSACTION 115502, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532311172478, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0004, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 00042987654321      20586, ACCOUNT_ID2                          , RECORD_DATA 00042987654321      2058600042987654321                01NIDA                                     0           0-01-10-16-30-40-41-44-53-54-57-62-63-71-72-73-93-C5;, MESSAGE_TYPE 0210, CUSTOMER_ID 10014318848, SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119115502, SOURCE_CHANNEL_KEY 20251119115502532311172478172478, DESTINATION_NETWORK_ID 8671, SOURCE_NETWORK_ID 8671, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 4213397000000005=2908, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119115502532311172478172478, TRANSACTION_CODE 57, PRODUCT_ID 263, AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0004, CARD_ACCEPTOR_NAME_LOCATION KARACHI                  KARACHI      PK, CARD_ACCEPTOR_ID_CODE 0011, POS_ENTRY_MODE 051, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY 2908, ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 PAK, RESERVED11 PK, RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 91083030303030303030, RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 42133970000, FEEWAIVER_LOG_ID , CARD_SEQ_NUM 001, SERVICE_TYPE ICC, FEE_CURRENCY_CODE , 
+11:55:06.999 	INFO 	transaction.cpp    	2996 	getRequestMess 	1447463532548670151 Original transaction found successfully.
+11:55:07.0 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670151 No record found
+11:55:07.0 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670151 Unable to find key:Configuration_CUSTOMRC_ATM
+11:55:07.0 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670151 Configuration key :[Configuration_CUSTOMRC_ATM]
+11:55:07.0 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670151 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1447463532548670151 MAPPING PARAMETERS IS EMPTY
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1447463532548670151 HOP []
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1447463532548670151 HOP  []
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM*05*0210*****]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM*05*******]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM*05*0210*****]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM*05*******]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM***0210*****]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670151 Searching with key [N57ATM*********]
+11:55:07.0 	DEBUG 	transactionmgr.cpp 	1297 	getLibrary     	1447463532548670151 key matched for .so file
+11:55:07.0 	INFO 	transactionmgr.cpp 	1317 	getLibrary     	1447463532548670151 Library selected [libtxnatmnonfinancial.so] location [./lib/libtxnatmnonfinancial.so]
+11:55:07.2 	INFO 	transactionmgr.cpp 	1547 	processRespons 	1447463532548670151 Duplicate response received
+11:55:07.2 	ERROR 	transaction.cpp    	1699 	processDuplica 	1447463532548670151 Canceling further processing of message
+11:55:07.2 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1447463532548670151 Failed processing response message
+11:55:07.2 	INFO 	transactionprocess 	1110 	startBuildingM 	1447463532548670151 THREADTIME 00:00:00.010933
+11:55:07.2 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1447463532548670151 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
+12:01:16.727 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1447463532548670151 Event received on stream
+12:01:16.727 	DEBUG 	transactionprocess 	0267 	process        	1447463532548670151 PROCESSING TRANSACTION
+12:01:16.729 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670151 dateTime [20251119110927]
+12:01:16.730 	INFO 	transactionprocess 	1119 	checkUpdate    	1447463532548670151 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:01:16.730 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670151 dateTime [20251119110927]
+12:01:16.730 	INFO 	translationmgr.cpp 	1501 	checkUpdate    	1447463532548670151 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:01:16.997 	INFO 	transactionprocess 	1059 	startBuildingM 	1447463532548670180 Received message with priority [1]
+12:01:16.997 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670180 Configuration key :[Configuration_PEBIN_RANGE]
+12:01:16.997 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670180 Configuration value Found
+12:01:16.997 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670180 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+12:01:16.997 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670180 Configuration value Found
+12:01:16.997 	INFO 	imd.cpp            	0327 	getIMD         	1447463532548670180 Bin Max Range is 11
+12:01:16.998 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670180 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+12:01:16.998 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463532548670180 Configuration value Found
+12:01:16.998 	INFO 	imd.cpp            	0333 	getIMD         	1447463532548670180 Bin Min Range is 1
+12:01:16.998 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:16.998 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:IMD_42133970000
+12:01:16.998 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [42133970000]
+12:01:16.998 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670180 IMD Key [IMD_42133970000] not found in Cache
+12:01:16.998 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670180 IMD Cutting
+12:01:16.998 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670180 BIN after cutting[4213397000]
+12:01:16.999 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:16.999 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:IMD_4213397000
+12:01:16.999 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [4213397000]
+12:01:16.999 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670180 IMD Key [IMD_4213397000] not found in Cache
+12:01:16.999 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670180 IMD Cutting
+12:01:16.999 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670180 BIN after cutting[421339700]
+12:01:17.0 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.0 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:IMD_421339700
+12:01:17.0 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [421339700]
+12:01:17.0 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670180 IMD Key [IMD_421339700] not found in Cache
+12:01:17.0 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670180 IMD Cutting
+12:01:17.0 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670180 BIN after cutting[42133970]
+12:01:17.0 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.0 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:IMD_42133970
+12:01:17.0 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [42133970]
+12:01:17.0 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670180 IMD Key [IMD_42133970] not found in Cache
+12:01:17.0 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670180 IMD Cutting
+12:01:17.0 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670180 BIN after cutting[4213397]
+12:01:17.1 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.1 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:IMD_4213397
+12:01:17.1 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [4213397]
+12:01:17.1 	INFO 	imd.cpp            	0358 	getIMD         	1447463532548670180 IMD Key [IMD_4213397] not found in Cache
+12:01:17.1 	INFO 	imd.cpp            	0373 	getIMD         	1447463532548670180 IMD Cutting
+12:01:17.1 	INFO 	imd.cpp            	0376 	getIMD         	1447463532548670180 BIN after cutting[421339]
+12:01:17.2 	INFO 	imd.cpp            	0351 	getIMD         	1447463532548670180 BIN [421339]
+12:01:17.2 	INFO 	imd.cpp            	0353 	getIMD         	1447463532548670180 IMD Found
+12:01:17.3 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1447463532548670180 Message type received = [0210]
+12:01:17.4 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.4 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:Configuration_CUSTOMRC_ATM
+12:01:17.4 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670180 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:01:17.4 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670180 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:01:17.4 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1447463532548670180 MAPPING PARAMETERS IS EMPTY
+12:01:17.4 	INFO 	message.cpp        	1675 	printMessageSt 	1447463532548670180 Message Stamp = [202511191201161724795323121724794213397000000005]
+12:01:17.4 	INFO 	message.cpp        	1676 	printMessageSt 	1447463532548670180 DateTime = [20251119120116]
+12:01:17.4 	INFO 	message.cpp        	1677 	printMessageSt 	1447463532548670180 Stan [172479]
+12:01:17.4 	INFO 	message.cpp        	1678 	printMessageSt 	1447463532548670180 RRN [532312172479]
+12:01:17.5 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670180 key [NetworkMgr_8671]
+12:01:17.5 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670180 Network record Found
+12:01:17.5 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1447463532548670180 Source Channel Key [20251119120116532312172479172479]
+12:01:17.5 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1447463532548670180 Response received from channel = [81]
+12:01:17.5 	INFO 	transaction.cpp    	1679 	getRequestMess 	1447463532548670180 Checking if original transaction exists in in-memory database
+12:01:17.5 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463532548670180 key [NetworkMgr_8671]
+12:01:17.5 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463532548670180 Network record Found
+12:01:17.5 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1447463532548670180 destChannelKey = [20251119120116532312172479172479]
+12:01:17.6 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.6 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1447463532548670180 Failed Getting source channel key from destination channel key
+12:01:17.6 	ERROR 	transactionstore.c 	0698 	getTransaction 	1447463532548670180 Failed getting request message from in-memory db, late or invalid response received
+12:01:17.6 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1447463532548670180 Original transaction not found, cancel further processing of message.
+12:01:17.6 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1447463532548670180 Original transaction not found in in-memory db.
+12:01:17.6 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1447463532548670180 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+12:01:17.6 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1447463532548670180 :1 IN	inDestinationChannelKey = [20251119120116532312172479172479]
+12:01:17.6 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1447463532548670180 :2 OUT	outCursor TYPE CURSOR
+12:01:17.6 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1447463532548670180 :2 OUT	outCursor TYPE CURSOR
+12:01:17.6 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1447463532548670180 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+12:01:17.9 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1447463532548670180 Number of rows returned from database = 1
+12:01:17.9 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1447463532548670180 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496635, PAN 4213397000000005, PROCESSING_CODE 570000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172479, TIME_LOCAL_TRANSACTION 120116, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532312172479, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0004, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 00042987654321      20586, ACCOUNT_ID2                          , RECORD_DATA 00042987654321      2058600042987654321                01NIDA                                     0           0-01-10-16-30-40-41-44-53-54-57-62-63-71-72-73-93-C5;, MESSAGE_TYPE 0210, CUSTOMER_ID 10014318848, SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119120116, SOURCE_CHANNEL_KEY 20251119120116532312172479172479, DESTINATION_NETWORK_ID 8671, SOURCE_NETWORK_ID 8671, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 4213397000000005=2908, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119120116532312172479172479, TRANSACTION_CODE 57, PRODUCT_ID 263, AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0004, CARD_ACCEPTOR_NAME_LOCATION KARACHI                  KARACHI      PK, CARD_ACCEPTOR_ID_CODE 0011, POS_ENTRY_MODE 051, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY 2908, ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 PAK, RESERVED11 PK, RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 91083030303030303030, RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 42133970000, FEEWAIVER_LOG_ID , CARD_SEQ_NUM 001, SERVICE_TYPE ICC, FEE_CURRENCY_CODE , 
+12:01:17.10 	INFO 	transaction.cpp    	2996 	getRequestMess 	1447463532548670180 Original transaction found successfully.
+12:01:17.11 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463532548670180 No record found
+12:01:17.11 	ERROR 	rediscache.cpp     	0100 	find           	1447463532548670180 Unable to find key:Configuration_CUSTOMRC_ATM
+12:01:17.11 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463532548670180 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:01:17.11 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463532548670180 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1447463532548670180 MAPPING PARAMETERS IS EMPTY
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1447463532548670180 HOP []
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1447463532548670180 HOP  []
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM*05*0210*****]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM*05*******]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM*05*0210*****]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM*05*******]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM***0210*****]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463532548670180 Searching with key [N57ATM*********]
+12:01:17.11 	DEBUG 	transactionmgr.cpp 	1297 	getLibrary     	1447463532548670180 key matched for .so file
+12:01:17.11 	INFO 	transactionmgr.cpp 	1317 	getLibrary     	1447463532548670180 Library selected [libtxnatmnonfinancial.so] location [./lib/libtxnatmnonfinancial.so]
+12:01:17.11 	INFO 	transactionmgr.cpp 	1547 	processRespons 	1447463532548670180 Duplicate response received
+12:01:17.11 	ERROR 	transaction.cpp    	1699 	processDuplica 	1447463532548670180 Canceling further processing of message
+12:01:17.11 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1447463532548670180 Failed processing response message
+12:01:17.11 	INFO 	transactionprocess 	1110 	startBuildingM 	1447463532548670180 THREADTIME 00:00:00.014328
+12:01:17.11 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1447463532548670180 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
+12:03:04.952 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1447463532548670180 Event received on stream
+12:03:04.952 	DEBUG 	transactionprocess 	0267 	process        	1447463532548670180 PROCESSING TRANSACTION
+12:03:04.953 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670180 dateTime [20251119110927]
+12:03:04.953 	INFO 	transactionprocess 	1119 	checkUpdate    	1447463532548670180 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:03:04.953 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463532548670180 dateTime [20251119110927]
+12:03:04.953 	INFO 	translationmgr.cpp 	1501 	checkUpdate    	1447463532548670180 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:03:05.221 	INFO 	transactionprocess 	1059 	startBuildingM 	1447463535774821011 Received message with priority [1]
+12:03:05.222 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463535774821011 Configuration key :[Configuration_PEBIN_RANGE]
+12:03:05.222 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463535774821011 Configuration value Found
+12:03:05.224 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463535774821011 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+12:03:05.224 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463535774821011 Configuration value Found
+12:03:05.224 	INFO 	imd.cpp            	0327 	getIMD         	1447463535774821011 Bin Max Range is 11
+12:03:05.232 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463535774821011 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+12:03:05.232 	DEBUG 	configuration.cpp  	0107 	checkCache     	1447463535774821011 Configuration value Found
+12:03:05.232 	INFO 	imd.cpp            	0333 	getIMD         	1447463535774821011 Bin Min Range is 1
+12:03:05.236 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.236 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:IMD_42133970000
+12:03:05.236 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [42133970000]
+12:03:05.236 	INFO 	imd.cpp            	0358 	getIMD         	1447463535774821011 IMD Key [IMD_42133970000] not found in Cache
+12:03:05.236 	INFO 	imd.cpp            	0373 	getIMD         	1447463535774821011 IMD Cutting
+12:03:05.236 	INFO 	imd.cpp            	0376 	getIMD         	1447463535774821011 BIN after cutting[4213397000]
+12:03:05.240 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.240 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:IMD_4213397000
+12:03:05.240 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [4213397000]
+12:03:05.240 	INFO 	imd.cpp            	0358 	getIMD         	1447463535774821011 IMD Key [IMD_4213397000] not found in Cache
+12:03:05.240 	INFO 	imd.cpp            	0373 	getIMD         	1447463535774821011 IMD Cutting
+12:03:05.240 	INFO 	imd.cpp            	0376 	getIMD         	1447463535774821011 BIN after cutting[421339700]
+12:03:05.242 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.242 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:IMD_421339700
+12:03:05.242 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [421339700]
+12:03:05.242 	INFO 	imd.cpp            	0358 	getIMD         	1447463535774821011 IMD Key [IMD_421339700] not found in Cache
+12:03:05.242 	INFO 	imd.cpp            	0373 	getIMD         	1447463535774821011 IMD Cutting
+12:03:05.242 	INFO 	imd.cpp            	0376 	getIMD         	1447463535774821011 BIN after cutting[42133970]
+12:03:05.242 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.242 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:IMD_42133970
+12:03:05.242 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [42133970]
+12:03:05.242 	INFO 	imd.cpp            	0358 	getIMD         	1447463535774821011 IMD Key [IMD_42133970] not found in Cache
+12:03:05.242 	INFO 	imd.cpp            	0373 	getIMD         	1447463535774821011 IMD Cutting
+12:03:05.242 	INFO 	imd.cpp            	0376 	getIMD         	1447463535774821011 BIN after cutting[4213397]
+12:03:05.243 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.243 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:IMD_4213397
+12:03:05.243 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [4213397]
+12:03:05.243 	INFO 	imd.cpp            	0358 	getIMD         	1447463535774821011 IMD Key [IMD_4213397] not found in Cache
+12:03:05.243 	INFO 	imd.cpp            	0373 	getIMD         	1447463535774821011 IMD Cutting
+12:03:05.243 	INFO 	imd.cpp            	0376 	getIMD         	1447463535774821011 BIN after cutting[421339]
+12:03:05.245 	INFO 	imd.cpp            	0351 	getIMD         	1447463535774821011 BIN [421339]
+12:03:05.245 	INFO 	imd.cpp            	0353 	getIMD         	1447463535774821011 IMD Found
+12:03:05.246 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1447463535774821011 Message type received = [0210]
+12:03:05.249 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.249 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:Configuration_CUSTOMRC_ATM
+12:03:05.249 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463535774821011 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:03:05.249 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463535774821011 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:03:05.249 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1447463535774821011 MAPPING PARAMETERS IS EMPTY
+12:03:05.249 	INFO 	message.cpp        	1675 	printMessageSt 	1447463535774821011 Message Stamp = [202511191203041724815323121724814213397000000005]
+12:03:05.249 	INFO 	message.cpp        	1676 	printMessageSt 	1447463535774821011 DateTime = [20251119120304]
+12:03:05.249 	INFO 	message.cpp        	1677 	printMessageSt 	1447463535774821011 Stan [172481]
+12:03:05.249 	INFO 	message.cpp        	1678 	printMessageSt 	1447463535774821011 RRN [532312172481]
+12:03:05.249 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463535774821011 key [NetworkMgr_8671]
+12:03:05.249 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463535774821011 Network record Found
+12:03:05.249 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1447463535774821011 Source Channel Key [20251119120304532312172481172481]
+12:03:05.249 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1447463535774821011 Response received from channel = [81]
+12:03:05.249 	INFO 	transaction.cpp    	1679 	getRequestMess 	1447463535774821011 Checking if original transaction exists in in-memory database
+12:03:05.249 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1447463535774821011 key [NetworkMgr_8671]
+12:03:05.249 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1447463535774821011 Network record Found
+12:03:05.249 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1447463535774821011 destChannelKey = [20251119120304532312172481172481]
+12:03:05.251 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.251 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1447463535774821011 Failed Getting source channel key from destination channel key
+12:03:05.251 	ERROR 	transactionstore.c 	0698 	getTransaction 	1447463535774821011 Failed getting request message from in-memory db, late or invalid response received
+12:03:05.251 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1447463535774821011 Original transaction not found, cancel further processing of message.
+12:03:05.251 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1447463535774821011 Original transaction not found in in-memory db.
+12:03:05.251 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1447463535774821011 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+12:03:05.251 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1447463535774821011 :1 IN	inDestinationChannelKey = [20251119120304532312172481172481]
+12:03:05.251 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1447463535774821011 :2 OUT	outCursor TYPE CURSOR
+12:03:05.251 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1447463535774821011 :2 OUT	outCursor TYPE CURSOR
+12:03:05.251 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1447463535774821011 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+12:03:05.256 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1447463535774821011 Number of rows returned from database = 1
+12:03:05.256 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1447463535774821011 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496637, PAN 4213397000000005, PROCESSING_CODE 570000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172481, TIME_LOCAL_TRANSACTION 120304, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532312172481, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0004, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 00042987654321      20586, ACCOUNT_ID2                          , RECORD_DATA 00042987654321      2058600042987654321                01NIDA                                     0           0-01-10-16-30-40-41-44-53-54-57-62-63-71-72-73-93-C5;, MESSAGE_TYPE 0210, CUSTOMER_ID 10014318848, SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119120304, SOURCE_CHANNEL_KEY 20251119120304532312172481172481, DESTINATION_NETWORK_ID 8671, SOURCE_NETWORK_ID 8671, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 4213397000000005=2908, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119120304532312172481172481, TRANSACTION_CODE 57, PRODUCT_ID 263, AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0004, CARD_ACCEPTOR_NAME_LOCATION KARACHI                  KARACHI      PK, CARD_ACCEPTOR_ID_CODE 0011, POS_ENTRY_MODE 051, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY 2908, ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 PAK, RESERVED11 PK, RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 91083030303030303030, RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 42133970000, FEEWAIVER_LOG_ID , CARD_SEQ_NUM 001, SERVICE_TYPE ICC, FEE_CURRENCY_CODE , 
+12:03:05.257 	INFO 	transaction.cpp    	2996 	getRequestMess 	1447463535774821011 Original transaction found successfully.
+12:03:05.258 	ERROR 	redisconnectionmgr 	0864 	getValue       	1447463535774821011 No record found
+12:03:05.258 	ERROR 	rediscache.cpp     	0100 	find           	1447463535774821011 Unable to find key:Configuration_CUSTOMRC_ATM
+12:03:05.258 	DEBUG 	configuration.cpp  	0105 	checkCache     	1447463535774821011 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:03:05.258 	ERROR 	configuration.cpp  	0201 	getParamValue  	1447463535774821011 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1447463535774821011 MAPPING PARAMETERS IS EMPTY
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1447463535774821011 HOP []
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1447463535774821011 HOP  []
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM*05*0210*****]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM*05*******]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM*05*0210*****]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM*05*******]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM***0210*****]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1447463535774821011 Searching with key [N57ATM*********]
+12:03:05.258 	DEBUG 	transactionmgr.cpp 	1297 	getLibrary     	1447463535774821011 key matched for .so file
+12:03:05.258 	INFO 	transactionmgr.cpp 	1317 	getLibrary     	1447463535774821011 Library selected [libtxnatmnonfinancial.so] location [./lib/libtxnatmnonfinancial.so]
+12:03:05.258 	INFO 	transactionmgr.cpp 	1547 	processRespons 	1447463535774821011 Duplicate response received
+12:03:05.258 	ERROR 	transaction.cpp    	1699 	processDuplica 	1447463535774821011 Canceling further processing of message
+12:03:05.259 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1447463535774821011 Failed processing response message
+12:03:05.259 	INFO 	transactionprocess 	1110 	startBuildingM 	1447463535774821011 THREADTIME 00:00:00.037256
+12:03:05.259 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1447463535774821011 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
+12:03:25.765 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1447463535774821011 Event received on stream
+12:03:25.765 	DEBUG 	transactionprocess 	0267 	process        	1447463535774821011 PROCESSING TRANSACTION
+12:03:25.765 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463535774821011 dateTime [20251119110927]
+12:03:25.765 	INFO 	transactionprocess 	1119 	checkUpdate    	1447463535774821011 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:03:25.766 	DEBUG 	SHMInstance.cpp    	0168 	getDateTime    	1447463535774821011 dateTime [20251119110927]
+12:03:25.766 	INFO 	translationmgr.cpp 	1501 	checkUpdate    	1447463535774821011 Updated datetime in shared memory is [20251119110927], transactions were loaded at [20251119110927]
+12:03:26.408 	INFO 	transactionprocess 	1059 	startBuildingM 	1439063535774821012 Received message with priority [1]
+12:03:26.409 	DEBUG 	configuration.cpp  	0105 	checkCache     	1439063535774821012 Configuration key :[Configuration_PEBIN_RANGE]
+12:03:26.409 	DEBUG 	configuration.cpp  	0107 	checkCache     	1439063535774821012 Configuration value Found
+12:03:26.413 	DEBUG 	configuration.cpp  	0105 	checkCache     	1439063535774821012 Configuration key :[Configuration_PEBIN_MAX_RANGE]
+12:03:26.413 	DEBUG 	configuration.cpp  	0107 	checkCache     	1439063535774821012 Configuration value Found
+12:03:26.414 	INFO 	imd.cpp            	0327 	getIMD         	1439063535774821012 Bin Max Range is 11
+12:03:26.418 	DEBUG 	configuration.cpp  	0105 	checkCache     	1439063535774821012 Configuration key :[Configuration_PEBIN_MIN_RANGE]
+12:03:26.418 	DEBUG 	configuration.cpp  	0107 	checkCache     	1439063535774821012 Configuration value Found
+12:03:26.418 	INFO 	imd.cpp            	0333 	getIMD         	1439063535774821012 Bin Min Range is 1
+12:03:26.419 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.419 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:IMD_42133970000
+12:03:26.419 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [42133970000]
+12:03:26.419 	INFO 	imd.cpp            	0358 	getIMD         	1439063535774821012 IMD Key [IMD_42133970000] not found in Cache
+12:03:26.419 	INFO 	imd.cpp            	0373 	getIMD         	1439063535774821012 IMD Cutting
+12:03:26.419 	INFO 	imd.cpp            	0376 	getIMD         	1439063535774821012 BIN after cutting[4213397000]
+12:03:26.420 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.420 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:IMD_4213397000
+12:03:26.420 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [4213397000]
+12:03:26.420 	INFO 	imd.cpp            	0358 	getIMD         	1439063535774821012 IMD Key [IMD_4213397000] not found in Cache
+12:03:26.420 	INFO 	imd.cpp            	0373 	getIMD         	1439063535774821012 IMD Cutting
+12:03:26.420 	INFO 	imd.cpp            	0376 	getIMD         	1439063535774821012 BIN after cutting[421339700]
+12:03:26.420 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.420 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:IMD_421339700
+12:03:26.420 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [421339700]
+12:03:26.420 	INFO 	imd.cpp            	0358 	getIMD         	1439063535774821012 IMD Key [IMD_421339700] not found in Cache
+12:03:26.420 	INFO 	imd.cpp            	0373 	getIMD         	1439063535774821012 IMD Cutting
+12:03:26.420 	INFO 	imd.cpp            	0376 	getIMD         	1439063535774821012 BIN after cutting[42133970]
+12:03:26.421 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.421 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:IMD_42133970
+12:03:26.421 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [42133970]
+12:03:26.421 	INFO 	imd.cpp            	0358 	getIMD         	1439063535774821012 IMD Key [IMD_42133970] not found in Cache
+12:03:26.421 	INFO 	imd.cpp            	0373 	getIMD         	1439063535774821012 IMD Cutting
+12:03:26.421 	INFO 	imd.cpp            	0376 	getIMD         	1439063535774821012 BIN after cutting[4213397]
+12:03:26.422 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.422 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:IMD_4213397
+12:03:26.422 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [4213397]
+12:03:26.422 	INFO 	imd.cpp            	0358 	getIMD         	1439063535774821012 IMD Key [IMD_4213397] not found in Cache
+12:03:26.422 	INFO 	imd.cpp            	0373 	getIMD         	1439063535774821012 IMD Cutting
+12:03:26.422 	INFO 	imd.cpp            	0376 	getIMD         	1439063535774821012 BIN after cutting[421339]
+12:03:26.423 	INFO 	imd.cpp            	0351 	getIMD         	1439063535774821012 BIN [421339]
+12:03:26.423 	INFO 	imd.cpp            	0353 	getIMD         	1439063535774821012 IMD Found
+12:03:26.424 	INFO 	transactionmgr.cpp 	0688 	processMessage 	1439063535774821012 Message type received = [0210]
+12:03:26.424 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.424 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:Configuration_CUSTOMRC_ATM
+12:03:26.424 	DEBUG 	configuration.cpp  	0105 	checkCache     	1439063535774821012 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:03:26.424 	ERROR 	configuration.cpp  	0201 	getParamValue  	1439063535774821012 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:03:26.424 	DEBUG 	transactionmgr.cpp 	0691 	processMessage 	1439063535774821012 MAPPING PARAMETERS IS EMPTY
+12:03:26.424 	INFO 	message.cpp        	1675 	printMessageSt 	1439063535774821012 Message Stamp = [202511191203251724835323121724834213397000000005]
+12:03:26.424 	INFO 	message.cpp        	1676 	printMessageSt 	1439063535774821012 DateTime = [20251119120325]
+12:03:26.424 	INFO 	message.cpp        	1677 	printMessageSt 	1439063535774821012 Stan [172483]
+12:03:26.424 	INFO 	message.cpp        	1678 	printMessageSt 	1439063535774821012 RRN [532312172483]
+12:03:26.425 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1439063535774821012 key [NetworkMgr_8630]
+12:03:26.425 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1439063535774821012 Network record Found
+12:03:26.425 	INFO 	transactionmgr.cpp 	0725 	processMessage 	1439063535774821012 Source Channel Key [20251119120325532312172483172483]
+12:03:26.425 	DEBUG 	transactionmgr.cpp 	0746 	processMessage 	1439063535774821012 Response received from channel = [81]
+12:03:26.425 	INFO 	transaction.cpp    	1679 	getRequestMess 	1439063535774821012 Checking if original transaction exists in in-memory database
+12:03:26.426 	DEBUG 	networkmgr.cpp     	0074 	checkCache     	1439063535774821012 key [NetworkMgr_8630]
+12:03:26.426 	DEBUG 	networkmgr.cpp     	0077 	checkCache     	1439063535774821012 Network record Found
+12:03:26.426 	DEBUG 	transactionstore.c 	0691 	getTransaction 	1439063535774821012 destChannelKey = [20251119120325532312172483172483]
+12:03:26.429 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.429 	ERROR 	transactionstore.c 	1170 	getByDestinati 	1439063535774821012 Failed Getting source channel key from destination channel key
+12:03:26.429 	ERROR 	transactionstore.c 	0698 	getTransaction 	1439063535774821012 Failed getting request message from in-memory db, late or invalid response received
+12:03:26.429 	ERROR 	transaction.cpp    	1686 	getRequestMess 	1439063535774821012 Original transaction not found, cancel further processing of message.
+12:03:26.429 	ERROR 	transactionmgr.cpp 	1429 	processRespons 	1439063535774821012 Original transaction not found in in-memory db.
+12:03:26.429 	INFO 	dbconnmgr.cpp      	0765 	dbHitForStored 	1439063535774821012 Procedure name: IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION
+12:03:26.429 	DEBUG 	dbconnmgr.cpp      	0806 	dbHitForStored 	1439063535774821012 :1 IN	inDestinationChannelKey = [20251119120325532312172483172483]
+12:03:26.429 	DEBUG 	dbconnmgr.cpp      	0813 	dbHitForStored 	1439063535774821012 :2 OUT	outCursor TYPE CURSOR
+12:03:26.429 	DEBUG 	dbconnmgr.cpp      	0830 	dbHitForStored 	1439063535774821012 :2 OUT	outCursor TYPE CURSOR
+12:03:26.429 	DEBUG 	dbconnmgr.cpp      	0834 	dbHitForStored 	1439063535774821012 BEGIN IRIS_TRANSACTION.TRANSACTIONLOG.GETREQUESTMESSAGEBYDESTINATION (:1,:2); END;
+12:03:26.437 	INFO 	dbconnmgr.cpp      	0875 	dbHitForStored 	1439063535774821012 Number of rows returned from database = 1
+12:03:26.437 	DEBUG 	dbconnmgr.cpp      	0878 	dbHitForStored 	1439063535774821012 Information as it is retrieved from the database : TRANSACTION_LOG_ID 1822496640, PAN 4213397000000005, PROCESSING_CODE 570000, TRANSACTION_AMOUNT_ACQ 000000000000, TRANSACTION_AMOUNT_ISS 000000000000, SYSTEM_TRACE_AUDIT_NUMBER 172483, TIME_LOCAL_TRANSACTION 120325, DATE_LOCAL_TRANSACTION 20251119, TRACK1_DATA , TRACK2_DATA , RETRIEVAL_REFERENCE_NUMBER 532312172483, RESPONSE_CODE 000, ACQUIRER_RESPONSE_CODE , CURRENCY_CODE_TRANSACTION_ACQ 586, CURRENCY_CODE_TRANSACTION_ISS 586, DATE_SETTLEMENT , CARD_ACCEPTOR_TERMINAL_ID 0001, ADDITIONAL_RESPONSE_DATA , ORIGINAL_DATA_ELEMENTS , ACCOUNT_ID1 00042987654321      20586, ACCOUNT_ID2                          , RECORD_DATA 00042987654321      2058600042987654321                01NIDA                                     0           0-01-10-16-30-40-41-44-53-54-57-62-63-71-72-73-93-C5;, MESSAGE_TYPE 0210, CUSTOMER_ID 10014318848, SOURCE_CHANNEL_ID 81, TRANSMISSION_DATE_TIME 20251119120325, SOURCE_CHANNEL_KEY 20251119120325532312172483172483, DESTINATION_NETWORK_ID 8630, SOURCE_NETWORK_ID 8630, DESTINATION_CHANNEL_ID , RELATIONSHIP_ID 4213397000000005=2908, AMOUNT_TRANSACTION_BASE , AMOUNT_REVERSAL_BASE , REVERSAL_TRANSM_DATE_TIME , AMOUNT_REVERSAL , AMOUNT_FEE_ACQ , AMOUNT_FEE_ISS , DESTINATION_CHANNEL_KEY 20251119120325532312172483172483, TRANSACTION_CODE 57, PRODUCT_ID 263, AMOUNT_TRANSACTION_ACCOUNT , AMOUNT_FEE_ACCOUNT , AMOUNT_REVERSAL_ACCOUNT , TRANSACTION_ORIGINATOR , VISA_AUTH_C_INDICATOR , VISA_TRANSACTION_ID , VISA_NETWORK_ID , MERCHANT_CATEGORY_CODE 6011, INTERNAL_BRANCH_ID , DATE_CAPTURE , CARD_ACCEPTOR_TERMINAL_ID 0001, CARD_ACCEPTOR_NAME_LOCATION KARACHI ASDADASD         LAHORE       PK, CARD_ACCEPTOR_ID_CODE 0005, POS_ENTRY_MODE 051, POS_CONDITION_CODE , ACQ_INSTITUTION_ID_CODE 62710000000, SOURCE_CHANNEL_TYPE ATM, DATE_EXPIRY 2908, ACQ_INSTITUTION_COUNTRY_CODE 586, SETTLEMENT_AMOUNT_ACQ , SETTLEMENT_AMOUNT_ISS , SETTLEMENT_FEE_ACQ , SETTLEMENT_FEE_ISS , CARD_HOLDER_BILLING_FEE_ACQ , CARD_HOLDER_BILLING_FEE_ISS , CARD_HOLDER_BILL_AMOUNT_ACQ , CARD_HOLDER_BILL_AMOUNT_ISS , CONV_RATE_CARD_HOLDER_BILL_ACQ , CONV_RATE_CARD_HOLDER_BILL_ISS , CONV_RATE_SETTLEMENT_ACQ , CONV_RATE_SETTLEMENT_ISS , CURRENCY_CODE_CARD_BILL_ACQ , CURRENCY_CODE_CARD_BILL_ISS , CURRENCY_CODE_SETTLEMENT_ACQ , CURRENCY_CODE_SETTLEMENT_ISS , TERMINAL_DATA , AUTH_ID_RESPONSE , RESERVED1 , RESERVED2 , RESERVED3 , RESERVED4 , RESERVED5 , RESERVED6 , RESERVED7 , RESERVED8 , RESERVED9 , RESERVED10 PAK, RESERVED11 PK, RESERVED12 , RESERVED13 , RESERVED14 , RESERVED15 , RESERVED16 91083030303030303030, RESERVED17 , RESERVED18 , RESERVED19 , RESERVED20 , RESERVED21 , RESERVED22 , RESERVED23 , RESERVED24 , RESERVED25 , FORWARD_INSTITUTION_ID_CODE , ROUTING_TAG 42133970000, FEEWAIVER_LOG_ID , CARD_SEQ_NUM 001, SERVICE_TYPE ICC, FEE_CURRENCY_CODE , 
+12:03:26.439 	INFO 	transaction.cpp    	2996 	getRequestMess 	1439063535774821012 Original transaction found successfully.
+12:03:26.444 	ERROR 	redisconnectionmgr 	0864 	getValue       	1439063535774821012 No record found
+12:03:26.444 	ERROR 	rediscache.cpp     	0100 	find           	1439063535774821012 Unable to find key:Configuration_CUSTOMRC_ATM
+12:03:26.444 	DEBUG 	configuration.cpp  	0105 	checkCache     	1439063535774821012 Configuration key :[Configuration_CUSTOMRC_ATM]
+12:03:26.444 	ERROR 	configuration.cpp  	0201 	getParamValue  	1439063535774821012 Could not find corresponding parameter for key = [RC_ATMCUSTOM]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1484 	processRespons 	1439063535774821012 MAPPING PARAMETERS IS EMPTY
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1490 	processRespons 	1439063535774821012 HOP []
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1167 	getLibrary     	1439063535774821012 HOP  []
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM*05*0210*****]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM*05*******]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM*05*0210*****]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM*05*******]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM***0210*****]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1294 	getLibrary     	1439063535774821012 Searching with key [N57ATM*********]
+12:03:26.444 	DEBUG 	transactionmgr.cpp 	1297 	getLibrary     	1439063535774821012 key matched for .so file
+12:03:26.444 	INFO 	transactionmgr.cpp 	1317 	getLibrary     	1439063535774821012 Library selected [libtxnatmnonfinancial.so] location [./lib/libtxnatmnonfinancial.so]
+12:03:26.444 	INFO 	transactionmgr.cpp 	1547 	processRespons 	1439063535774821012 Duplicate response received
+12:03:26.444 	ERROR 	transaction.cpp    	1699 	processDuplica 	1439063535774821012 Canceling further processing of message
+12:03:26.444 	ERROR 	transactionmgr.cpp 	0750 	processMessage 	1439063535774821012 Failed processing response message
+12:03:26.444 	INFO 	transactionprocess 	1110 	startBuildingM 	1439063535774821012 THREADTIME 00:00:00.036635
+12:03:26.444 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1439063535774821012 Waiting for message, stream[iris_TPE_20] group[iris_TPE_20GROUP]
