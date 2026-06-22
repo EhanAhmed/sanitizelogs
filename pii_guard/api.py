@@ -3,8 +3,7 @@ from pydantic import BaseModel
 from typing import List
 import time
 
-# Import your custom engine
-from pii_guard import PIIGuard
+from .guard import PIIGuard
 
 app = FastAPI(title="PCI-DSS Redaction API")
 guard = None
@@ -37,7 +36,6 @@ def redact_batch(request: BatchRequest):
     redacted = []
     all_entities = set()
 
-    # Process the batch
     for line in request.log_lines:
         clean_line, entities = guard.redact(line)
         redacted.append(clean_line)

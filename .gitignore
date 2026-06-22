@@ -4,3 +4,7 @@ __pycache__/
 *.log
 anomalies/
 snapshots/
+dist/
+build/
+*.egg-info/
+.env

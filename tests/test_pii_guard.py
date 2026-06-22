@@ -1,7 +1,7 @@
 """
 test_pii_guard.py — PIIGuard batch tester
 Usage:
-    python test_pii_guard.py <file_or_dir> [--sample N] [--diff] [--out <output_dir>]
+    python tests/test_pii_guard.py <file_or_dir> [--sample N] [--diff] [--out <output_dir>]
 
 Options:
     <file_or_dir>       Single .dbg file or a directory of .dbg files
@@ -17,8 +17,7 @@ import time
 from collections import Counter
 from pathlib import Path
 
-# ── Make sure pii_guard.py is importable ──────────────────────────────────────
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 from pii_guard import PIIGuard
 
 # ─────────────────────────────────────────────────────────────────────────────
