@@ -6,6 +6,8 @@ Install directly from the git repository — no PyPI required:
 
 ```bash
 pip install git+https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding
+pip install git+https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding@pii-guard
+
 ```
 
 To also install the optional agent/LLM dependencies (LangGraph, Ollama, GLiNER):
