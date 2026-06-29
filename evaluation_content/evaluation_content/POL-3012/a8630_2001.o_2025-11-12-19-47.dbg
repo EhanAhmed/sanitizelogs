@@ -1,559 +1,0 @@
-19:47:20.810 	INFO 	redisstreamsmgr.cp 	0043 	RedisStreams   	 Creating new instance of Redis QueueMgr
-19:47:20.810 	INFO 	atmconnection.cpp  	0886 	startHandshake 	 Starting handshake for secure connection
-19:47:20.810 	INFO 	atmserver.cpp      	0138 	handleAccept   	 Connection accepted, registered network[8630]
-19:47:26.16 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:47:26.16 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:47:26.16 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [14]bytes Loan [1]
-19:47:26.30 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:47:26.30 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 100000002
-19:47:26.70 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:47:26.70 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:47:26.70 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:47:26.70 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670000</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>220019</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:47:26.72 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958846070-0]
-19:47:26.72 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:47:26.72 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:47:26.83 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670000 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:47:26.83 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:47:26.83 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:47:26.105 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670000 Event received on stream
-19:47:26.105 	DEBUG 	atmconnectionmgr.c 	0117 	send           	144746295884670001 RAW Message: 1000000073
-19:47:26.380 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 48
-19:47:26.380 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [48]received
-19:47:26.380 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:47:26.380 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670002</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001FJAA0B0C0D0E00000G0L0N0O0Q0y0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:47:26.381 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958846380-0]
-19:47:26.381 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:47:26.381 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:47:26.385 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670002 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:47:26.385 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:47:26.385 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [14]bytes Loan [1]
-19:47:26.397 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 122
-19:47:26.397 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [122]received
-19:47:26.397 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:47:26.397 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670004</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F2002900153830480504970049890499200000000000000000000003760045100019000080000000000000000000000003000030000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:47:26.398 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958846397-0]
-19:47:26.398 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:47:26.398 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:47:26.418 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670002 Event received on stream
-19:47:26.418 	DEBUG 	atmconnectionmgr.c 	0117 	send           	144746295884670003 RAW Message: 100000004
-19:47:26.606 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670004 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:47:26.606 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:47:26.607 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:47:26.608 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 38
-19:47:26.608 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [38]received
-19:47:26.608 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:47:26.608 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670007</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001FIAD1E11111F0G1111H111y1</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:47:26.608 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958846608-0]
-19:47:26.608 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:47:26.609 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:47:26.630 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670004 Event received on stream
-19:47:26.630 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670007 RAW Message: 100000001
-19:47:26.630 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670007 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:47:26.630 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:47:26.630 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [14]bytes Loan [1]
-19:47:26.730 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:47:26.730 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:47:26.730 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:47:26.730 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670008</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>220019</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:47:26.731 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958846731-0]
-19:47:26.731 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:47:26.731 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:48:26.731 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:48:26.732 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:48:26.734 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958906732-0]
-19:48:26.737 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:48:26.737 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:48:26.738 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:48:26.739 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:48:26.739 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:48:26.739 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:48:26.739 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670011</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:48:26.740 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958906739-0]
-19:48:26.740 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:48:26.740 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:48:26.743 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:48:26.744 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:49:26.743 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:49:26.744 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:49:26.744 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:49:26.746 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:49:26.746 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:49:26.746 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:49:26.746 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670014</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:49:26.748 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762958966747-0]
-19:49:26.748 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:49:26.748 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:49:26.749 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:49:26.749 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:50:26.748 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:50:26.748 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:50:26.749 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959026748-0]
-19:50:26.751 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:26.751 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:26.752 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:50:26.753 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:50:26.753 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:50:26.753 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:26.754 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670017</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:26.755 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:50:26.755 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959026754-0]
-19:50:26.755 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:26.755 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:50:26.756 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:27.45 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 533
-19:50:27.46 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [533]received
-19:50:27.46 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:27.46 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670019</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>110011=;4213397000000005=290822600000185?DABBBBA 0000000000003<:2:62427?87>0>200291000000000000000000005CAM0C48501435363639373336313230343436353632363937349F3303604020950500000000009F3704E54B46F89F1E01609F100706010A0300A8009F2608A2A1E6D6394B1F8E9F360203A182025C009C01939F1A0205869A032511129F02060000000000005F2A0205869F0603A1D00257104213397000000005D2908226000001855A0842133970000000055F3401019F2701808C219F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F34030303028403A1D0029F3501149F0306000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:27.46 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959027046-0]
-19:50:27.46 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:27.47 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:27.415 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670019 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:27.415 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:27.415 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [71]bytes Loan [1]
-19:50:27.435 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:50:27.435 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:50:27.435 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:27.435 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670020</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:27.436 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959027435-0]
-19:50:27.436 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:27.436 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:30.972 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 116
-19:50:30.972 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [116]received
-19:50:30.972 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:30.973 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670021</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>110011>;4213397000000005=290822600000185?DACCA A 0000000000003<:2:62427?87>0>20030100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:30.973 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959030972-0]
-19:50:30.973 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:30.973 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:30.986 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670019 Event received on stream
-19:50:30.986 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670021 RAW Message: 40011670000000000315288>00
-19:50:30.986 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670021 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:30.986 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:30.986 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [34]bytes Loan [1]
-19:50:31.192 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:50:31.192 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:50:31.192 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:31.193 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670022</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:31.194 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959031192-0]
-19:50:31.194 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:31.194 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:32.942 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 533
-19:50:32.942 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [533]received
-19:50:32.942 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:32.942 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670023</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>110011?;4213397000000005=290822600000185?DAAA CA 0000001000003<:2:62427?87>0>200311000000000000000000005CAM0C48501435363639373336313230343436353632363937349F3303604020950500000000009F3704CFE67B9C9F1E01609F100706010A0300A8009F2608AD9BA1A24CF74F889F360203A282025C009C01939F1A0205869A032511129F02060000000000005F2A0205869F0603A1D00257104213397000000005D2908226000001855A0842133970000000055F3401019F2701808C219F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F34030303028403A1D0029F3501149F0306000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:32.943 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959032942-0]
-19:50:32.943 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:32.943 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:33.33 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670021 Event received on stream
-19:50:33.33 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670023 RAW Message: 40015280000000000325092250HBEXPIRED CARD BY AMEX?01(1
-DATE: 12/11/253TIME: 19:50:32
-ATM ID: 0001
-STAN: 1700933RRN: 531619170093
-PAN: 421339******0005
-A/C: 0004******4321      20586
-TXN: LISTING TRANSACTION1SEQ: 0032
-<AMOUNT: PKR 1000.00
-
-STATUS: ISSUER REVERSAL
-25CAM
-19:50:33.33 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670023 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:33.33 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:33.33 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [283]bytes Loan [1]
-19:50:33.172 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:50:33.172 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:50:33.172 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:33.172 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670024</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:33.173 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959033172-0]
-19:50:33.173 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:33.173 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:33.379 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 533
-19:50:33.379 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [533]received
-19:50:33.379 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:33.380 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670025</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100111;4213397000000005=290822600000185?DAACBCA 0000001000003<:2:62427?87>0>200321000000000000000000005CAM0C48501435363639373336313230343436353632363937349F3303604020950500000000009F37040FCF203C9F1E01609F100706010A0300A8009F2608B5EF055EEAC3444C9F360203A382025C009C01939F1A0205869A032511129F02060000000000005F2A0205869F0603A1D00257104213397000000005D2908226000001855A0842133970000000055F3401019F2701808C219F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F34030303028403A1D0029F3501149F0306000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:33.380 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959033379-0]
-19:50:33.380 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:33.380 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:33.486 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670023 Event received on stream
-19:50:33.486 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670025 RAW Message: 40013580000000000335092101(1
-DATE: 12/11/253TIME: 19:50:33
-ATM ID: 0001
-STAN: 1700943RRN: 531619170094
-PAN: 421339******0005
-A/C: 0004******4321      20586
-TXN: Checking NFC Transaction1SEQ: 0033
-
-STATUS: APPROVED
-25CAM
-19:50:33.486 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670025 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:33.486 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:33.487 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [233]bytes Loan [1]
-19:50:33.612 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:50:33.612 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:50:33.612 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:33.612 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670026</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:33.613 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959033612-0]
-19:50:33.613 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:33.613 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:35.33 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 533
-19:50:35.33 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [533]received
-19:50:35.33 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:35.33 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670027</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100112;4213397000000005=290822600000185?DAC  CA 0000001000003<:2:62427?87>0>200331000000000000000000005CAM0C48501435363639373336313230343436353632363937349F3303604020950500000000009F3704FE0258AC9F1E01609F100706010A0300A8009F26083FDAFDBE629284079F360203A482025C009C01309F1A0205869A032511129F02060000001000005F2A0205869F0603A1D00257104213397000000005D2908226000001855A0842133970000000055F3401019F2701808C219F02069F03069F1A0295055F2A029A039C019F37049F35019F45029F4C089F34039F34030303028403A1D0029F3501149F0306000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:35.36 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959035033-0]
-19:50:35.36 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:35.36 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:36.768 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670025 Event received on stream
-19:50:36.768 	DEBUG 	atmconnectionmgr.c 	0117 	send           	1439062958841786001 RAW Message: 4001519020000000034A092201(1
-DATE: 12/11/253TIME: 19:50:35
-ATM ID: 0001
-STAN: 1700953RRN: 531619170095
-PAN: 421339******0005
-A/C: 0004******4321      20586
-TXN: WITHDRAWAL1SEQ: 0034
-<AMOUNT: PKR 1000.00
-
-C1 [2], C2 [0], C3 [0], C4 [0]
-STATUS: APPROVED
-2
-
-
-(1312/11/2025(1219:50:35(120001(1334
-
-(>4  WITHDRAWAL
-
-(14CARD NO.(11421339******0005
-(14ACCOUNT:(110004******4321
-(14STAN   :(11170095
-
-(13TRANSACTION AMOUNT:(11PKR 1,000.00
-(13AVALIABLE BALANCE(13PKR 00.00
-
-(11TRANSACTIONS DONE ON WEEKENDS/HOLIDAYS
-(13WILL BE POSTED ON NEXT WORKING DAY
-
-(>5THANK YOU5CAM910A303030303030303030308A023030
-19:50:36.768 	DEBUG 	redisstreamreader. 	0303 	getMessage     	1439062958841786001 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:50:36.769 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:50:36.769 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [646]bytes Loan [1]
-19:50:47.293 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:50:47.293 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:50:47.293 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:50:47.294 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670028</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:50:47.294 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959047293-0]
-19:50:47.294 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:50:47.294 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:50:53.699 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	1439062958841786001 Event received on stream
-19:50:53.699 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: PONG
-19:51:00.760 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 98
-19:51:00.760 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [98]received
-19:51:00.760 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:51:00.760 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670030</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100113;9999999999999999? ADDC   0000000000004210198765432120034100002000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:51:00.761 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959060760-0]
-19:51:00.761 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:51:00.761 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:51:00.896 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670030 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:51:00.896 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:51:00.896 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [40]bytes Loan [1]
-19:51:00.971 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:51:00.971 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:51:00.971 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:51:00.972 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670031</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:51:00.973 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959060971-0]
-19:51:00.973 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:51:00.973 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:51:26.763 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670030 Event received on stream
-19:51:26.763 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:52:00.973 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:52:00.974 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:52:00.975 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959120974-0]
-19:52:00.978 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:00.979 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:00.979 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:52:00.981 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:52:00.981 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:52:00.981 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:00.981 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670034</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:00.982 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959120981-0]
-19:52:00.982 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:00.982 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:12.483 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 105
-19:52:12.483 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [105]received
-19:52:12.483 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:12.483 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670035</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100114;9999999999999999? ADDB   00000000000018551854210198765432120035100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:12.485 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959132483-0]
-19:52:12.486 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:12.486 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:12.762 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:52:12.762 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670035 RAW Message: 40013690000000000365210250IIOTP INVALID 401(1
-DATE: 12/11/253TIME: 19:52:12
-ATM ID: 0001
-STAN: 1700983RRN: 531619170098
-PAN: 999999******9999
-TXN: OTP VALIDATION1SEQ: 0036
-
-STATUS: 145[DO NOT HONOUR]
-
-19:52:12.762 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670035 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:12.762 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:12.762 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [213]bytes Loan [1]
-19:52:12.777 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:12.778 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:12.778 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:12.778 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670036</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:12.780 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959132778-0]
-19:52:12.780 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:12.780 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:16.423 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 102
-19:52:16.423 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [102]received
-19:52:16.423 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:16.423 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670037</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100115;9999999999999999? ADDB   00000000000051854210198765432120036100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:16.424 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959136423-0]
-19:52:16.424 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:16.424 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:16.517 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670035 Event received on stream
-19:52:16.517 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670037 RAW Message: 40015520000000000375210501(1
-DATE: 12/11/253TIME: 19:52:16
-ATM ID: 0001
-STAN: 1700993RRN: 531619170099
-PAN: 999999******9999
-TXN: OTP VALIDATION1SEQ: 0037
-
-STATUS: APPROVED
-
-19:52:16.517 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670037 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:16.517 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:16.518 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [185]bytes Loan [1]
-19:52:16.635 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:16.635 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:16.635 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:16.635 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670038</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:16.636 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959136635-0]
-19:52:16.636 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:16.636 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:16.860 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 102
-19:52:16.861 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [102]received
-19:52:16.861 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:16.861 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670039</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100116;9999999999999999? AABD   00000000000051854210198765432120037100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:16.862 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959136861-0]
-19:52:16.862 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:16.862 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:17.305 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670037 Event received on stream
-19:52:17.305 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670039 RAW Message: 40012670000000000385210601(1
-DATE: 12/11/253TIME: 19:52:16
-ATM ID: 0001
-STAN: 1701003RRN: 531619170100
-PAN: 999999******9999
-TXN: BIO VALIDATION1SEQ: 0038
-
-STATUS: APPROVED
-
-19:52:17.305 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670039 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:17.305 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:17.305 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [185]bytes Loan [1]
-19:52:17.318 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:17.318 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:17.318 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:17.319 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670040</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:17.320 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959137319-0]
-19:52:17.320 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:17.320 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:17.517 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 102
-19:52:17.517 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [102]received
-19:52:17.517 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:17.517 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670041</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100117;9999999999999999? ABBA   00000000000051854210198765432120038100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:17.518 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959137517-0]
-19:52:17.518 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:17.518 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:17.529 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670039 Event received on stream
-19:52:17.530 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670041 RAW Message: 40011600000000000395013700
-19:52:17.530 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670041 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:17.530 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:17.530 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [34]bytes Loan [1]
-19:52:17.736 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:17.736 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:17.736 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:17.736 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670042</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:17.737 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959137736-0]
-19:52:17.737 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:17.737 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:19.376 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 102
-19:52:19.376 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [102]received
-19:52:19.376 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:19.376 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670043</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100118;9999999999999999? ACCA A 00000000000051854210198765432120039100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:19.377 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959139376-0]
-19:52:19.377 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:19.377 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:19.386 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670041 Event received on stream
-19:52:19.386 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670043 RAW Message: 40011670000000000405288800
-19:52:19.386 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670043 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:19.387 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:19.387 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [34]bytes Loan [1]
-19:52:19.408 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:19.408 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:19.408 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:19.408 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670044</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:19.409 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959139408-0]
-19:52:19.409 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:19.409 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:21.671 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 84
-19:52:21.671 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [84]received
-19:52:21.671 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:21.671 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670045</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>1100119;9999999999999999? AAA CA 00000010000020040100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:21.672 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959141671-0]
-19:52:21.672 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:21.672 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:21.798 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670043 Event received on stream
-19:52:21.798 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670045 RAW Message: 40015280000000000415092250HBPERMISSION DENIED901(1
-DATE: 12/11/253TIME: 19:52:21
-ATM ID: 0001
-STAN: 1701013RRN: 531619170101
-PAN: 999999******9999
-A/C: 0004******4321      20586
-TXN: LISTING TRANSACTION1SEQ: 0041
-<AMOUNT: PKR 1000.00
-
-STATUS: TXN NOT ALLOWED
-2
-19:52:21.798 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670045 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:21.798 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:21.798 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [275]bytes Loan [1]
-19:52:21.829 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:21.829 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:21.829 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:21.829 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670046</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:21.829 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959141829-0]
-19:52:21.830 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:21.830 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:21.889 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 84
-19:52:21.889 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [84]received
-19:52:21.889 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:21.890 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670047</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>110011:;9999999999999999? AACBCA 00000010000020041100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:21.890 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959141889-0]
-19:52:21.890 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:21.890 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:21.961 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670045 Event received on stream
-19:52:21.961 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670047 RAW Message: 40013580000000000425092:01(1
-DATE: 12/11/253TIME: 19:52:21
-ATM ID: 0001
-STAN: 1701023RRN: 531619170102
-PAN: 999999******9999
-A/C: 0004******4321      20586
-TXN: Checking NFC Transaction1SEQ: 0042
-
-STATUS: APPROVED
-2
-19:52:21.961 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670047 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:21.961 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:21.962 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [228]bytes Loan [1]
-19:52:22.121 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:22.121 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:22.121 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:22.122 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670048</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:22.122 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959142121-0]
-19:52:22.122 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:22.123 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:22.218 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 102
-19:52:22.218 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [102]received
-19:52:22.218 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:22.219 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670049</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>110011;;9999999999999999? AC  CA 00000010000051854210198765432120042100000000000000000000</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:22.219 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959142218-0]
-19:52:22.219 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:22.219 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:22.390 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670047 Event received on stream
-19:52:22.390 	DEBUG 	atmconnectionmgr.c 	0117 	send           	143906295884670049 RAW Message: 40011240000000000435235250HBUNABLE TO PROCESS;01(1
-DATE: 12/11/253TIME: 19:52:22
-ATM ID: 0001
-STAN: 1701033RRN: 531619170103
-PAN: 999999******9999
-A/C: 0004******4321      20586
-TXN: WITHDRAWAL1SEQ: 0043
-<AMOUNT: PKR 1000.00
-
-STATUS: UNABLE TO PROCESS
-
-19:52:22.390 	DEBUG 	redisstreamreader. 	0303 	getMessage     	143906295884670049 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:52:22.391 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:52:22.391 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [266]bytes Loan [1]
-19:52:22.404 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 9
-19:52:22.404 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [9]received
-19:52:22.404 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:52:22.405 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670050</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001B</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:52:22.405 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959142405-0]
-19:52:22.406 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:52:22.406 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:52:26.773 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	143906295884670049 Event received on stream
-19:52:26.773 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:53:22.406 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:53:22.406 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:53:22.407 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959202406-0]
-19:53:22.409 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:53:22.409 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:53:22.410 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:53:22.411 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:53:22.411 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:53:22.411 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:53:22.411 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670053</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:53:22.412 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959202411-0]
-19:53:22.412 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:53:22.412 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:53:26.780 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:53:26.780 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:54:22.412 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:54:22.413 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:54:22.413 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959262412-0]
-19:54:22.416 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:54:22.416 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:54:22.416 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:54:22.418 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:54:22.418 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:54:22.418 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:54:22.418 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670056</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:54:22.418 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959262418-0]
-19:54:22.418 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:54:22.418 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:54:26.786 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:54:26.786 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:55:22.419 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:55:22.419 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:55:22.422 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959322419-0]
-19:55:22.423 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:55:22.424 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:55:22.424 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:55:22.426 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:55:22.426 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:55:22.426 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:55:22.426 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670059</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:55:22.427 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959322426-0]
-19:55:22.427 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:55:22.427 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:55:26.794 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:55:26.794 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:56:22.427 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:56:22.428 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:56:22.428 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959382428-0]
-19:56:22.431 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:56:22.431 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:56:22.431 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:56:22.433 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:56:22.433 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:56:22.433 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:56:22.433 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670062</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:56:22.434 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959382433-0]
-19:56:22.434 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:56:22.434 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:56:26.802 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:56:26.802 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076
-19:57:22.434 	DEBUG 	atmconnection.cpp  	0592 	sendConfig     	 Sending config command to NDC
-19:57:22.434 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>8</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>ATM_PROCESS_GROUP_ID</Key><Val>1997</Val></Node><Node><Key>COMMAND</Key><Val>GET_ATM_CONFIG_INFO</Val></Node><Node><Key>FROM_MODULE</Key><Val>UICM</Val></Node><Node><Key>ID</Key><Val>14390</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node></Map></MessageHandler> ]
-19:57:22.435 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959442434-0]
-19:57:22.437 	DEBUG 	redisstreamreader. 	0303 	getMessage     	 Waiting for message, stream[iris_2001] group[iris_2001GROUP]
-19:57:22.437 	DEBUG 	atmconnection.cpp  	0375 	write          	 writing another message ip [8630]
-19:57:22.437 	DEBUG 	atmconnection.cpp  	0443 	handleWrite    	 Message send successfully [15]bytes Loan [1]
-19:57:22.439 	DEBUG 	atmconnection.cpp  	0203 	handleLengthRe 	 reading message of length 188
-19:57:22.439 	DEBUG 	atmconnection.cpp  	0270 	handleMessageR 	 message of length [188]received
-19:57:22.439 	DEBUG 	atmconnection.cpp  	0288 	handleMessageR 	 sending message to queue [NDC1997]
-19:57:22.440 	DEBUG 	redisstreamsmgr.cp 	0461 	sendMsg        	 Writing message to stream [ iris_NDC1997 ]  , message : [ <MessageHandler><Map><Size>10</Size><Node><Key>ATM_ID</Key><Val>14390</Val></Node><Node><Key>FROM_MODULE</Key><Val>NDC_ATM</Val></Node><Node><Key>LOG_ID</Key><Val>143906295884670065</Val></Node><Node><Key>LOG_LEVEL</Key><Val>2</Val></Node><Node><Key>MESSAGEPRIORITY</Key><Val>0</Val></Node><Node><Key>MESSAGE_FORMAT</Key><Val>ATM</Val></Node><Node><Key>MSG</Key><Val>22001F1000100000000000000000000000000000000000000017F003201000100000000B7000101000101007F7F000000000200000000000000000000000000011111001000011110000000000000011111060400G530-0205</Val></Node><Node><Key>SOURCE_CHANNEL_ID</Key><Val>81</Val></Node><Node><Key>SOURCE_NETWORK_ID</Key><Val>8630</Val></Node><Node><Key>SOURCE_QUEUE</Key><Val>2001</Val></Node></Map></MessageHandler> ]
-19:57:22.440 	DEBUG 	redisstreamsmgr.cp 	0500 	sendMsg        	 Message sent to stream = [iris_NDC1997] Reply = [1762959442439-0]
-19:57:22.440 	DEBUG 	atmconnection.cpp  	0153 	readLength     	 Setting Polling Timer
-19:57:22.440 	ERROR 	atmconnection.cpp  	0577 	sendConfig     	 Error in ATM Config Message: Operation canceled
-19:57:26.809 	DEBUG 	redisstreamreader. 	0309 	handleStreamRe 	 Event received on stream
-19:57:26.809 	DEBUG 	atmconnectionmgr.c 	0117 	send           	 RAW Message: 1000000076

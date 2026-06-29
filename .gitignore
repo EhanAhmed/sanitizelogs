@@ -8,3 +8,12 @@ dist/
 build/
 *.egg-info/
 .env
+
+# Confidential log files — never commit raw ATM logs
+evaluation_content/
+test2/
+test3/
+
+# Binary model archive — install via pip instead
+en_core_web_sm*.tar.gz
+*.tar.gz
