@@ -1,38 +1,6 @@
 # PCI-DSS Redaction Layer (`pii_guard.py`)
 
-## Installation
-
-Install directly from the git repository — no PyPI required:
-
-```bash
-pip install git+https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding
-pip install git+https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding@pii-guard
-
-```
-
-To also install the optional agent/LLM dependencies (LangGraph, Ollama, GLiNER):
-
-```bash
-pip install "git+https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding[full]"
-```
-
-For local development (editable install):
-
-```bash
-git clone https://tfs.tpsonline.com/Factory/AI%20ML/_git/POCLogEmbedding
-cd POCLogEmbedding
-pip install -e .
-```
-
-> **Note:** After install, download the spaCy model once:
-> ```bash
-> python -m spacy download en_core_web_sm
-> ```
-> In air-gapped environments use the bundled wheel:
-> ```bash
-> pip install en_core_web_sm-3.7.1.tar.gz
-> ```
-
+pip git+https://github.com/EhanAhmed/sanitizelogs.git
 **Requires Python 3.11+**
 
 ---
